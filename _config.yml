@@ -1,0 +1,7 @@
+# GitHub Pages (Jekyll) settings. Pages are pre-built by build.py; Jekyll only copies them.
+# Keep working files out of the published site:
+exclude:
+  - build.py
+  - CONTENT_STRATEGY.md
+  - README.md
+  - Inspiration

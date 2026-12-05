@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""Build the Explain my World static site.
+
+No dependencies. Run:  python3 build.py
+
+Source pages live in _src/pages/<lang>/.../*.html. Each starts with a small
+front-matter block:
+
+    ---
+    title: Page title
+    description: One sentence for search engines and link previews
+    alt: /de/wissen/          # the same page in the other language
+    pillar: knowledge         # optional: knowledge | germany | history
+    noindex: true             # optional: keep drafts out of search engines
+    bodyclass: article        # optional
+    ---
+    <section>…page body…</section>
+
+The script wraps each body in the shared layout (header, language switch,
+footer) and writes it to the same path in the repository root, which is what
+GitHub Pages serves.
+"""
+from __future__ import annotations
+
+import html
+import pathlib
+import re
+import shutil
+
+ROOT = pathlib.Path(__file__).resolve().parent
+SRC = ROOT / "_src" / "pages"
+SITE = "https://www.explainmyworld.com"
+OUTPUT_DIRS = ["en", "de"]  # fully regenerated on every build
+
+LOGO = (
+    '<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1f3a5f"/>'
+    '<rect x="7" y="17" width="4" height="8" rx="1" fill="#f2b544"/>'
+    '<rect x="14" y="11" width="4" height="14" rx="1" fill="#fff"/>'
+    '<rect x="21" y="7" width="4" height="18" rx="1" fill="#7fb3d5"/></svg>'
+)
+FAVICON = (
+    "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
+    "%3Crect width='32' height='32' rx='7' fill='%231f3a5f'/%3E"
+    "%3Crect x='7' y='17' width='4' height='8' rx='1' fill='%23f2b544'/%3E"
+    "%3Crect x='14' y='11' width='4' height='14' rx='1' fill='%23fff'/%3E"
+    "%3Crect x='21' y='7' width='4' height='18' rx='1' fill='%237fb3d5'/%3E%3C/svg%3E"
+)
+
+T = {
+    "en": {
+        "home": "/en/",
+        "skip": "Skip to content",
+        "nav": [
+            ("knowledge", "/en/knowledge/", "Knowledge"),
+            ("germany", "/en/germany/", "Germany Explained"),
+            ("history", "/en/history/", "History Bites"),
+            ("about", "/en/about/", "About"),
+        ],
+        "menu": "Menu",
+        "switch_label": "Deutsch",
+        "switch_title": "Diese Seite auf Deutsch",
+        "tagline": "Complex things, simply shown.",
+        "universe": "More from our universe",
+        "dogs": ("Dog Size Comparison", "Dog breeds side by side, to scale."),
+        "animals": ("Animal Size", "Wild and prehistoric animals, to scale."),
+        "legal": [("/en/legal-notice/", "Publisher"), ("/en/privacy/", "Privacy")],
+        "sections": "Sections",
+    },
+    "de": {
+        "home": "/de/",
+        "skip": "Zum Inhalt springen",
+        "nav": [
+            ("knowledge", "/de/wissen/", "Wissen"),
+            ("germany", "/de/deutschland/", "Deutschland erklärt"),
+            ("history", "/de/geschichte/", "Geschichte kompakt"),
+            ("about", "/de/ueber-uns/", "Über uns"),
+        ],
+        "menu": "Menü",
+        "switch_label": "English",
+        "switch_title": "This page in English",
+        "tagline": "Komplexes, einfach gezeigt.",
+        "universe": "Mehr aus unserem Universum",
+        "dogs": ("Dog Size Comparison", "Hunderassen im direkten Größenvergleich."),
+        "animals": ("Animal Size", "Wilde und urzeitliche Tiere im Größenvergleich."),
+        "legal": [("/de/impressum/", "Impressum"), ("/de/datenschutz/", "Datenschutz")],
+        "sections": "Rubriken",
+    },
+}
+
+
+def parse(path: pathlib.Path) -> tuple[dict, str]:
+    text = path.read_text(encoding="utf-8")
+    m = re.match(r"---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        raise SystemExit(f"{path}: missing front matter")
+    meta = {}
+    for line in m.group(1).splitlines():
+        if ":" in line:
+            key, value = line.split(":", 1)
+            meta[key.strip()] = value.split("  #")[0].strip()
+    return meta, text[m.end():]
+
+
+PARTIALS = ROOT / "_src" / "partials"
+
+# Site-wide values, usable in pages as {{ var:name }}
+VARS = {
+    "publisher": "MILIVON",
+    "contact_email": "support@milivon.com",
+    "address_html": "60 Paya Lebar Road, #06-28<br>Paya Lebar Square<br>Singapore 409051",
+    "address_inline": "60 Paya Lebar Road, #06-28, Paya Lebar Square, Singapore 409051",
+}
+
+
+def expand(body: str) -> str:
+    """Replace {{ include:name }} with _src/partials/name and {{ var:name }} with VARS[name]."""
+    body = re.sub(r"\{\{\s*var:(\w+)\s*\}\}", lambda m: VARS[m.group(1)], body)
+    def sub(m: re.Match) -> str:
+        path = PARTIALS / m.group(1)
+        if not path.exists():
+            raise SystemExit(f"missing partial: {path}")
+        return expand(path.read_text(encoding="utf-8").strip())
+    return re.sub(r"\{\{\s*include:([\w./-]+)\s*\}\}", sub, body)
+
+
+def url_for(rel: pathlib.Path) -> str:
+    parts = list(rel.parts)
+    if parts[-1] == "index.html":
+        parts = parts[:-1]
+        return "/" + "/".join(parts) + "/"
+    return "/" + "/".join(parts)
+
+
+def layout(lang: str, url: str, meta: dict, body: str) -> str:
+    t = T[lang]
+    other = "de" if lang == "en" else "en"
+    alt = meta.get("alt") or T[other]["home"]
+    title = meta["title"]
+    full_title = title if url == t["home"] else f"{title} · Explain my World"
+    desc = html.escape(meta.get("description", ""), quote=True)
+    pillar = meta.get("pillar", "")
+    body_class = " ".join(c for c in [meta.get("bodyclass", ""), f"pillar-{pillar}" if pillar else ""] if c)
+
+    nav = "\n".join(
+        f'<li><a href="{href}"{" aria-current=\"page\"" if url.startswith(href) else ""}'
+        f' class="nav-{key}">{label}</a></li>'
+        for key, href, label in t["nav"]
+    )
+    legal = " · ".join(f'<a href="{h}">{l}</a>' for h, l in t["legal"])
+    footer_nav = "\n".join(f'<li><a href="{h}">{l}</a></li>' for _, h, l in t["nav"])
+    robots = '<meta name="robots" content="noindex">\n  ' if meta.get("noindex") == "true" else ""
+    en_url, de_url = (url, alt) if lang == "en" else (alt, url)
+
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{html.escape(full_title)}</title>
+  <meta name="description" content="{desc}">
+  {robots}<link rel="canonical" href="{SITE}{url}">
+  <link rel="alternate" hreflang="en" href="{SITE}{en_url}">
+  <link rel="alternate" hreflang="de" href="{SITE}{de_url}">
+  <link rel="alternate" hreflang="x-default" href="{SITE}/">
+  <meta property="og:title" content="{html.escape(title, quote=True)}">
+  <meta property="og:description" content="{desc}">
+  <meta property="og:url" content="{SITE}{url}">
+  <meta property="og:type" content="{'article' if 'article' in body_class else 'website'}">
+  <meta property="og:locale" content="{'en_US' if lang == 'en' else 'de_DE'}">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{FAVICON}">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body class="{body_class}">
+  <a class="skip" href="#main">{t['skip']}</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="{t['home']}">{LOGO}<span>Explain my World</span></a>
+      <nav class="site-nav" aria-label="{t['sections']}">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">{t['menu']}</button>
+        <ul id="nav-list">
+{nav}
+        </ul>
+      </nav>
+      <a class="lang-switch" href="{alt}" hreflang="{other}" lang="{other}" title="{t['switch_title']}" data-lang="{other}">
+        <span aria-hidden="true">{other.upper()}</span><span class="sr">{t['switch_label']}</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+{body}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="logo" href="{t['home']}">{LOGO}<span>Explain my World</span></a>
+        <p class="footer-tagline">{t['tagline']}</p>
+      </div>
+      <nav aria-label="{t['sections']}">
+        <ul class="footer-list">
+{footer_nav}
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-head">{t['universe']}</p>
+        <ul class="footer-list">
+          <li><a href="https://dogsizecomparison.com/">{t['dogs'][0]}</a></li>
+          <li><a href="https://animalsize.com/">{t['animals'][0]}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <span>© <span data-year>2026</span> Explain my World</span>
+      <span>{legal}</span>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
+def main() -> None:
+    for d in OUTPUT_DIRS:
+        shutil.rmtree(ROOT / d, ignore_errors=True)
+    count = 0
+    for src in sorted(SRC.rglob("*.html")):
+        rel = src.relative_to(SRC)
+        lang = rel.parts[0]
+        if lang not in T:
+            raise SystemExit(f"{src}: first folder must be a language (en/de)")
+        meta, body = parse(src)
+        body = expand(body)
+        out = ROOT / rel
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(layout(lang, url_for(rel), meta, body), encoding="utf-8")
+        count += 1
+    print(f"Built {count} pages.")
+
+
+if __name__ == "__main__":
+    main()

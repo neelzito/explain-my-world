@@ -488,3 +488,8 @@ figure { margin-left: 0; margin-right: 0; }
   .figure { padding: 14px 12px 10px; }
   .chart-tabs button { padding: 8px 10px; font-size: 13px; }
 }
+
+/* Links to sister-site pages, shown as chips under a chart */
+.breed-links .module-chips { margin-top: 0; }
+.breed-links .module-chips a { color: var(--text); text-decoration: none; }
+.breed-links .module-chips li:hover { border-color: var(--pillar); }

@@ -1,0 +1,37 @@
+<svg class="chart" viewBox="0 0 760 400" role="img" aria-labelledby="dt-full-t dt-full-d">
+<title id="dt-full-t">Vom Wolf zum Hund: die letzten 40.000 Jahre</title><desc id="dt-full-d">Zeitleiste der Hundegeschichte: Hund und Wolf trennten sich vor etwa 23.000 bis 40.000 Jahren, die älteste Hunde-DNA ist 15.800 Jahre alt, Hunde erreichen Amerika bis vor etwa 10.000 und Australien bis vor etwa 3.300 Jahren, und die meisten Rassen sind jünger als 200 Jahre.</desc>
+<text class="c-title" x="24" y="24">Vom Wolf zum Hund: die letzten 40.000 Jahre</text>
+<circle cx="30" cy="46" r="6" fill="var(--knowledge)"/><text class="c-small" x="41" y="50">Hundefunde</text>
+<circle cx="131.0" cy="46" r="6" fill="var(--germany)"/><text class="c-small" x="142.0" y="50">Währenddessen in der Welt</text>
+<circle cx="331.0" cy="46" r="6" fill="var(--history)"/><text class="c-small" x="342.0" y="50">Rassen</text>
+<circle cx="405.6" cy="46" r="6" fill="var(--muted)"/><text class="c-small" x="416.6" y="50">Genetische Schätzung</text>
+<line class="c-grid" x1="24.0" y1="66" x2="24.0" y2="344"/>
+<text class="c-tick" x="24.0" y="362" text-anchor="middle">40.000</text>
+<line class="c-grid" x1="202.0" y1="66" x2="202.0" y2="344"/>
+<text class="c-tick" x="202.0" y="362" text-anchor="middle">30.000</text>
+<line class="c-grid" x1="380.0" y1="66" x2="380.0" y2="344"/>
+<text class="c-tick" x="380.0" y="362" text-anchor="middle">20.000</text>
+<line class="c-grid" x1="558.0" y1="66" x2="558.0" y2="344"/>
+<text class="c-tick" x="558.0" y="362" text-anchor="middle">10.000</text>
+<line class="c-grid" x1="736.0" y1="66" x2="736.0" y2="344"/>
+<text class="c-tick" x="736.0" y="362" text-anchor="middle">heute</text>
+<text class="c-small" x="380.0" y="384" text-anchor="middle">Jahre vor heute</text>
+<rect x="24.0" y="83.0" width="302.6" height="12" rx="6" fill="var(--muted)" opacity=".45"/>
+<text class="c-label" x="336.6" y="93.0" text-anchor="start">Trennung von Hund und Wolf (genetische Schätzungen)</text>
+<circle cx="380.0" cy="119.0" r="7" fill="var(--germany)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="393.0" y="123.0" text-anchor="start">Höhepunkt der letzten Eiszeit</text>
+<circle cx="454.8" cy="149.0" r="7" fill="var(--knowledge)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="441.8" y="153.0" text-anchor="end">Älteste Hunde-DNA (Pınarbaşı, Türkei)</text>
+<circle cx="486.8" cy="179.0" r="7" fill="var(--knowledge)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="473.8" y="183.0" text-anchor="end">Welpe von Bonn-Oberkassel, im Krankheitsfall gepflegt</text>
+<circle cx="531.3" cy="209.0" r="7" fill="var(--germany)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="518.3" y="213.0" text-anchor="end">Beginn der Landwirtschaft</text>
+<circle cx="558.0" cy="239.0" r="7" fill="var(--knowledge)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="545.0" y="243.0" text-anchor="end">Hunde in Amerika</text>
+<circle cx="566.9" cy="269.0" r="7" fill="var(--knowledge)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="553.9" y="273.0" text-anchor="end">Schlittenhunde in der sibirischen Arktis</text>
+<circle cx="677.3" cy="299.0" r="7" fill="var(--knowledge)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="664.3" y="303.0" text-anchor="end">Dingos in Australien</text>
+<circle cx="733.3" cy="329.0" r="7" fill="var(--history)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="720.3" y="333.0" text-anchor="end">Explosion der Rassen</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg class="chart" viewBox="0 0 760 370" role="img" aria-labelledby="dm-t dm-d">
+<title id="dm-t">Wo die frühesten Hunde auftauchen</title><desc id="dm-d">Schematische Karte: Hunde stammen von einer Wolfspopulation irgendwo in Eurasien ab. Die älteste Hunde-DNA stammt aus der Türkei (15.800 Jahre) und Europa (etwa 14.000). Hunde erreichten die sibirische Arktis, Amerika bis vor mindestens 10.000 Jahren und über Südostasien Australien bis vor mindestens 3.300 Jahren.</desc>
+<defs><marker id="arr-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--knowledge)"/></marker></defs>
+<text class="c-title" x="24" y="24">Wo die frühesten Hunde auftauchen</text>
+<path d="M296,139 Q265,121 234,131" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M392,120 Q400,86 408,80" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M504,72 Q535,66 566,88" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M398,180 Q415,196 432,240" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M534,283 Q550,271 566,287" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<g transform="translate(70 94)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Türkei &amp; Europa</text><text class="c-small" x="80.0" y="40" text-anchor="middle">15.800 / ~14.000</text></g>
+<g transform="translate(300 124)"><rect width="160" height="52" rx="12" fill="var(--knowledge-soft)" stroke="var(--knowledge)" stroke-dasharray="5 4"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Ursprung?</text><text class="c-small" x="80.0" y="40" text-anchor="middle">Wölfe irgendwo in Eurasien</text></g>
+<g transform="translate(340 24)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Sibirische Arktis</text><text class="c-small" x="80.0" y="40" text-anchor="middle">Schlittenhunde ~9.500</text></g>
+<g transform="translate(570 84)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Amerika</text><text class="c-small" x="80.0" y="40" text-anchor="middle">mindestens ~10.000</text></g>
+<g transform="translate(370 244)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Südostasien</text><text class="c-small" x="80.0" y="40" text-anchor="middle">mit Seefahrern</text></g>
+<g transform="translate(570 274)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Australien</text><text class="c-small" x="80.0" y="40" text-anchor="middle">Dingos ≥3.300</text></g>
+<text class="c-small" x="24" y="356" font-style="italic">Schematisch, nicht maßstabsgetreu. Jahre vor heute; der Ort der Domestizierung ist noch umstritten.</text>
+</svg>

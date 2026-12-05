@@ -1,0 +1,27 @@
+<svg class="chart" viewBox="0 0 760 280" role="img" aria-labelledby="dt-zoom-t dt-zoom-d">
+<title id="dt-zoom-t">Zoomed in: the last 3,500 years</title><desc id="dt-zoom-d">Timeline of dog history: dogs and wolves split roughly 23,000 to 40,000 years ago, the oldest dog DNA is 15,800 years old, dogs reach the Americas by about 10,000 and Australia by about 3,300 years ago, and most breeds are less than 200 years old.</desc>
+<text class="c-title" x="24" y="24">Zoomed in: the last 3,500 years</text>
+<circle cx="30" cy="46" r="6" fill="var(--knowledge)"/><text class="c-small" x="41" y="50">Dog finds</text>
+<circle cx="124.4" cy="46" r="6" fill="var(--germany)"/><text class="c-small" x="135.4" y="50">Meanwhile in the world</text>
+<circle cx="304.6" cy="46" r="6" fill="var(--history)"/><text class="c-small" x="315.6" y="50">Breeds</text>
+<circle cx="379.20000000000005" cy="46" r="6" fill="var(--muted)"/><text class="c-small" x="390.20000000000005" y="50">Genetic estimate</text>
+<line class="c-grid" x1="125.7" y1="66" x2="125.7" y2="224"/>
+<text class="c-tick" x="125.7" y="242" text-anchor="middle">3,000</text>
+<line class="c-grid" x1="329.1" y1="66" x2="329.1" y2="224"/>
+<text class="c-tick" x="329.1" y="242" text-anchor="middle">2,000</text>
+<line class="c-grid" x1="532.6" y1="66" x2="532.6" y2="224"/>
+<text class="c-tick" x="532.6" y="242" text-anchor="middle">1,000</text>
+<line class="c-grid" x1="736.0" y1="66" x2="736.0" y2="224"/>
+<text class="c-tick" x="736.0" y="242" text-anchor="middle">today</text>
+<text class="c-small" x="380.0" y="264" text-anchor="middle">years ago</text>
+<circle cx="64.7" cy="89.0" r="7" fill="var(--knowledge)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="77.7" y="93.0" text-anchor="start">Dingoes in Australia</text>
+<circle cx="339.3" cy="119.0" r="7" fill="var(--germany)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="352.3" y="123.0" text-anchor="start">“Beware of the dog” mosaics in Pompeii</text>
+<circle cx="704.9" cy="149.0" r="7" fill="var(--history)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="691.9" y="153.0" text-anchor="end">The Kennel Club founded (UK, 1873)</text>
+<circle cx="712.6" cy="179.0" r="7" fill="var(--history)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="699.6" y="183.0" text-anchor="end">FCI founded (1911)</text>
+<circle cx="736.0" cy="209.0" r="7" fill="var(--history)" stroke="var(--surface)" stroke-width="2"/>
+<text class="c-label" x="723.0" y="213.0" text-anchor="end">About 360 breeds recognised by the FCI</text>
+</svg>

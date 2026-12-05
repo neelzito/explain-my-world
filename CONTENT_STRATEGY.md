@@ -189,6 +189,7 @@ Explain my World is part of a small family of explainer sites by the same maker:
 - **URL structure:** `/de/…` and `/en/…`, with `hreflang` tags linking each translation. The app uses the same text files.
 - **Workflow:** write in one language → AI translation → human review. Neutral political wording needs careful checking in both languages.
 - **Opportunity:** in English, "Germany Explained" also reaches expats, international students and foreign journalists, an audience with few good resources.
+- **No gendering in German:** always use the generic masculine (e.g. "Forscher", not "Forschende", "Forscher*innen" or "Forscher:innen").
 - **Video:** subtitles in both languages from the start. A second voiceover can come later.
 - **App Store:** English as primary language, plus a German localization.
 
@@ -233,3 +234,4 @@ Explain my World is part of a small family of explainer sites by the same maker:
 | 2026-12-05 | Inspiration material is used for format only; all content gets its own up-to-date research |
 | 2026-12-05 | AI podcasts noted as a future format (Phase 2); technical approach open |
 | 2026-12-05 | Sister sites (dogsizecomparison.com, animalsize.com) stay part of the universe; linked in Phase 1 |
+| 2026-12-05 | German texts never use gender-neutral forms: generic masculine only |

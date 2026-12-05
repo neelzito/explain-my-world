@@ -1,0 +1,17 @@
+<svg class="chart" viewBox="0 0 760 370" role="img" aria-labelledby="dm-t dm-d">
+<title id="dm-t">Where the earliest dogs turn up</title><desc id="dm-d">Schematic map: dogs descend from a wolf population somewhere in Eurasia. The earliest dog DNA comes from Türkiye (15,800 years) and Europe (about 14,000). Dogs reached Arctic Siberia, the Americas by at least 10,000 years ago, and Australia via Southeast Asia by at least 3,300 years ago.</desc>
+<defs><marker id="arr-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--knowledge)"/></marker></defs>
+<text class="c-title" x="24" y="24">Where the earliest dogs turn up</text>
+<path d="M296,139 Q265,121 234,131" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M392,120 Q400,86 408,80" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M504,72 Q535,66 566,88" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M398,180 Q415,196 432,240" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<path d="M534,283 Q550,271 566,287" fill="none" stroke="var(--knowledge)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr-d)" opacity=".85"/>
+<g transform="translate(70 94)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Türkiye &amp; Europe</text><text class="c-small" x="80.0" y="40" text-anchor="middle">15,800 / ~14,000</text></g>
+<g transform="translate(300 124)"><rect width="160" height="52" rx="12" fill="var(--knowledge-soft)" stroke="var(--knowledge)" stroke-dasharray="5 4"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Origin?</text><text class="c-small" x="80.0" y="40" text-anchor="middle">wolves somewhere in Eurasia</text></g>
+<g transform="translate(340 24)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Arctic Siberia</text><text class="c-small" x="80.0" y="40" text-anchor="middle">sled dogs ~9,500</text></g>
+<g transform="translate(570 84)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Americas</text><text class="c-small" x="80.0" y="40" text-anchor="middle">at least ~10,000</text></g>
+<g transform="translate(370 244)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Southeast Asia</text><text class="c-small" x="80.0" y="40" text-anchor="middle">with seafarers</text></g>
+<g transform="translate(570 274)"><rect width="160" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="80.0" y="22" text-anchor="middle">Australia</text><text class="c-small" x="80.0" y="40" text-anchor="middle">dingoes ≥3,300</text></g>
+<text class="c-small" x="24" y="356" font-style="italic">Schematic, not to scale. Years are before today; the place of domestication is still debated.</text>
+</svg>

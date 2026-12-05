@@ -162,6 +162,7 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="3zjA_kgWwWtKa8r9DeS8q9piknwXeNCRU3KH_LEcOmY">  <!-- Google Search Console ownership; keep -->
   <title>{html.escape(full_title)}</title>
   <meta name="description" content="{desc}">
   {robots}<link rel="canonical" href="{SITE}{url}">

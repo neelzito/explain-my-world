@@ -233,6 +233,7 @@ def main() -> None:
     for d in OUTPUT_DIRS:
         shutil.rmtree(ROOT / d, ignore_errors=True)
     count = 0
+    indexable: list[str] = []
     for src in sorted(SRC.rglob("*.html")):
         rel = src.relative_to(SRC)
         lang = rel.parts[0]
@@ -244,7 +245,17 @@ def main() -> None:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(layout(lang, url_for(rel), meta, body), encoding="utf-8")
         count += 1
-    print(f"Built {count} pages.")
+        if meta.get("noindex") != "true":
+            indexable.append(url_for(rel))
+    # Sitemap + robots.txt: only pages that search engines may index
+    urls = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in indexable)
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n',
+        encoding="utf-8",
+    )
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
+    print(f"Built {count} pages ({len(indexable)} in sitemap).")
 
 
 if __name__ == "__main__":

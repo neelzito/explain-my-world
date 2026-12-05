@@ -1,0 +1,31 @@
+<svg class="chart" viewBox="0 0 760 290" role="img" aria-labelledby="ed-t ed-d">
+<title id="ed-t">If Earth's 4.5-billion-year history were one day…</title><desc id="ed-d">Earth's history compressed into 24 hours: life appears around 5:30 in the morning, dinosaurs at 22:47, they die out at 23:39. The first upright-walking human relatives appear at 23:57:47, Homo sapiens only 6 seconds before midnight.</desc>
+<text class="c-title" x="30" y="24">If Earth's 4.5-billion-year history were one day…</text>
+<rect x="30" y="72" width="700" height="18" rx="9" fill="var(--line)"/>
+<line x1="728" y1="90" x2="728" y2="134" stroke="var(--history)" stroke-width="1.5"/>
+<path d="M728,134 L30,180 L730,180 Z" fill="var(--history-soft)" opacity=".7"/>
+<circle cx="30.0" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="30.0" y="46" text-anchor="start">00:00</text>
+<text class="c-small" x="30.0" y="60" text-anchor="start">Earth forms</text>
+<circle cx="190.4" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="190.4" y="46" text-anchor="middle">~05:30</text>
+<text class="c-small" x="190.4" y="60" text-anchor="middle">First life</text>
+<circle cx="694.5" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="694.5" y="46" text-anchor="end">22:47</text>
+<text class="c-small" x="694.5" y="60" text-anchor="end">First dinosaurs</text>
+<circle cx="719.8" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="719.8" y="110" text-anchor="end">23:39</text>
+<text class="c-small" x="719.8" y="124" text-anchor="end">Dinosaurs die out</text>
+<rect x="30" y="180" width="700" height="18" rx="9" fill="var(--history-soft)" stroke="var(--history)" stroke-width="1"/>
+<text class="c-small" x="30" y="168" font-style="italic">…the human story fits into the last 3 minutes</text>
+<text class="c-tick" x="30" y="216">23:57:00</text><text class="c-tick" x="730" y="216" text-anchor="end">24:00</text>
+<circle cx="212.8" cy="189" r="6" fill="var(--germany)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="212.8" y="246" text-anchor="middle">23:57:47</text>
+<text class="c-label" x="212.8" y="264" text-anchor="middle">First upright walkers</text>
+<circle cx="523.9" cy="189" r="6" fill="var(--germany)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="523.9" y="246" text-anchor="middle">23:59:07</text>
+<text class="c-label" x="523.9" y="264" text-anchor="middle">First Homo</text>
+<circle cx="706.7" cy="189" r="6" fill="var(--history)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="706.7" y="246" text-anchor="end">23:59:54</text>
+<text class="c-label" x="706.7" y="264" text-anchor="end">Homo sapiens</text>
+</svg>

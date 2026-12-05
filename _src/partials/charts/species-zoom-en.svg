@@ -1,0 +1,42 @@
+<svg class="chart" viewBox="0 0 760 314" role="img" aria-labelledby="sp-zoom-t sp-zoom-d">
+<title id="sp-zoom-t">Zoomed in: the last million years</title><desc id="sp-zoom-d">Bar chart of human species in the last million years. Around 100,000 years ago several human species lived at the same time.</desc>
+<text class="c-title" x="210" y="24">Zoomed in: the last million years</text>
+<rect x="210" y="36" width="12" height="12" rx="3" fill="var(--knowledge)"/>
+<text class="c-small" x="227" y="46">Early upright walkers</text>
+<rect x="383.6" y="36" width="12" height="12" rx="3" fill="var(--muted)"/>
+<text class="c-small" x="400.6" y="46">Paranthropus</text>
+<rect x="497.8" y="36" width="12" height="12" rx="3" fill="var(--germany)"/>
+<text class="c-small" x="514.8" y="46">Genus Homo</text>
+<rect x="598.8" y="36" width="12" height="12" rx="3" fill="var(--history)"/>
+<text class="c-small" x="615.8" y="46">Us</text>
+<line class="c-grid" x1="210.0" y1="56" x2="210.0" y2="250"/>
+<text class="c-tick" x="210.0" y="268" text-anchor="middle">1</text>
+<line class="c-grid" x1="315.2" y1="56" x2="315.2" y2="250"/>
+<text class="c-tick" x="315.2" y="268" text-anchor="middle">0.8</text>
+<line class="c-grid" x1="420.4" y1="56" x2="420.4" y2="250"/>
+<text class="c-tick" x="420.4" y="268" text-anchor="middle">0.6</text>
+<line class="c-grid" x1="525.6" y1="56" x2="525.6" y2="250"/>
+<text class="c-tick" x="525.6" y="268" text-anchor="middle">0.4</text>
+<line class="c-grid" x1="630.8" y1="56" x2="630.8" y2="250"/>
+<text class="c-tick" x="630.8" y="268" text-anchor="middle">0.2</text>
+<line class="c-grid" x1="736.0" y1="56" x2="736.0" y2="250"/>
+<text class="c-tick" x="736.0" y="268" text-anchor="middle">today</text>
+<text class="c-small" x="473.0" y="290" text-anchor="middle">million years ago</text>
+<text class="c-label" x="200" y="79.0" text-anchor="end">Homo erectus</text>
+<rect x="210.0" y="67.0" width="468.1" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="105.0" text-anchor="end">Neanderthals</text>
+<rect x="525.6" y="93.0" width="189.4" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="131.0" text-anchor="end">Denisovans</text>
+<line x1="210.0" y1="127.0" x2="578.2" y2="127.0" stroke="var(--germany)" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="round" opacity=".7"/>
+<rect x="578.2" y="119.0" width="142.0" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="157.0" text-anchor="end">Homo naledi</text>
+<rect x="559.8" y="145.0" width="52.1" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="183.0" text-anchor="end">H. floresiensis (“Hobbit”)</text>
+<line x1="367.8" y1="179.0" x2="683.4" y2="179.0" stroke="var(--germany)" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="round" opacity=".7"/>
+<rect x="683.4" y="171.0" width="26.3" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="209.0" text-anchor="end">Homo luzonensis</text>
+<rect x="700.8" y="197.0" width="8.9" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label c-us" x="200" y="235.0" text-anchor="end">Homo sapiens (us)</text>
+<rect x="578.2" y="223.0" width="157.8" height="16" rx="5" fill="var(--history)"/>
+<text class="c-small" x="736" y="290" text-anchor="end" font-style="italic">dashed = possible earlier relatives</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg class="chart" viewBox="0 0 760 380" role="img" aria-labelledby="rt-t rt-d">
+<title id="rt-t">How Homo sapiens spread around the world</title><desc id="rt-d">Schematic map: Homo sapiens appears in Africa about 300,000 years ago, spreads through the Middle East, reaches Asia and Australia by about 50,000 years ago, Europe by about 45,000 and the Americas by about 21,000 years ago.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--history)"/></marker></defs>
+<text class="c-title" x="24" y="26">How Homo sapiens spread around the world</text>
+<path d="M319,260 Q340,224 361,215" fill="none" stroke="var(--history)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr)" opacity=".85"/>
+<path d="M352,155 Q330,124 308,120" fill="none" stroke="var(--history)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr)" opacity=".85"/>
+<path d="M446,155 Q465,131 484,135" fill="none" stroke="var(--history)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr)" opacity=".85"/>
+<path d="M546,135 Q560,188 574,270" fill="none" stroke="var(--history)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr)" opacity=".85"/>
+<path d="M580,135 Q610,144 640,180" fill="none" stroke="var(--history)" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arr)" opacity=".85"/>
+<g transform="translate(195 64)"><rect width="150" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="75.0" y="22" text-anchor="middle">Europe</text><text class="c-small" x="75.0" y="40" text-anchor="middle">by ~45,000</text></g>
+<g transform="translate(315 159)"><rect width="150" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="75.0" y="22" text-anchor="middle">Middle East</text><text class="c-small" x="75.0" y="40" text-anchor="middle">from ~190,000 (early visits)</text></g>
+<g transform="translate(205 264)"><rect width="170" height="52" rx="12" fill="var(--history-soft)" stroke="var(--history)"/><text class="c-label" x="85.0" y="22" text-anchor="middle">Africa</text><text class="c-small" x="85.0" y="40" text-anchor="middle">300,000 years ago</text></g>
+<g transform="translate(465 79)"><rect width="150" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="75.0" y="22" text-anchor="middle">Asia</text><text class="c-small" x="75.0" y="40" text-anchor="middle">by ~50,000</text></g>
+<g transform="translate(505 274)"><rect width="150" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="75.0" y="22" text-anchor="middle">Australia</text><text class="c-small" x="75.0" y="40" text-anchor="middle">by ~50,000</text></g>
+<g transform="translate(605 184)"><rect width="150" height="52" rx="12" fill="var(--surface)" stroke="var(--line-strong)"/><text class="c-label" x="75.0" y="22" text-anchor="middle">Americas</text><text class="c-small" x="75.0" y="40" text-anchor="middle">by ~21,000</text></g>
+<text class="c-small" x="24" y="190" font-style="italic">Mixing with Neanderthals ~47,000 years ago ↔</text>
+<text class="c-small" x="24" y="366" font-style="italic">Schematic, not to scale. Dates are the earliest broadly accepted evidence and are still debated.</text>
+</svg>

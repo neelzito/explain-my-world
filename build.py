@@ -22,6 +22,7 @@ GitHub Pages serves.
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import pathlib
 import re
@@ -131,6 +132,11 @@ def url_for(rel: pathlib.Path) -> str:
     return "/" + "/".join(parts)
 
 
+def asset_version(rel: str) -> str:
+    """Short content hash, so browsers fetch CSS/JS again whenever they change."""
+    return hashlib.sha1((ROOT / rel).read_bytes()).hexdigest()[:8]
+
+
 def layout(lang: str, url: str, meta: dict, body: str) -> str:
     t = T[lang]
     other = "de" if lang == "en" else "en"
@@ -170,8 +176,8 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
   <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="{FAVICON}">
-  <link rel="stylesheet" href="/assets/css/site.css">
-  <script src="/assets/js/site.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/site.css?v={asset_version('assets/css/site.css')}">
+  <script src="/assets/js/site.js?v={asset_version('assets/js/site.js')}" defer></script>
 </head>
 <body class="{body_class}">
   <a class="skip" href="#main">{t['skip']}</a>

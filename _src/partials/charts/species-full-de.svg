@@ -1,0 +1,60 @@
+<svg class="chart" viewBox="0 0 760 496" role="img" aria-labelledby="sp-full-t sp-full-d">
+<title id="sp-full-t">Sieben Millionen Jahre Menschenfamilie</title><desc id="sp-full-d">Balkendiagramm der Arten der Menschenfamilie in den letzten sieben Millionen Jahren. Oft lebten mehrere Arten gleichzeitig.</desc>
+<text class="c-title" x="210" y="24">Sieben Millionen Jahre Menschenfamilie</text>
+<rect x="210" y="36" width="12" height="12" rx="3" fill="var(--knowledge)"/>
+<text class="c-small" x="227" y="46">Frühe Aufrechtgeher</text>
+<rect x="370.4" y="36" width="12" height="12" rx="3" fill="var(--muted)"/>
+<text class="c-small" x="387.4" y="46">Paranthropus</text>
+<rect x="484.59999999999997" y="36" width="12" height="12" rx="3" fill="var(--germany)"/>
+<text class="c-small" x="501.59999999999997" y="46">Gattung Homo</text>
+<rect x="598.8" y="36" width="12" height="12" rx="3" fill="var(--history)"/>
+<text class="c-small" x="615.8" y="46">Wir</text>
+<line class="c-grid" x1="245.1" y1="56" x2="245.1" y2="432"/>
+<text class="c-tick" x="245.1" y="450" text-anchor="middle">7</text>
+<line class="c-grid" x1="315.2" y1="56" x2="315.2" y2="432"/>
+<text class="c-tick" x="315.2" y="450" text-anchor="middle">6</text>
+<line class="c-grid" x1="385.3" y1="56" x2="385.3" y2="432"/>
+<text class="c-tick" x="385.3" y="450" text-anchor="middle">5</text>
+<line class="c-grid" x1="455.5" y1="56" x2="455.5" y2="432"/>
+<text class="c-tick" x="455.5" y="450" text-anchor="middle">4</text>
+<line class="c-grid" x1="525.6" y1="56" x2="525.6" y2="432"/>
+<text class="c-tick" x="525.6" y="450" text-anchor="middle">3</text>
+<line class="c-grid" x1="595.7" y1="56" x2="595.7" y2="432"/>
+<text class="c-tick" x="595.7" y="450" text-anchor="middle">2</text>
+<line class="c-grid" x1="665.9" y1="56" x2="665.9" y2="432"/>
+<text class="c-tick" x="665.9" y="450" text-anchor="middle">1</text>
+<line class="c-grid" x1="736.0" y1="56" x2="736.0" y2="432"/>
+<text class="c-tick" x="736.0" y="450" text-anchor="middle">heute</text>
+<text class="c-small" x="473.0" y="472" text-anchor="middle">Millionen Jahre vor heute</text>
+<text class="c-label" x="200" y="79.0" text-anchor="end">Sahelanthropus</text>
+<rect x="231.0" y="67.0" width="28.1" height="16" rx="5" fill="var(--knowledge)"/>
+<text class="c-label" x="200" y="105.0" text-anchor="end">Orrorin</text>
+<rect x="308.2" y="93.0" width="28.1" height="16" rx="5" fill="var(--knowledge)"/>
+<text class="c-label" x="200" y="131.0" text-anchor="end">Ardipithecus</text>
+<rect x="329.2" y="119.0" width="98.2" height="16" rx="5" fill="var(--knowledge)"/>
+<text class="c-label" x="200" y="157.0" text-anchor="end">Australopithecus anamensis</text>
+<rect x="441.4" y="145.0" width="28.1" height="16" rx="5" fill="var(--knowledge)"/>
+<text class="c-label" x="200" y="183.0" text-anchor="end">Au. afarensis („Lucy“)</text>
+<rect x="462.5" y="171.0" width="70.1" height="16" rx="5" fill="var(--knowledge)"/>
+<text class="c-label" x="200" y="209.0" text-anchor="end">Paranthropus</text>
+<rect x="546.6" y="197.0" width="105.2" height="16" rx="5" fill="var(--muted)"/>
+<text class="c-label" x="200" y="235.0" text-anchor="end">Früher Homo / H. habilis</text>
+<rect x="539.6" y="223.0" width="98.2" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="261.0" text-anchor="end">Homo erectus</text>
+<rect x="595.7" y="249.0" width="132.6" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="287.0" text-anchor="end">Neandertaler</text>
+<rect x="707.9" y="275.0" width="25.2" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="313.0" text-anchor="end">Denisova-Menschen</text>
+<line x1="665.9" y1="309.0" x2="715.0" y2="309.0" stroke="var(--germany)" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="round" opacity=".7"/>
+<rect x="715.0" y="301.0" width="18.9" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="339.0" text-anchor="end">Homo naledi</text>
+<rect x="712.5" y="327.0" width="6.9" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="365.0" text-anchor="end">H. floresiensis („Hobbit“)</text>
+<line x1="686.9" y1="361.0" x2="729.0" y2="361.0" stroke="var(--germany)" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="round" opacity=".7"/>
+<rect x="729.0" y="353.0" width="5.0" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label" x="200" y="391.0" text-anchor="end">Homo luzonensis</text>
+<rect x="731.3" y="379.0" width="5.0" height="16" rx="5" fill="var(--germany)"/>
+<text class="c-label c-us" x="200" y="417.0" text-anchor="end">Homo sapiens (wir)</text>
+<rect x="715.0" y="405.0" width="21.0" height="16" rx="5" fill="var(--history)"/>
+<text class="c-small" x="736" y="472" text-anchor="end" font-style="italic">gestrichelt = mögliche frühere Verwandte</text>
+</svg>

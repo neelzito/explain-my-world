@@ -1,0 +1,31 @@
+<svg class="chart" viewBox="0 0 760 290" role="img" aria-labelledby="ed-t ed-d">
+<title id="ed-t">Wäre die 4,5 Milliarden Jahre lange Erdgeschichte ein Tag …</title><desc id="ed-d">Die Erdgeschichte auf 24 Stunden verkürzt: Leben entsteht gegen 5:30 Uhr morgens, Dinosaurier um 22:47 Uhr, sie sterben um 23:39 Uhr aus. Die ersten aufrecht gehenden Verwandten des Menschen erscheinen um 23:57:47 Uhr, Homo sapiens erst 6 Sekunden vor Mitternacht.</desc>
+<text class="c-title" x="30" y="24">Wäre die 4,5 Milliarden Jahre lange Erdgeschichte ein Tag …</text>
+<rect x="30" y="72" width="700" height="18" rx="9" fill="var(--line)"/>
+<line x1="728" y1="90" x2="728" y2="134" stroke="var(--history)" stroke-width="1.5"/>
+<path d="M728,134 L30,180 L730,180 Z" fill="var(--history-soft)" opacity=".7"/>
+<circle cx="30.0" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="30.0" y="46" text-anchor="start">00:00</text>
+<text class="c-small" x="30.0" y="60" text-anchor="start">Die Erde entsteht</text>
+<circle cx="190.4" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="190.4" y="46" text-anchor="middle">~05:30</text>
+<text class="c-small" x="190.4" y="60" text-anchor="middle">Erstes Leben</text>
+<circle cx="694.5" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="694.5" y="46" text-anchor="end">22:47</text>
+<text class="c-small" x="694.5" y="60" text-anchor="end">Erste Dinosaurier</text>
+<circle cx="719.8" cy="81" r="6" fill="var(--knowledge)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="719.8" y="110" text-anchor="end">23:39</text>
+<text class="c-small" x="719.8" y="124" text-anchor="end">Dinosaurier sterben aus</text>
+<rect x="30" y="180" width="700" height="18" rx="9" fill="var(--history-soft)" stroke="var(--history)" stroke-width="1"/>
+<text class="c-small" x="30" y="168" font-style="italic">… passt die Menschengeschichte in die letzten 3 Minuten</text>
+<text class="c-tick" x="30" y="216">23:57:00</text><text class="c-tick" x="730" y="216" text-anchor="end">24:00</text>
+<circle cx="212.8" cy="189" r="6" fill="var(--germany)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="212.8" y="246" text-anchor="middle">23:57:47</text>
+<text class="c-label" x="212.8" y="264" text-anchor="middle">Erste Aufrechtgeher</text>
+<circle cx="523.9" cy="189" r="6" fill="var(--germany)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="523.9" y="246" text-anchor="middle">23:59:07</text>
+<text class="c-label" x="523.9" y="264" text-anchor="middle">Erster Homo</text>
+<circle cx="706.7" cy="189" r="6" fill="var(--history)" stroke="var(--paper)" stroke-width="2"/>
+<text class="c-tick" x="706.7" y="246" text-anchor="end">23:59:54</text>
+<text class="c-label" x="706.7" y="264" text-anchor="end">Homo sapiens</text>
+</svg>

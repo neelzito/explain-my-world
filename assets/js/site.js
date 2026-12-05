@@ -22,6 +22,41 @@
     });
   }
 
+  // Chart view toggles (e.g. "7 million years" / "last million years")
+  document.querySelectorAll("[data-chart-tabs]").forEach((group) => {
+    const fig = group.closest("figure");
+    const buttons = [...group.querySelectorAll("button")];
+    buttons.forEach((b) =>
+      b.addEventListener("click", () => {
+        buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        fig.querySelectorAll("[data-chart-view]").forEach((v) => (v.hidden = v.dataset.chartView !== b.dataset.view));
+      })
+    );
+  });
+
+  // Scroll-aware context bar: sections with data-ctx-* update the chips
+  const ctxSections = [...document.querySelectorAll("[data-ctx-when]")];
+  if (ctxSections.length && "IntersectionObserver" in window) {
+    const chips = {
+      where: document.querySelector('[data-ctx="where"]'),
+      when: document.querySelector('[data-ctx="when"]'),
+      era: document.querySelector('[data-ctx="era"]'),
+    };
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          const s = e.target.dataset;
+          if (chips.where && s.ctxWhere) chips.where.textContent = "📍 " + s.ctxWhere;
+          if (chips.when && s.ctxWhen) chips.when.textContent = "🗓 " + s.ctxWhen;
+          if (chips.era && s.ctxEra) chips.era.textContent = s.ctxEra;
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    ctxSections.forEach((s) => io.observe(s));
+  }
+
   // Zoom-out dialog: the "always give context" module
   const dialog = document.getElementById("zoom");
   if (dialog && typeof dialog.showModal === "function") {

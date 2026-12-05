@@ -1,0 +1,26 @@
+<svg class="chart" viewBox="0 0 640 318" role="img" aria-labelledby="br-t br-d">
+<title id="br-t">How big were their brains?</title><desc id="br-d">Bar chart of average brain volume. Chimpanzee about 400, Lucy's species about 450, Homo habilis about 610, Homo erectus about 900, the 'Hobbit' about 420, Neanderthals about 1450 and Homo sapiens about 1350 cubic centimetres.</desc>
+<text class="c-title" x="140" y="22">How big were their brains?</text>
+<text class="c-small" x="140" y="40">cm³ (approximate average)</text>
+<text class="c-label" x="130" y="72.0" text-anchor="end">Chimpanzee</text>
+<rect x="140" y="57.0" width="107.5" height="20" rx="6" fill="var(--muted)"/>
+<text class="c-value" x="255.5" y="72.0">~400</text>
+<text class="c-label" x="130" y="106.0" text-anchor="end">Au. afarensis</text>
+<rect x="140" y="91.0" width="120.9" height="20" rx="6" fill="var(--knowledge)"/>
+<text class="c-value" x="268.9" y="106.0">~450</text>
+<text class="c-label" x="130" y="140.0" text-anchor="end">Homo habilis</text>
+<rect x="140" y="125.0" width="163.9" height="20" rx="6" fill="var(--germany)"/>
+<text class="c-value" x="311.9" y="140.0">~610</text>
+<text class="c-label" x="130" y="174.0" text-anchor="end">Homo erectus</text>
+<rect x="140" y="159.0" width="241.9" height="20" rx="6" fill="var(--germany)"/>
+<text class="c-value" x="389.9" y="174.0">~900</text>
+<text class="c-label" x="130" y="208.0" text-anchor="end">H. floresiensis</text>
+<rect x="140" y="193.0" width="112.9" height="20" rx="6" fill="var(--germany)"/>
+<text class="c-value" x="260.9" y="208.0">~420</text>
+<text class="c-label" x="130" y="242.0" text-anchor="end">Neanderthals</text>
+<rect x="140" y="227.0" width="389.7" height="20" rx="6" fill="var(--germany)"/>
+<text class="c-value" x="537.7" y="242.0">~1,450</text>
+<text class="c-label" x="130" y="276.0" text-anchor="end">Homo sapiens</text>
+<rect x="140" y="261.0" width="362.8" height="20" rx="6" fill="var(--history)"/>
+<text class="c-value" x="510.8" y="276.0">~1,350</text>
+</svg>

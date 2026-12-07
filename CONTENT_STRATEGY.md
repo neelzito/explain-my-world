@@ -13,7 +13,7 @@
 
 Subjects range from prehistory to pension policy. What ties them together is the **method**: every topic is explained with the same visual language, the same building blocks and the same care for context and sources. The brand is the method, not one particular subject.
 
-The website (www.explainmyworld.com) and the iOS/macOS app share one brand and one content base.
+The website (www.explainmyworld.com) and the **Explain my World** app suite (starting with *Explain my World: Atlas*, developed in the sibling private `explain-my-world-apps` repository) share one brand, visual language, and content base.
 
 ---
 
@@ -235,3 +235,4 @@ Explain my World is part of a small family of explainer sites by the same maker:
 | 2026-12-05 | AI podcasts noted as a future format (Phase 2); technical approach open |
 | 2026-12-05 | Sister sites (dogsizecomparison.com, animalsize.com) stay part of the universe; linked in Phase 1 |
 | 2026-12-05 | German texts never use gender-neutral forms: generic masculine only |
+| 2026-12-07 | Brand-first app suite naming (`Explain my World: <Topic>` / short localized Home Screen names) and 2-repo split (`explain-my-world` public web + `explain-my-world-apps` private monorepo) |

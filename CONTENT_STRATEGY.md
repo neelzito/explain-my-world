@@ -236,3 +236,4 @@ Explain my World is part of a small family of explainer sites by the same maker:
 | 2026-12-05 | Sister sites (dogsizecomparison.com, animalsize.com) stay part of the universe; linked in Phase 1 |
 | 2026-12-05 | German texts never use gender-neutral forms: generic masculine only |
 | 2026-12-07 | Brand-first app suite naming (`Explain my World: <Topic>` / short localized Home Screen names) and 2-repo split (`explain-my-world` public web + `explain-my-world-apps` private monorepo) |
+| 2026-12-10 | Space's Sky Finder spun off as a free standalone app, *Explain my World: Constellations* (DE: *Sternbilder*); free as a traction funnel in a crowded category. Sets itself apart through the method: tap a star/constellation for a short explainer, myths and astronomy history (pillar C), each ending in "go deeper" links to Space and explainmyworld.com. Sky Finder stays in Space; sky engine shared as a Swift package |

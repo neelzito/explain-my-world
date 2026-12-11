@@ -541,3 +541,5 @@ figure { margin-left: 0; margin-right: 0; }
 .article-hero .eyebrow a { color: inherit; }
 
 .ctx-zoom { text-decoration: none; }
+
+.nav-atlas { --pillar: var(--germany); }

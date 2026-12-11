@@ -53,7 +53,7 @@ T = {
         "skip": "Skip to content",
         "nav": [
             ("knowledge", "/en/knowledge/", "Knowledge"),
-            ("germany", "/en/germany/", "Germany Explained"),
+            ("atlas", "/en/explore/atlas/", "Atlas"),
             ("history", "/en/history/", "History Bites"),
             ("about", "/en/about/", "About"),
         ],
@@ -72,7 +72,7 @@ T = {
         "skip": "Zum Inhalt springen",
         "nav": [
             ("knowledge", "/de/wissen/", "Wissen"),
-            ("germany", "/de/deutschland/", "Deutschland erklärt"),
+            ("atlas", "/de/entdecken/atlas/", "Weltatlas"),
             ("history", "/de/geschichte/", "Geschichte kompakt"),
             ("about", "/de/ueber-uns/", "Über uns"),
         ],

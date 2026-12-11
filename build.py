@@ -168,7 +168,7 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
   {robots}<link rel="canonical" href="{SITE}{url}">
   <link rel="alternate" hreflang="en" href="{SITE}{en_url}">
   <link rel="alternate" hreflang="de" href="{SITE}{de_url}">
-  <link rel="alternate" hreflang="x-default" href="{SITE}/">
+  <link rel="alternate" hreflang="x-default" href="{SITE}{en_url}">
   <meta property="og:title" content="{html.escape(title, quote=True)}">
   <meta property="og:description" content="{desc}">
   <meta property="og:url" content="{SITE}{url}">

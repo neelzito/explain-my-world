@@ -1,0 +1,13 @@
+{
+  "_about": "App Store links used for calls-to-action on the website. Leave app_store_url empty until the app is live; pages then say 'Coming soon to the App Store'.",
+  "atlas": {
+    "name": {"en": "Explain my World: Atlas", "de": "Explain my World: Weltatlas"},
+    "devices": {"en": "for iPad, iPhone and Mac", "de": "für iPad, iPhone und Mac"},
+    "app_store_url": ""
+  },
+  "space": {
+    "name": {"en": "Explain my World: Space", "de": "Explain my World: Weltraum"},
+    "devices": {"en": "for iPad, iPhone and Mac", "de": "für iPad, iPhone und Mac"},
+    "app_store_url": "https://apps.apple.com/app/id6845380141"
+  }
+}

@@ -193,3 +193,10 @@
 .tool-card .gold{margin-top:auto}
 .tool-card:hover .gold,.tool-card:focus-visible .gold{background:#ffe5a7}
 @media(max-width:720px){.tool-grid{grid-template-columns:1fr}}
+.daily:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:32px clamp(14px,3vw,24px) 0;padding:24px;border-radius:22px;background:var(--cream)}
+.daily>div{flex:1 1 300px}
+.daily small{display:block;color:#92401b;font-weight:850;margin-bottom:6px}
+.daily a{font:660 clamp(22px,3vw,32px)/1.15 var(--serif);letter-spacing:-.03em;color:var(--ink);text-decoration:none}
+.daily a:hover{text-decoration:underline}
+.daily button{border:0;cursor:pointer}
+.wrap:has(.daily:not([hidden]))+.tool-grid{padding-top:28px}

@@ -28,33 +28,24 @@ import pathlib
 import re
 import shutil
 
+from _src import worlds
+
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "_src" / "pages"
 SITE = "https://www.explainmyworld.com"
 OUTPUT_DIRS = ["en", "de"]  # fully regenerated on every build
 
-LOGO = (
-    '<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1f3a5f"/>'
-    '<rect x="7" y="17" width="4" height="8" rx="1" fill="#f2b544"/>'
-    '<rect x="14" y="11" width="4" height="14" rx="1" fill="#fff"/>'
-    '<rect x="21" y="7" width="4" height="18" rx="1" fill="#7fb3d5"/></svg>'
-)
-FAVICON = (
-    "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
-    "%3Crect width='32' height='32' rx='7' fill='%231f3a5f'/%3E"
-    "%3Crect x='7' y='17' width='4' height='8' rx='1' fill='%23f2b544'/%3E"
-    "%3Crect x='14' y='11' width='4' height='14' rx='1' fill='%23fff'/%3E"
-    "%3Crect x='21' y='7' width='4' height='18' rx='1' fill='%237fb3d5'/%3E%3C/svg%3E"
-)
+LOGO = '<img src="/assets/star.svg" alt="" width="32" height="32">'
+FAVICON = "/assets/star.svg"
 
 T = {
     "en": {
         "home": "/en/",
         "skip": "Skip to content",
         "nav": [
-            ("knowledge", "/en/knowledge/", "Knowledge"),
-            ("atlas", "/en/explore/atlas/", "Atlas"),
-            ("history", "/en/history/", "History Bites"),
+            ("apps", "/en/apps/", "Apps"),
+            ("explore", "/en/explore/", "Explore"),
+            ("parents", "/en/parents-teachers/", "Parents &amp; Teachers"),
             ("about", "/en/about/", "About"),
         ],
         "menu": "Menu",
@@ -64,16 +55,16 @@ T = {
         "universe": "More from our universe",
         "dogs": ("Dog Size Comparison", "Dog breeds side by side, to scale."),
         "animals": ("Animal Size", "Wild and prehistoric animals, to scale."),
-        "legal": [("/en/legal-notice/", "Publisher"), ("/en/privacy/", "Privacy")],
+        "legal": [("/en/privacy/#support", "Support"), ("/en/legal-notice/", "Publisher"), ("/en/privacy/", "Privacy")],
         "sections": "Sections",
     },
     "de": {
         "home": "/de/",
         "skip": "Zum Inhalt springen",
         "nav": [
-            ("knowledge", "/de/wissen/", "Wissen"),
-            ("atlas", "/de/entdecken/atlas/", "Weltatlas"),
-            ("history", "/de/geschichte/", "Geschichte kompakt"),
+            ("apps", "/de/apps/", "Apps"),
+            ("explore", "/de/entdecken/", "Entdecken"),
+            ("parents", "/de/eltern-lehrkraefte/", "Eltern &amp; Lehrkräfte"),
             ("about", "/de/ueber-uns/", "Über uns"),
         ],
         "menu": "Menü",
@@ -83,7 +74,7 @@ T = {
         "universe": "Mehr aus unserem Universum",
         "dogs": ("Dog Size Comparison", "Hunderassen im direkten Größenvergleich."),
         "animals": ("Animal Size", "Wilde und urzeitliche Tiere im Größenvergleich."),
-        "legal": [("/de/impressum/", "Impressum"), ("/de/datenschutz/", "Datenschutz")],
+        "legal": [("/de/datenschutz/#support", "Support"), ("/de/impressum/", "Impressum"), ("/de/datenschutz/", "Datenschutz")],
         "sections": "Rubriken",
     },
 }
@@ -174,10 +165,11 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
   <meta property="og:url" content="{SITE}{url}">
   <meta property="og:type" content="{'article' if 'article' in body_class else 'website'}">
   <meta property="og:locale" content="{'en_US' if lang == 'en' else 'de_DE'}">
-  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0b1c32">
+  <meta property="og:image" content="{SITE}{meta.get('image', '/assets/worlds/atlas-960.webp')}">
   <link rel="icon" href="{FAVICON}">
   <link rel="stylesheet" href="/assets/css/site.css?v={asset_version('assets/css/site.css')}">
+  <link rel="stylesheet" href="/assets/css/worlds.css?v={asset_version('assets/css/worlds.css')}">
   <script src="/assets/js/site.js?v={asset_version('assets/js/site.js')}" defer></script>
 </head>
 <body class="{body_class}">
@@ -202,6 +194,7 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
   </main>
 
   <footer class="site-footer">
+    {worlds.shelf(lang)}
     <div class="wrap footer-grid">
       <div>
         <a class="logo" href="{t['home']}">{LOGO}<span>Explain my World</span></a>
@@ -241,6 +234,10 @@ def main() -> None:
         if lang not in T:
             raise SystemExit(f"{src}: first folder must be a language (en/de)")
         meta, body = parse(src)
+        if "{{ panorama }}" in body:
+            body = body.replace("{{ panorama }}", worlds.panorama(lang))
+        if "{{ activities }}" in body:
+            body = body.replace("{{ activities }}", worlds.activities(lang))
         body = expand(body)
         out = ROOT / rel
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -248,6 +245,14 @@ def main() -> None:
         count += 1
         if meta.get("noindex") != "true":
             indexable.append(url_for(rel))
+    for url, meta, body in worlds.pages():
+        out = ROOT / url.strip("/") / "index.html"
+        if out.exists():
+            raise SystemExit(f"Duplicate page: {url}")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(layout(url.split("/")[1], url, meta, body), encoding="utf-8")
+        count += 1
+        indexable.append(url)
     # Sitemap + robots.txt: only pages that search engines may index
     urls = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in indexable)
     (ROOT / "sitemap.xml").write_text(

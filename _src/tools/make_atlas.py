@@ -54,7 +54,7 @@ T = {
         "note": "Good to know", "meanwhile": "Meanwhile in the world", "countries_n": "{n} countries and territories",
         "more_in": "More in {c}", "back_to": "Back to {c}", "back_hub": "All continents",
         "cta_title": "Explore the whole world in the app", "cta_text": "The Atlas app adds an interactive map, read-aloud narration, quizzes and passport stamps. No ads, no tracking, works offline.",
-        "cta_button": "Get Atlas on the App Store", "cta_soon": "Coming soon to the App Store",
+        "cta_button": "Explore the Atlas app",
         "million": "million", "billion": "billion", "about": "about", "today": "Today", "people": "people",
         "map_alt": "Map highlighting {x}", "map_policy": "Map shows borders as they are on the ground today. Disputed areas are not marked as belonging to any side.",
         "people_short": "people",
@@ -72,7 +72,7 @@ T = {
         "note": "Gut zu wissen", "meanwhile": "Währenddessen in der Welt", "countries_n": "{n} Länder und Gebiete",
         "more_in": "Mehr aus {c}", "back_to": "Zurück zu {c}", "back_hub": "Alle Kontinente",
         "cta_title": "Die ganze Welt in der App entdecken", "cta_text": "Die Weltatlas-App bietet eine interaktive Karte, Vorlesestimme, Quizze und Reisepass-Stempel. Ohne Werbung, ohne Tracking, funktioniert offline.",
-        "cta_button": "Weltatlas im App Store laden", "cta_soon": "Bald im App Store",
+        "cta_button": "Weltatlas-App entdecken",
         "million": "Millionen", "billion": "Milliarden", "about": "etwa", "today": "Heute", "people": "Menschen",
         "map_alt": "Karte mit hervorgehobenem Gebiet: {x}", "map_policy": "Die Karte zeigt Grenzen so, wie sie heute vor Ort verlaufen. Umstrittene Gebiete werden keiner Seite zugeordnet.",
         "people_short": "Einw.",
@@ -221,10 +221,9 @@ def front(title: str, desc: str, alt: str) -> str:
 
 def cta(lang: str) -> str:
     t = T[lang]
-    url = APPDATA.get("app_store_url")
-    btn = (f'<a class="btn btn-primary" href="{esc(url)}">{t["cta_button"]} ↗</a>' if url
-           else f'<span class="btn btn-ghost" aria-disabled="true">{t["cta_soon"]}</span>')
-    return (f'<aside class="app-cta"><div class="app-cta-icon" aria-hidden="true">🌍</div>'
+    url = f'/{lang}/apps/{APPDATA["slug"][lang]}/'
+    btn = f'<a class="btn btn-primary" href="{url}">{t["cta_button"]} →</a>'
+    return (f'<aside class="app-cta"><img class="app-cta-icon" src="/assets/worlds/atlas-160.webp" alt="">'
             f'<div><small>{esc(APPDATA["name"][lang])} · {esc(APPDATA["devices"][lang])}</small>'
             f'<h2>{t["cta_title"]}</h2><p>{t["cta_text"]}</p>{btn}</div></aside>')
 

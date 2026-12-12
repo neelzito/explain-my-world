@@ -101,3 +101,47 @@
     if (tabs[0]) select(tabs[0].dataset.level);
   }
 })();
+
+// Keep the navigation and full-size screenshot links usable without scripts.
+const menu = document.querySelector(".site-nav");
+if (menu) {
+  menu.classList.add("enhanced");
+  const button = menu.querySelector("button");
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && menu.classList.contains("open")) {
+      button.click();
+      button.focus();
+    }
+  });
+  document.addEventListener("click", event => {
+    if (menu.classList.contains("open") && !menu.contains(event.target)) button.click();
+  });
+}
+
+const viewer = document.querySelector(".viewer");
+if (viewer && viewer.showModal) {
+  const links = [...document.querySelectorAll(".shots a")];
+  const image = viewer.querySelector("img");
+  let current = 0;
+  function show(index) {
+    current = (index + links.length) % links.length;
+    const link = links[current];
+    image.src = link.href;
+    image.alt = link.querySelector("img").alt;
+    viewer.querySelector("span").textContent = (current + 1) + " / " + links.length + " · " + image.alt;
+  }
+  links.forEach((link, index) => link.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    show(index);
+    viewer.showModal();
+  }));
+  viewer.querySelector("[data-close]").onclick = () => viewer.close();
+  viewer.querySelectorAll("[data-step]").forEach(button => {
+    button.onclick = () => show(current + Number(button.dataset.step));
+  });
+  viewer.addEventListener("keydown", event => {
+    if (event.key === "ArrowRight") show(current + 1);
+    if (event.key === "ArrowLeft") show(current - 1);
+  });
+}

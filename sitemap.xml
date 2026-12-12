@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.explainmyworld.com/de/datenschutz/</loc></url>
+  <url><loc>https://www.explainmyworld.com/de/eltern-lehrkraefte/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/entdecken/atlas/afrika/aegypten/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/entdecken/atlas/afrika/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/entdecken/atlas/afrika/kenia/</loc></url>
@@ -39,6 +40,7 @@
   <url><loc>https://www.explainmyworld.com/de/entdecken/atlas/suedamerika/chile/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/entdecken/atlas/suedamerika/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/entdecken/atlas/suedamerika/peru/</loc></url>
+  <url><loc>https://www.explainmyworld.com/de/entdecken/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/impressum/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/</loc></url>
   <url><loc>https://www.explainmyworld.com/de/ueber-uns/</loc></url>
@@ -84,10 +86,20 @@
   <url><loc>https://www.explainmyworld.com/en/explore/atlas/south-america/chile/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/explore/atlas/south-america/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/explore/atlas/south-america/peru/</loc></url>
+  <url><loc>https://www.explainmyworld.com/en/explore/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/knowledge/how-wolves-became-dogs/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/knowledge/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/knowledge/where-do-humans-come-from/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/legal-notice/</loc></url>
+  <url><loc>https://www.explainmyworld.com/en/parents-teachers/</loc></url>
   <url><loc>https://www.explainmyworld.com/en/privacy/</loc></url>
+  <url><loc>https://www.explainmyworld.com/en/apps/atlas/</loc></url>
+  <url><loc>https://www.explainmyworld.com/en/apps/space/</loc></url>
+  <url><loc>https://www.explainmyworld.com/en/apps/night-sky/</loc></url>
+  <url><loc>https://www.explainmyworld.com/en/apps/</loc></url>
+  <url><loc>https://www.explainmyworld.com/de/apps/weltatlas/</loc></url>
+  <url><loc>https://www.explainmyworld.com/de/apps/weltraum/</loc></url>
+  <url><loc>https://www.explainmyworld.com/de/apps/sternbilder/</loc></url>
+  <url><loc>https://www.explainmyworld.com/de/apps/</loc></url>
 </urlset>

@@ -1,8 +1,8 @@
 # Explain my World: Brand & Content Strategy
 
-*Version 2.0 · 11 December 2026 · living document*
+*Version 3.0 · 12 December 2026 · living document*
 
-> **What changed in 2.0:** Explain my World is now an **app brand first**. The apps are the product; the website promotes them and brings some app content to the web. The brand stays **completely out of politics**. The app suite targets **three languages: English, German and Cantonese**. The old three-pillar web plan (Knowledge / Germany Explained / History Bites) is retired. See the decision log (section 12).
+**Our aim is to educate and inspire.** Make learning fun, show children what they can do now and give them a reason to keep exploring. Sections 4 and 5 describe how we teach and how the passport can guide that journey. Section 9 turns those principles into a brief for each new topic.
 
 **Related documents (apps repository `explain-my-world-apps`, private):**
 - `docs/BRAND_AND_ARCHITECTURE.md`: naming, bundle IDs, repos, media storage, shared code
@@ -15,13 +15,21 @@ This document is the source of truth for the **brand, editorial rules, languages
 
 ## 1. Mission and brand promise
 
-**Explain my World** makes the world easy to understand for curious kids, through short, plain text and rich interactive visuals.
+**Explain my World** makes apps for curious children aged about 5–10. We want a child to open an app because a picture caught their eye, stay because they can try something for themselves, and leave wanting to show someone what they discovered.
+
+We want children to be able to answer three questions in their own words or by showing us.
+
+- **What surprised me?** “A blue whale can be as long as two buses!”
+- **What can I do now?** “I can use the buses to show you how long the whale is.”
+- **What do I want to try next?** “Could I measure a whale in cars?”
+
+Our promise stays the same.
 
 > **Complex things, simply shown.**
 > *Komplexes, einfach gezeigt.*
 > *化繁為簡，一看就懂。* *(Traditional Chinese, proposed; to be confirmed by a native speaker)*
 
-The brand is the **method**, not a single subject: the same visual language, the same building blocks and the same care for context and sources in every app and on every page.
+Across every subject, we start with something worth seeing, let the child investigate it and make their progress visible. We keep the bigger picture and the sources within reach.
 
 ---
 
@@ -29,29 +37,38 @@ The brand is the **method**, not a single subject: the same visual language, the
 
 | | **Apps** (the product) | **Website** (the showcase) |
 |---|---|---|
-| Job | Teach: interactive, deep, offline | Get the apps found, trusted and downloaded |
+| Job | Help children discover, practise and build on what they know, even offline | Get the apps found, trusted and downloaded |
 | Audience | Kids aged about 5–10 | Parents, teachers, schools, and curious people arriving from search |
-| Content | Full interactive experiences, narration, quizzes | App pages, plus selected web versions of app content |
+| Content | Illustrated investigations, narration, hands-on activities and a personal record of discoveries | Show real learning moments through app screens, short demos and selected activities |
 | Languages | English, German, Cantonese | Same three, phased in (see section 6) |
 | Money | Paid apps / in-app unlocks, a free app as a funnel, no ads | No ads, no tracking. Exists to support the apps |
 
-**Rule of thumb:** the web gives a taste, the app gives the whole meal. Every piece of web content ends with a way into the matching app.
+Give web visitors one satisfying discovery. Let them see what a child can try in the app and where that could lead. Link to the matching app when available.
 
 ---
 
 ## 3. Who we make this for
 
-- **Kids aged about 5–10** use the apps. Read-aloud narration means pre-readers can use them too.
-- **Parents** choose and pay. They care about safety (no ads, no tracking, parental gates), quality and real learning value.
-- **Teachers and schools** look for curriculum fit. The apps map closely to the UK National Curriculum (KS1 and KS2).
+- **Kids aged about 5–10** use the apps. A child who cannot read yet should still be able to follow a picture, hear the prompt and show an answer by tapping, matching or moving something.
+- **Parents** choose and pay. They care about safety (no ads, no tracking, parental gates), quality and being able to see what their child has learned. Give them a question to ask together.
+- **Teachers and schools** look for curriculum fit. Give them a clear learning goal, a short activity and something observable to look for. Link to relevant UK National Curriculum topics (KS1 and KS2) where verified.
 - **Curious adults** are welcome on the website. A well-made explainer works for every age.
 
 ---
 
 ## 4. Editorial principles (apps and website)
 
-### 4.1 Short text, rich visuals
-Text is short and plain. Visuals carry the explanation: interactive maps, timelines, cutaways, comparisons, labelled pictures and step-by-step strips.
+### 4.1 Teach visually first. Always show what we mean.
+
+**Start with the image.** Give the child something striking to notice before asking them to read or listen. Put a whale beside two familiar buses, reveal a planet in cross-section or draw a pattern between real stars. If the key idea only becomes clear in a paragraph, rethink the visual.
+
+1. **Invite a guess.** Open with one playful question that the scene makes possible. “How many buses would fit beside this whale?” Leave room for the child to wonder before revealing the answer.
+2. **Let the child change something.** Drag a bus, peel back a layer, move the Moon or switch off the constellation lines. Make the effect of the action visible immediately. Keep scale, alignment and relevant context consistent so the child can see what changed.
+3. **Give the picture a voice.** Use warm, expressive narration to draw attention to a detail, tell a short story or invite another try. “Look at the gap by the tail. Would another bus fit?” Pause for the child. Offer replay, mute and a written equivalent. Use real sounds where listening is part of the discovery.
+4. **Bring change to life.** Where possible, add animation to show a process or a short video to show real movement, behaviour or scale. Let the child pause, replay or step through it. Keep a still sequence available for reduced motion and offline use.
+5. **Let the child show what they figured out.** Change one detail and invite them to use the idea again. Give specific feedback about what they did and a picture or hint if they get stuck. End with a question that opens another discovery.
+
+Use short labels and plain text to name what the child can see. Keep text, audio and motion coordinated so they do not compete for attention. Provide useful descriptions of important visual relationships, captions for video and alternatives to gestures that require precision.
 
 ### 4.2 Always let the reader zoom out (context first)
 Every topic shows the bigger picture: **where, when, how big, and what else was happening in the world.** The context stays visible and easy to come back to, never mentioned just once.
@@ -90,7 +107,7 @@ Illustrations, texts, characters, narration and data visualisations are our own 
 
 ## 5. Building blocks (shared by apps and web)
 
-The same modules appear in the apps (in the shared `EMWCore` package) and on the website, so the brand looks and feels like one family.
+Choose the building block that best explains the idea. Reuse shared app components in `EMWCore` and adapt the explanation for the web. The following is a design guide for current and future topics.
 
 | Module | What it does |
 |---|---|
@@ -107,7 +124,57 @@ The same modules appear in the apps (in the shared `EMWCore` package) and on the
 | **Scale comparison** | How big, how far, how old, in kid-friendly terms |
 | **Sources + "Last checked"** | Trust, especially for parents and teachers |
 | **"Science changed its mind" box** | Honest updates |
-| **Think about it / quiz / passport stamps** | Reflection and motivation |
+| **Narrated scene** | A spoken cue draws attention to something the child can find or change |
+| **Animation or video** | Show how something changes over time or behaves in real life |
+| **Try it** | A playful way to predict, compare, build or recognise something |
+| **Passport or logbook** | Remember discoveries, show a skill in context and offer a next step |
+
+### 5.1 The passport as a guide
+
+**Today**, Atlas stamps record places visited, Space logbook patches record worlds explored and Night Sky favourites save objects of interest. These are valuable memories. To see whether a child can apply an idea, give them a chance to use it.
+
+**Proposed direction.** Keep the joy of collecting. Make each stamp a doorway back to a meaningful experience. In Atlas this lives in the passport, in Space in the mission logbook. In Night Sky, start with a small invitation beside a favourite. Each app can use its own language and artwork.
+
+When the child opens the passport, show a recent discovery, what they did and one inviting next step. A child should be able to tap a picture to hear the entry, revisit the activity or choose a different adventure.
+
+| What the child sees | When it appears | Example from Atlas |
+|---|---|---|
+| **I explored** | The child visits a place or opens a topic. Save the stamp and picture. | “I met a blue whale.” |
+| **I tried** | The child attempts the activity. Save a way back in, including any helpful visual cue. | “I lined up buses beside the whale.” |
+| **I can** | The child demonstrates the concept in a fresh example without an answer-revealing hint. Show the actual result beside the skill. | “I can compare lengths. I matched a new animal to a row of cars.” |
+| **Try next** | Offer one related activity based on the most recent action. Explain the connection. | “Cars are shorter than buses. Will you need more of them to reach the whale’s tail?” |
+
+**“Try next” is always available.** The other entries describe what happened. Children can explore in any order. A visit earns a stamp immediately. Watching a clip, listening to narration or guessing one quiz answer does not establish a skill. Where a child explains something away from the screen, offer “Show someone” and let the family reflect together. Avoid claiming the app verified an answer it could not observe.
+
+**Show growth across visits.** Let children open the passport by place or by idea. Under “Comparing lengths”, show a small illustrated sequence they can replay. Keep the first discovery beside the most recent example so the child can point out what changed.
+
+> **My first discovery** · I saw that a whale can be as long as two buses.
+>
+> **What I worked out** · I lined up cars to match the length of another animal.
+>
+> **What I can do now** · I can tell you why it takes more cars than buses to measure the same whale.
+>
+> **My next question** · How many steps would it take me to walk that far?
+
+In this example, the last “I can” belongs to the child after they have explained their reasoning to someone. Let them choose “I showed someone” to remember that moment. Keep it distinct from a task checked by the app. A parent can revisit the pictures and ask, “Can you show me how you worked it out?”
+
+### 5.2 How to choose the next activity
+
+- **First visit.** Offer one vivid starting question alongside free exploration. Start with a picture and a spoken invitation.
+- **Curious but unsure.** Return to the last action. Highlight one useful detail, then let the child retry, listen or move on. Keep their stamp. An accessibility aid such as narration never counts as an answer hint.
+- **Ready for more.** Offer a small variation that uses the same idea in a new setting. Later, bring the idea back in a different topic so the child can see how far it travels.
+- **Returning after a break.** Show the last discovery and a short visual reminder. Offer “Continue” and “Explore something else”. Never remove progress for time away.
+- **For adults.** Let a child show a parent or teacher the picture, the skill and the task they completed. Offer a conversation starter. Keep the record on the device, usable offline, without accounts, rankings, streak pressure or third-party tracking.
+
+### 5.3 Three example learning journeys
+
+These are proposed activities and examples of evidence for the design team. Only describe a capability on a product page once it works in the app.
+
+| App | First discovery | What the learner can show | Where it leads |
+|---|---|---|---|
+| **Atlas** | Slide equal-length buses end to end beside a whale. | “I can compare lengths.” Choose the row of cars that matches another animal at the same scale. | Keep the whale fixed, switch from buses to cars and predict how the count changes. |
+| **Space** | Move the Moon around Earth. Watch the sunlit half alongside the view from Earth. | “I can match the Moon’s position to its shape in our sky.” Choose the matching Earth view for a new position. | Predict what the Moon will look like a few nights later, then move time forward to check. |
+| **Night Sky** | Trace the pattern of the Big Dipper. Fade the guide lines. | “I can find the Big Dipper without lines.” Pick out the same seven stars in a wider, unlabelled view. | Use the two outer stars of the bowl to find the North Star. |
 
 ---
 
@@ -145,23 +212,25 @@ Details live in the apps repository (`docs/APP_IDEAS.md`, `docs/BRAND_AND_ARCHIT
 3. **Host what Apple requires:** a privacy policy and a support page for every app.
 4. **Bring selected app content to the web** so search engines can find it, with a clear path into the app.
 
-### 8.2 Proposed structure
+Show the teaching method on the website. Start with a question and a real screen where the answer is visible. Pair the screen with a short invitation such as “Can you find the same stars with the lines turned off?” On product pages, show what the child does and what they can discover. Where a passport is shown, describe accurately what the stamp records. Use demonstration examples and keep personal progress off the public site.
+
+### 8.2 Structure
 
 | Section | Content |
 |---|---|
 | **Home** | Brand promise, the app shelf, one featured "Explore" piece, trust signals (no ads, no tracking, offline, curriculum-aligned) |
 | **Apps** | One page per app: what it is, screenshots or video, age range, languages, devices, price, App Store link, privacy and support |
 | **Explore** | Web versions of app content, each with an app call-to-action (e.g. Atlas country and continent pages, dossiers) |
-| **Parents & Teachers** | How the apps work, safety, UK curriculum mapping, Family Sharing, classroom use |
+| **Parents & Teachers** | One activity per app, what the child can demonstrate, a follow-up question, safety and verified curriculum links |
 | **About** | The method and principles (this document, in short), the maker (MILIVON), contact |
 | **Support · Privacy · Legal** | Per-app support and privacy sections (already live), publisher page |
 | **Our universe** | Sister sites dogsizecomparison.com and animalsize.com (footer and fitting pages) |
 
 ### 8.3 App content on the web
-- **One content base:** the apps' structured content (`content/<app>/` JSON in the apps repository) is the source. Web pages are generated from it later rather than written twice. *(Decided 2026-12-11: start now, beginning with Atlas.)*
+- **One content base:** the apps' structured content (`content/<app>/` JSON in the apps repository) is the source. Generate web pages from it to avoid writing the same material twice. *(Decided 2026-12-11: start now, beginning with Atlas.)*
 - **Atlas is live on the web (as generated pages):** `python3 _src/tools/make_atlas.py` reads `content/atlas/` from the apps folder and writes an Atlas hub, 7 continent pages and pages for the 30 featured countries (EN/DE) into `_src/pages/*/explore|entdecken/atlas/`; then `python3 build.py`. Countries without hand-written content appear only in the continent tables, so there are no thin pages. Policy notes and data fixes live in `_src/data/atlas_policy.json`; App Store links in `_src/data/apps.json`.
 - **Teaser, not copy:** the web shows enough to be useful and findable. The app adds interactivity, narration, quizzes and the full depth.
-- **Every web piece links to its app.** Pairings that already exist:
+- **Future pairings.** Add links when the corresponding apps are available.
   - *Where do humans come from?* → *Early Humans* app
   - *How wolves became dogs* → *Dogs* app (and dogsizecomparison.com)
 
@@ -177,11 +246,24 @@ Details live in the apps repository (`docs/APP_IDEAS.md`, `docs/BRAND_AND_ARCHIT
 | Format | Where | Status |
 |---|---|---|
 | Interactive explorer (map, cutaway, timeline, sandbox) | Apps | Core |
-| Studio narration (read-aloud) | Apps | Core, in all app languages |
+| Expressive narration, read-aloud prompts and meaningful sounds | Apps | Core in all app languages, with replay and text equivalents |
+| Controllable animation or illustrated steps | Apps and selected web explainers | Use for change, motion and cause and effect |
+| Short captioned footage | Apps and selected web explainers | Use when seeing the real thing adds understanding, such as a whale surfacing |
 | Illustrated web explainer / dossier | Website | Core for "Explore" |
 | App preview videos (15–30 s) | App Store, website, social | Core marketing asset |
 | Short vertical videos | Social, linking to app pages | By-product of app visuals |
 | AI podcast | Web / podcast apps | Parked. Possible later as a narrated audio companion to app topics |
+
+### 9.1 Brief for every new learning activity
+
+Before writing the full script or commissioning media, prepare one short brief.
+
+- **Concept and question.** What should the child be able to show afterwards? Write it as “I can …”. Which question will make them want to try?
+- **Opening picture.** Sketch what the child sees first, what they should notice and the context they need. Check the picture at phone size.
+- **Action and feedback.** What can the child change? What will they see when they do? What visual clue will help if their first guess is off?
+- **Sound and motion.** Write the first spoken cue and mark where to pause. Identify the moment an animation or real clip would clarify. Plan captions, descriptions, controls and an offline alternative. Keep labels and narration separate from artwork for localisation.
+- **Evidence and next step.** Name the action that earns a visit stamp and the separate task that demonstrates the skill. Sketch the passport entry and a related next question. For open-ended activities, record the discovery and suggest a conversation instead of scoring it.
+- **Review.** Check sources, media rights and each language version. Watch a child try it with minimal adult direction. Can they show what changed, find their discovery again and choose what to try next? Ask what they would like to explore now. Use their answers to improve the activity.
 
 ---
 
@@ -201,9 +283,15 @@ Details live in the apps repository (`docs/APP_IDEAS.md`, `docs/BRAND_AND_ARCHIT
 
 ---
 
-## 11. Open decisions
+## 11. First pilot and open decisions
 
-1. **Web generation from app content:** *how* the website build reads the apps' `content/` JSON (decided: start now).
+Start with the **Atlas whale comparison**. It already has an engaging visual, a familiar unit of length and a passport. Prototype a return visit where the child can see what they explored, show a comparison using another animal and choose what to try next.
+
+Before extending the idea to Space and Night Sky, check three things with children and adults.
+
+1. Can a pre-reader tell the difference between a place visited and a skill demonstrated? Test the pictures and spoken labels without relying on colour.
+2. Does the next suggestion make a child curious while leaving them free to take a different path? Watch what they choose when they return.
+3. Can a parent or teacher describe the concept and give an example of what the child did? Decide how to represent progress on a shared device before attributing an achievement to an individual child.
 
 ---
 
@@ -228,3 +316,5 @@ Details live in the apps repository (`docs/APP_IDEAS.md`, `docs/BRAND_AND_ARCHIT
 | 2026-12-11 | Start generating web pages from app content now, beginning with Atlas |
 | 2026-12-11 | Traditional Chinese tagline proposed: 化繁為簡，一看就懂。 (pending native-speaker check) |
 | 2026-12-11 | Map policy: **"as it is on the ground"** (de facto administration, dashed disputed borders, neutral notes); map apps not offered in the mainland China App Store |
+| 2026-12-12 | **Educate and inspire.** Lead with engaging visuals, support them with expressive audio and add animation or video wherever it helps children understand. |
+| 2026-12-12 | **Make learning visible.** Keep exploration stamps, distinguish demonstrated skills and use the passport to suggest a next discovery. Pilot proposed in Atlas. |

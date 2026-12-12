@@ -1,13 +1,71 @@
 {
-  "_about": "App Store links used for calls-to-action on the website. Leave app_store_url empty until the app is live; pages then say 'Coming soon to the App Store'.",
   "atlas": {
-    "name": {"en": "Explain my World: Atlas", "de": "Explain my World: Weltatlas"},
-    "devices": {"en": "for iPad, iPhone and Mac", "de": "für iPad, iPhone und Mac"},
-    "app_store_url": ""
+    "name": {"en":"Explain my World: Atlas","de":"Explain my World: Weltatlas"},
+    "slug": {"en":"atlas","de":"weltatlas"},
+    "devices": {"en":"for iPad, iPhone and Mac","de":"für iPad, iPhone und Mac"},
+    "app_store_url": "",
+    "hero": "animal-scale",
+    "en": {
+      "intro":"Spin the globe and meet the animals that live there.",
+      "headline":"How big is the world?",
+      "pitch":"Follow a blue whale through the oceans, listen to a story about Mount Fuji and fill your passport as you go.",
+      "gallery":["Explore the world map","Compare a blue whale with two buses","Listen to the story of the Eiffel Tower","Collect passport stamps","Try the picture quiz","Switch to a paper atlas"],
+      "activity":"Find Japan on the map. Can you trace a route from your home to Mount Fuji? Name each sea you cross.",
+      "note":"Atlas works offline. A grown-up can unlock the full world with an in-app purchase."
+    },
+    "de": {
+      "intro":"Dreh den Globus und lerne die Tiere der Welt kennen.",
+      "headline":"Wie groß ist die Welt?",
+      "pitch":"Folge einem Blauwal durch die Ozeane, hör dir die Geschichte des Fuji an und sammle Stempel in deinem Reisepass.",
+      "gallery":["Die Weltkarte erkunden","Einen Blauwal mit zwei Bussen vergleichen","Die Geschichte des Eiffelturms hören","Reisepass-Stempel sammeln","Das Bilderquiz ausprobieren","Zum Papieratlas wechseln"],
+      "activity":"Finde Japan auf der Karte. Zeige den Weg von deinem Zuhause zum Fuji. Welche Meere überquerst du?",
+      "note":"Der Weltatlas funktioniert offline. Erwachsene können die ganze Welt per In-App-Kauf freischalten."
+    }
   },
   "space": {
-    "name": {"en": "Explain my World: Space", "de": "Explain my World: Weltraum"},
-    "devices": {"en": "for iPad, iPhone and Mac", "de": "für iPad, iPhone und Mac"},
-    "app_store_url": "https://apps.apple.com/app/id6845380141"
+    "name": {"en":"Explain my World: Space","de":"Explain my World: Weltraum"},
+    "slug": {"en":"space","de":"weltraum"},
+    "devices": {"en":"for iPad, iPhone and Mac","de":"für iPad, iPhone und Mac"},
+    "app_store_url": "https://apps.apple.com/app/id6845380141",
+    "hero":"planet-card",
+    "en": {
+      "intro":"Fly through the solar system and peek inside a planet.",
+      "headline":"What’s inside Saturn?",
+      "pitch":"Look beneath the clouds of a gas giant. Then try a Moon experiment and earn a patch for your mission logbook.",
+      "gallery":["Fly through the solar system","Look inside Saturn","Experiment with Moon phases","Trace constellations","Earn mission patches","Take a picture quiz"],
+      "activity":"Draw the Moon as it looks tonight. In the Moon lab, move it around Earth until the illuminated part matches your drawing.",
+      "note":"Space works offline. A grown-up can unlock the full universe with an in-app purchase."
+    },
+    "de": {
+      "intro":"Flieg durchs Sonnensystem und schau in einen Planeten hinein.",
+      "headline":"Was steckt im Saturn?",
+      "pitch":"Schau unter die Wolken eines Gasriesen. Experimentiere mit den Mondphasen und sammle Abzeichen für dein Logbuch.",
+      "gallery":["Durchs Sonnensystem fliegen","Ins Innere des Saturn schauen","Mit Mondphasen experimentieren","Sternbilder nachzeichnen","Abzeichen sammeln","Beim Bilderquiz mitmachen"],
+      "activity":"Zeichne den Mond, wie du ihn heute Abend siehst. Bewege ihn im Mondlabor um die Erde, bis die helle Fläche zu deiner Zeichnung passt.",
+      "note":"Weltraum funktioniert offline. Erwachsene können das ganze Universum per In-App-Kauf freischalten."
+    }
+  },
+  "constellations": {
+    "name":{"en":"Explain my World: Night Sky","de":"Explain my World: Sternbilder"},
+    "slug":{"en":"night-sky","de":"sternbilder"},
+    "devices":{"en":"for iPhone and iPad","de":"für iPhone und iPad"},
+    "app_store_url":"",
+    "hero":"constellations-1",
+    "en":{
+      "intro":"Find the stars and planets above your home tonight.",
+      "headline":"What’s overhead tonight?",
+      "pitch":"Pick a city, jump ahead to 9 pm and trace the shapes of the stars. Tap a constellation to hear its story.",
+      "gallery":["Explore London’s sky at 9 pm","Meet Cetus, the sea monster","Browse the sky guide"],
+      "activity":"Pick a city and set the clock to 9 pm. Choose a pattern, sketch it, then hide the lines. Can you still find it?",
+      "note":"Night Sky is free, with no in-app purchases. Choose a preset city to explore without camera or location access."
+    },
+    "de":{
+      "intro":"Finde die Sterne und Planeten über deinem Zuhause.",
+      "headline":"Was leuchtet heute Nacht?",
+      "pitch":"Wähle eine Stadt, springe zu 21 Uhr und folge den Linien zwischen den Sternen. Tippe auf ein Sternbild und höre seine Geschichte.",
+      "gallery":["London um 21 Uhr erkunden","Cetus, das Meeresungeheuer, kennenlernen","Im Himmelsführer stöbern"],
+      "activity":"Wähle eine Stadt und stelle die Uhr auf 21 Uhr. Zeichne ein Sternbild ab und blende die Linien aus. Erkennst du es wieder?",
+      "note":"Sternbilder ist kostenlos und enthält keine In-App-Käufe. Mit einer voreingestellten Stadt brauchst du weder Kamera noch Standortzugriff."
+    }
   }
 }

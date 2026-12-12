@@ -178,3 +178,18 @@
   .site-header,.site-footer,.viewer,.gold{display:none}
   .night,.night h1,.night h2,.night a:not(.gold),.night .kicker,.cover h1 em{background:white;color:black}
 }
+
+/* Interactive tools */
+.tool-grid{padding-inline:clamp(14px,3vw,24px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.tool-card{display:flex;flex-direction:column;align-items:flex-start;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,36px);text-decoration:none}
+.tool-art{height:clamp(120px,16vw,190px);width:100%;display:flex;align-items:flex-end;justify-content:center;gap:4%;margin-bottom:26px}
+.tool-art img{height:100%;width:48%;object-fit:contain;object-position:center bottom}
+.tool-art:has(img:nth-child(3)) img{width:30%}
+.tool-art img:only-child{width:100%;object-position:center}
+.tool-art img[src$="chihuahua.webp"]{height:35%;width:28%}
+.tool-art img[src$="great-dane.webp"]{width:62%}
+.tool-card h2{font-size:clamp(28px,3.2vw,40px);text-wrap:balance}
+.tool-card p{margin:0 0 24px;font-size:18px}
+.tool-card .gold{margin-top:auto}
+.tool-card:hover .gold,.tool-card:focus-visible .gold{background:#ffe5a7}
+@media(max-width:720px){.tool-grid{grid-template-columns:1fr}}

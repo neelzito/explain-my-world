@@ -29,6 +29,26 @@ import re
 import shutil
 import unicodedata
 
+# Presets use Animal Size IDs. Keep the question specific to the continent.
+ANIMAL_PRESETS = {
+    "africa": ("giraffe,african-bush-elephant", "Which is taller, a giraffe or an elephant?", "Wer ist größer, Giraffe oder Elefant?"),
+    "asia": ("giant-panda,asian-elephant", "How big is a panda next to an elephant?", "Wie groß ist ein Panda neben einem Elefanten?"),
+    "europe": ("red-fox,eurasian-lynx", "Is a lynx taller than a fox?", "Ist ein Luchs größer als ein Fuchs?"),
+    "north-america": ("american-bison,moose", "Which is heavier, a bison or a moose?", "Wer ist schwerer, Bison oder Elch?"),
+    "south-america": ("capybara,jaguar", "How big is a capybara next to a jaguar?", "Wie groß ist ein Wasserschwein neben einem Jaguar?"),
+    "oceania": ("red-kangaroo,southern-cassowary", "Which is taller, a kangaroo or a cassowary?", "Wer ist größer, Känguru oder Kasuar?"),
+    "antarctica": ("emperor-penguin,gentoo-penguin", "Which penguin stands taller?", "Welcher Pinguin ist größer?"),
+}
+
+
+def animal_link(cid, lang):
+    animals, en, de = ANIMAL_PRESETS[cid]
+    label = "Animal Size · Englisch" if lang == "de" else "Animal Size"
+    return (f'<a class="next-link" href="https://animalsize.com/?a={animals}">'
+            f'<span><small>{label}</small><strong>{de if lang == "de" else en}</strong></span>'
+            '<span aria-hidden="true">↗</span></a>')
+
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 APPS = pathlib.Path(os.environ.get("EMW_APPS_DIR", ROOT.parent / "Explain my World Apps"))
 CONTENT = APPS / "content" / "atlas"
@@ -365,6 +385,7 @@ def main() -> None:
   <figure class="figure">{mp}<figcaption>{t["map_policy"]}</figcaption></figure>
   {f'<h2>{t["featured"]}</h2><div class="stories">{feat_cards}</div>' if feat_cards else ""}
   {sights_html}
+  {animal_link(cid, lang)}
   <h2>{t["all"]}</h2>
   <div class="table-wrap"><table class="atlas-table"><thead><tr><th>{t["country"]}</th><th>{t["capital"]}</th><th class="num">{t["population"]}</th><th class="num">{t["area"]}</th></tr></thead>
   <tbody>{"".join(rows)}</tbody></table></div>

@@ -45,6 +45,7 @@ T = {
         "nav": [
             ("apps", "/en/apps/", "Apps"),
             ("explore", "/en/explore/", "Explore"),
+            ("tools", "/en/tools/", "Tools"),
             ("parents", "/en/parents-teachers/", "Parents &amp; Teachers"),
             ("about", "/en/about/", "About"),
         ],
@@ -64,6 +65,7 @@ T = {
         "nav": [
             ("apps", "/de/apps/", "Apps"),
             ("explore", "/de/entdecken/", "Entdecken"),
+            ("tools", "/de/tools/", "Ausprobieren"),
             ("parents", "/de/eltern-lehrkraefte/", "Eltern &amp; Lehrkräfte"),
             ("about", "/de/ueber-uns/", "Über uns"),
         ],
@@ -208,7 +210,7 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
       <div>
         <p class="footer-head">{t['universe']}</p>
         <ul class="footer-list">
-          <li><a href="https://dogsizecomparison.com/">{t['dogs'][0]}</a></li>
+          <li><a href="https://dogsizecomparison.com/{"de/" if lang == "de" else ""}">{t['dogs'][0]}</a></li>
           <li><a href="https://animalsize.com/">{t['animals'][0]}</a></li>
         </ul>
       </div>

@@ -151,6 +151,9 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
     en_url, de_url = (url, alt) if lang == "en" else (alt, url)
 
     lab_assets = ""
+    if url == labs.teachers(lang):
+        lab_assets = (f'<link rel="stylesheet" href="/assets/css/classroom.css?v={asset_version("assets/css/classroom.css")}">\n  '
+                      f'<script src="/assets/js/classroom.js?v={asset_version("assets/js/classroom.js")}" defer></script>\n  ')
     if url == labs.route(lang):
         lab_assets = (f'<link rel="stylesheet" href="/assets/css/planets.css?v={asset_version("assets/css/planets.css")}">\n  '
                       f'<script src="/assets/js/planets.js?v={asset_version("assets/js/planets.js")}" defer></script>\n  ')

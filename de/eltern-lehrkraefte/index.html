@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="3zjA_kgWwWtKa8r9DeS8q9piknwXeNCRU3KH_LEcOmY">  <!-- Google Search Console ownership; keep -->
   <title>Eltern &amp; Lehrkräfte · Explain my World</title>
-  <meta name="description" content="Kleine Forschungsaufträge für zu Hause oder den Unterricht.">
+  <meta name="description" content="Acht Arbeitsblätter für Kinder von 5 bis 10 Jahren mit Online-Experimenten und Unterrichtstipps.">
   <link rel="canonical" href="https://www.explainmyworld.com/de/eltern-lehrkraefte/">
   <link rel="alternate" hreflang="en" href="https://www.explainmyworld.com/en/parents-teachers/">
   <link rel="alternate" hreflang="de" href="https://www.explainmyworld.com/de/eltern-lehrkraefte/">
   <link rel="alternate" hreflang="x-default" href="https://www.explainmyworld.com/en/parents-teachers/">
   <meta property="og:title" content="Eltern &amp; Lehrkräfte">
-  <meta property="og:description" content="Kleine Forschungsaufträge für zu Hause oder den Unterricht.">
+  <meta property="og:description" content="Acht Arbeitsblätter für Kinder von 5 bis 10 Jahren mit Online-Experimenten und Unterrichtstipps.">
   <meta property="og:url" content="https://www.explainmyworld.com/de/eltern-lehrkraefte/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
@@ -20,6 +20,8 @@
   <link rel="icon" href="/assets/star.svg">
   <link rel="stylesheet" href="/assets/css/site.css?v=6690c6ca">
   <link rel="stylesheet" href="/assets/css/worlds.css?v=6f197414">
+  <link rel="stylesheet" href="/assets/css/classroom.css?v=79fefba5">
+  <script src="/assets/js/classroom.js?v=b20df2fe" defer></script>
   <script src="/assets/js/site.js?v=b700dfa1" defer></script>
 </head>
 <body class="showcase">
@@ -44,29 +46,141 @@
   </header>
 
   <main id="main">
-<section class="night intro"><h1>Eltern &amp; Lehrkräfte</h1><p>Kleine Forschungsaufträge für zu Hause oder den Unterricht.</p></section>
-<section class="cream" id="worksheets"><div class="wrap collection">
-      <span class="kicker">Zum Ausdrucken · 10 Minuten pro Aufgabe</span>
-      <h2>Vier Arbeitsblätter für neugierige Kinder</h2>
-      <p>Ihr braucht einen Stift und einen Papierstreifen. Die Kinder können zeichnen, schreiben oder ihre Antwort zeigen. Im Paket stehen die Lösungen auf Seite 5.</p>
+<section class="night intro"><h1>Eltern &amp; Lehrkräfte</h1><p>Acht Arbeitsblätter für Kinder von 5 bis 10 Jahren mit Online-Experimenten und Unterrichtstipps.</p></section>
+<section class="cream classroom" id="worksheets"><div class="wrap collection">
+      <span class="kicker">Kostenlos zum Ausdrucken · 5–10 Jahre</span>
+      <h2>Wählt einen Forschungsauftrag</h2>
+      <p>Alle Aufgaben funktionieren ohne Bildschirm. Kinder können zeichnen, schreiben oder erzählen. Druckt die Seiten 1–8 für die Kinder aus. Auf den Seiten 9–10 stehen die Lösungen.</p>
       <a class="gold" href="/output/pdf/explorers-de.pdf">Alle Blätter mit Lösungen · PDF ↓</a>
-      <article class="listing" id="sheet-whale">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/tools/blue-whale.webp" alt="">
-          <div><h3>Wie lang ist ein Wal?</h3><p>Mit Bussen und Autos messen.</p>
-          <a href="https://animalsize.com/?guess=1&amp;a=blue-whale&amp;ref=school-bus">Online ausprobieren (Englisch) →</a></div>
-          <a class="gold" href="/output/pdf/whale-de.pdf">Arbeitsblatt · PDF ↓</a></article><article class="listing" id="sheet-dogs">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/tools/great-dane.webp" alt="">
-          <div><h3>Bis zur Schulter</h3><p>Schulterhöhen am Maßstab ablesen.</p>
-          <a href="https://dogsizecomparison.com/de/#b=chihuahua:m,beagle:m,great-dane:m">Online ausprobieren →</a></div>
-          <a class="gold" href="/output/pdf/dogs-de.pdf">Arbeitsblatt · PDF ↓</a></article><article class="listing" id="sheet-giants">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/tools/tyrannosaurus-rex.webp" alt="">
-          <div><h3>Wie schwer war ein Dino?</h3><p>Gewichtsspannen vergleichen.</p>
-          <a href="https://animalsize.com/?guess=1&amp;a=tyrannosaurus-rex,african-bush-elephant">Online ausprobieren (Englisch) →</a></div>
-          <a class="gold" href="/output/pdf/giants-de.pdf">Arbeitsblatt · PDF ↓</a></article><article class="listing" id="sheet-planets">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/planets/jupiter.png" alt="">
-          <div><h3>Die Erde als Lineal</h3><p>Den Durchmesser eines Planeten messen.</p>
-          <a href="/de/tools/planeten/">Online ausprobieren →</a></div>
-          <a class="gold" href="/output/pdf/planets-de.pdf">Arbeitsblatt · PDF ↓</a></article>
+      <div class="lesson-filters" hidden>
+        <label>Alter <select id="lesson-age"><option value="">Alle</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+        <label>Schwierigkeit <select id="lesson-level"><option value="">Alle</option>
+          <option value="0">Einstieg</option><option value="1">Entdecken</option><option value="2">Knifflig</option></select></label>
+        <button type="button">Zurücksetzen</button>
+        <span role="status"></span>
+      </div>
+      <div class="lesson-grid"><article class="lesson" id="sheet-whale" data-min="5" data-max="8" data-level="0">
+          <img width="108" height="90" src="/assets/tools/blue-whale.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">5–8 Jahre · Einstieg · 10 min</p>
+            <h3>Wie lang ist ein Wal?</h3><p>Miss eine Strecke mit zwei verschiedenen Einheiten.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/whale-de.pdf">Arbeitsblatt<span class="sr-only"> · Wie lang ist ein Wal?</span> · PDF ↓</a>
+              <a href="https://animalsize.com/?guess=1&amp;a=blue-whale&amp;ref=school-bus">Online ausprobieren (Englisch)<span class="sr-only"> · Wie lang ist ein Wal?</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Wie lang ist ein Wal?</span></summary>
+              <p><strong>Material</strong> · Ein Stift und ein Papierstreifen.</p>
+              <p><strong>Weiterdenken</strong> · Was ändert sich, wenn ihr statt Bussen Fahrräder nehmt?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=9">Lösungen · Seite 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-dogs" data-min="6" data-max="9" data-level="1">
+          <img width="108" height="90" src="/assets/tools/great-dane.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">6–9 Jahre · Entdecken · 10 min</p>
+            <h3>Bis zur Schulter</h3><p>Vergleiche drei Hunde vom Boden bis zur Schulter.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/dogs-de.pdf">Arbeitsblatt<span class="sr-only"> · Bis zur Schulter</span> · PDF ↓</a>
+              <a href="https://dogsizecomparison.com/de/#b=chihuahua:m,beagle:m,great-dane:m">Online ausprobieren<span class="sr-only"> · Bis zur Schulter</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Bis zur Schulter</span></summary>
+              <p><strong>Material</strong> · Ein Stift.</p>
+              <p><strong>Weiterdenken</strong> · Was passiert mit der Schulterhöhe, wenn ein Hund sitzt?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=9">Lösungen · Seite 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-giants" data-min="8" data-max="10" data-level="2">
+          <img width="108" height="90" src="/assets/tools/tyrannosaurus-rex.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">8–10 Jahre · Knifflig · 15 min</p>
+            <h3>Wie schwer war ein Dino?</h3><p>Lies ab, wie weit Gewichte auseinanderliegen können.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/giants-de.pdf">Arbeitsblatt<span class="sr-only"> · Wie schwer war ein Dino?</span> · PDF ↓</a>
+              <a href="https://animalsize.com/?guess=1&amp;a=tyrannosaurus-rex,african-bush-elephant">Online ausprobieren (Englisch)<span class="sr-only"> · Wie schwer war ein Dino?</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Wie schwer war ein Dino?</span></summary>
+              <p><strong>Material</strong> · Ein Stift.</p>
+              <p><strong>Weiterdenken</strong> · Zeichnet einen dritten Bereich, der beide überlappt. Wer war am schwersten?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=9">Lösungen · Seite 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-planets" data-min="7" data-max="10" data-level="1">
+          <img width="108" height="90" src="/assets/planets/jupiter.png" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">7–10 Jahre · Entdecken · 10 min</p>
+            <h3>Die Erde als Lineal</h3><p>Miss gerade durch die Mitte eines Planeten.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/planets-de.pdf">Arbeitsblatt<span class="sr-only"> · Die Erde als Lineal</span> · PDF ↓</a>
+              <a href="/de/tools/planeten/">Online ausprobieren<span class="sr-only"> · Die Erde als Lineal</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Die Erde als Lineal</span></summary>
+              <p><strong>Material</strong> · Ein Stift und ein Papierstreifen.</p>
+              <p><strong>Weiterdenken</strong> · Wie viele Erden passen quer über Saturn ohne seine Ringe?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=9">Lösungen · Seite 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-height" data-min="5" data-max="8" data-level="0">
+          <img width="108" height="90" src="/assets/tools/giraffe.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">5–8 Jahre · Einstieg · 10 min</p>
+            <h3>Wie groß bin ich?</h3><p>Vergleiche deine Größe mit der einer Giraffe.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/height-de.pdf">Arbeitsblatt<span class="sr-only"> · Wie groß bin ich?</span> · PDF ↓</a>
+              <a href="https://animalsize.com/?a=giraffe&amp;ref=human">Online ausprobieren (Englisch)<span class="sr-only"> · Wie groß bin ich?</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Wie groß bin ich?</span></summary>
+              <p><strong>Material</strong> · Ein Stift, ein Papierstreifen und bei Bedarf ein Maßband. Nutzt auf Wunsch 120 cm. Verschiebt online den Regler für die Körpergröße.</p>
+              <p><strong>Weiterdenken</strong> · Ändert sich die Größe der Giraffe, wenn du Schuhe anziehst?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=10">Lösungen · Seite 10 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-race" data-min="7" data-max="10" data-level="2">
+          <img width="108" height="90" src="/assets/tools/cheetah.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">7–10 Jahre · Knifflig · 15 min</p>
+            <h3>Tierolympiade</h3><p>Tippe auf den Sieger und vergleiche Höchstgeschwindigkeiten.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/race-de.pdf">Arbeitsblatt<span class="sr-only"> · Tierolympiade</span> · PDF ↓</a>
+              <a href="https://animalsize.com/speed/?guess=1&amp;a=greyhound,cheetah">Online ausprobieren (Englisch)<span class="sr-only"> · Tierolympiade</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Tierolympiade</span></summary>
+              <p><strong>Material</strong> · Ein Stift. Deckt die Grafik vor dem ersten Tipp ab.</p>
+              <p><strong>Weiterdenken</strong> · Was müsstet ihr für ein Langstreckenrennen noch wissen?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=10">Lösungen · Seite 10 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-wolves" data-min="8" data-max="10" data-level="1">
+          <img width="108" height="90" src="/assets/tools/northwestern-wolf.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">8–10 Jahre · Entdecken · 15 min</p>
+            <h3>Vom Wolf zum Hund</h3><p>Erkläre, wie sich Merkmale über Generationen verändern.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/wolves-de.pdf">Arbeitsblatt<span class="sr-only"> · Vom Wolf zum Hund</span> · PDF ↓</a>
+              <a href="/de/wissen/wie-aus-woelfen-hunde-wurden/">Online ausprobieren<span class="sr-only"> · Vom Wolf zum Hund</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Vom Wolf zum Hund</span></summary>
+              <p><strong>Material</strong> · Ein Stift. Lest euch die drei Hinweise gegenseitig vor.</p>
+              <p><strong>Weiterdenken</strong> · Was ist der Unterschied zwischen Hundetraining und Zucht?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=10">Lösungen · Seite 10 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-habitats" data-min="5" data-max="8" data-level="0">
+          <img width="108" height="90" src="/assets/tools/emperor-penguin.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">5–8 Jahre · Einstieg · 10 min</p>
+            <h3>Tiere rund um die Welt</h3><p>Ordne drei Tiere ihren Lebensräumen zu.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/habitats-de.pdf">Arbeitsblatt<span class="sr-only"> · Tiere rund um die Welt</span> · PDF ↓</a>
+              <a href="/de/entdecken/atlas/">Online ausprobieren<span class="sr-only"> · Tiere rund um die Welt</span> →</a>
+            </div>
+            <details><summary>Für den Unterricht<span class="sr-only"> · Tiere rund um die Welt</span></summary>
+              <p><strong>Material</strong> · Ein Stift. Wer mag, nimmt eine Weltkarte dazu.</p>
+              <p><strong>Weiterdenken</strong> · Findet Kenia auf der Karte. Welches Tier kommt an hoch gelegene Blätter?</p>
+              <a href="/output/pdf/explorers-de.pdf#page=10">Lösungen · Seite 10 →</a>
+            </details>
+          </div>
+        </article></div>
     </div></section>
 <div class="wrap collection"><article class="listing"><img class="appicon" src="/assets/worlds/atlas-160.webp" alt="" width="80" height="80">
           <div><h2><a href="/de/apps/weltatlas/">Weltatlas →</a></h2>

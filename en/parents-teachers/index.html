@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="3zjA_kgWwWtKa8r9DeS8q9piknwXeNCRU3KH_LEcOmY">  <!-- Google Search Console ownership; keep -->
   <title>Parents &amp; teachers · Explain my World</title>
-  <meta name="description" content="Short investigations for home or the classroom.">
+  <meta name="description" content="Eight printable activities for ages 5–10, with online experiments and teaching notes.">
   <link rel="canonical" href="https://www.explainmyworld.com/en/parents-teachers/">
   <link rel="alternate" hreflang="en" href="https://www.explainmyworld.com/en/parents-teachers/">
   <link rel="alternate" hreflang="de" href="https://www.explainmyworld.com/de/eltern-lehrkraefte/">
   <link rel="alternate" hreflang="x-default" href="https://www.explainmyworld.com/en/parents-teachers/">
   <meta property="og:title" content="Parents &amp; teachers">
-  <meta property="og:description" content="Short investigations for home or the classroom.">
+  <meta property="og:description" content="Eight printable activities for ages 5–10, with online experiments and teaching notes.">
   <meta property="og:url" content="https://www.explainmyworld.com/en/parents-teachers/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
@@ -20,6 +20,8 @@
   <link rel="icon" href="/assets/star.svg">
   <link rel="stylesheet" href="/assets/css/site.css?v=6690c6ca">
   <link rel="stylesheet" href="/assets/css/worlds.css?v=6f197414">
+  <link rel="stylesheet" href="/assets/css/classroom.css?v=79fefba5">
+  <script src="/assets/js/classroom.js?v=b20df2fe" defer></script>
   <script src="/assets/js/site.js?v=b700dfa1" defer></script>
 </head>
 <body class="showcase">
@@ -44,29 +46,141 @@
   </header>
 
   <main id="main">
-<section class="night intro"><h1>Parents &amp; teachers</h1><p>Short investigations for home or the classroom.</p></section>
-<section class="cream" id="worksheets"><div class="wrap collection">
-      <span class="kicker">Print and play · 10 minutes each</span>
-      <h2>Four investigations to print</h2>
-      <p>Bring a pencil and a strip of paper. Children can draw, write or point to show their answers. The pack includes a teacher’s key on page 5.</p>
+<section class="night intro"><h1>Parents &amp; teachers</h1><p>Eight printable activities for ages 5–10, with online experiments and teaching notes.</p></section>
+<section class="cream classroom" id="worksheets"><div class="wrap collection">
+      <span class="kicker">Free to print · Ages 5–10</span>
+      <h2>Choose an investigation</h2>
+      <p>Each activity works offline. Children can draw, write or explain their ideas aloud. Print pages 1–8 for learners and keep pages 9–10 for the answers.</p>
       <a class="gold" href="/output/pdf/explorers-en.pdf">Full pack with answers · PDF ↓</a>
-      <article class="listing" id="sheet-whale">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/tools/blue-whale.webp" alt="">
-          <div><h3>How long is a whale?</h3><p>Measure with buses and cars.</p>
-          <a href="https://animalsize.com/?guess=1&amp;a=blue-whale&amp;ref=school-bus">Try online →</a></div>
-          <a class="gold" href="/output/pdf/whale-en.pdf">Worksheet · PDF ↓</a></article><article class="listing" id="sheet-dogs">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/tools/great-dane.webp" alt="">
-          <div><h3>Up to my shoulder</h3><p>Compare heights on one scale.</p>
-          <a href="https://dogsizecomparison.com/#b=chihuahua:m,beagle:m,great-dane:m">Try online →</a></div>
-          <a class="gold" href="/output/pdf/dogs-en.pdf">Worksheet · PDF ↓</a></article><article class="listing" id="sheet-giants">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/tools/tyrannosaurus-rex.webp" alt="">
-          <div><h3>Weighing a dinosaur</h3><p>Read and compare weight ranges.</p>
-          <a href="https://animalsize.com/?guess=1&amp;a=tyrannosaurus-rex,african-bush-elephant">Try online →</a></div>
-          <a class="gold" href="/output/pdf/giants-en.pdf">Worksheet · PDF ↓</a></article><article class="listing" id="sheet-planets">
-          <img width="80" height="80" style="object-fit:contain" src="/assets/planets/jupiter.png" alt="">
-          <div><h3>A ruler made of Earths</h3><p>Measure a planet across its centre.</p>
-          <a href="/en/tools/planets/">Try online →</a></div>
-          <a class="gold" href="/output/pdf/planets-en.pdf">Worksheet · PDF ↓</a></article>
+      <div class="lesson-filters" hidden>
+        <label>Age <select id="lesson-age"><option value="">All ages</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+        <label>Difficulty <select id="lesson-level"><option value="">All levels</option>
+          <option value="0">Starter</option><option value="1">Explorer</option><option value="2">Challenge</option></select></label>
+        <button type="button">Reset</button>
+        <span role="status"></span>
+      </div>
+      <div class="lesson-grid"><article class="lesson" id="sheet-whale" data-min="5" data-max="8" data-level="0">
+          <img width="108" height="90" src="/assets/tools/blue-whale.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 5–8 · Starter · 10 min</p>
+            <h3>How long is a whale?</h3><p>Measure one length with two different units.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/whale-en.pdf">Worksheet<span class="sr-only"> · How long is a whale?</span> · PDF ↓</a>
+              <a href="https://animalsize.com/?guess=1&amp;a=blue-whale&amp;ref=school-bus">Try online<span class="sr-only"> · How long is a whale?</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · How long is a whale?</span></summary>
+              <p><strong>Materials</strong> · A pencil and a strip of paper.</p>
+              <p><strong>Follow-up</strong> · What changes if you use bicycles instead of buses?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=9">Answer key · page 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-dogs" data-min="6" data-max="9" data-level="1">
+          <img width="108" height="90" src="/assets/tools/great-dane.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 6–9 · Explorer · 10 min</p>
+            <h3>Up to my shoulder</h3><p>Compare three dogs from the ground to the shoulder.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/dogs-en.pdf">Worksheet<span class="sr-only"> · Up to my shoulder</span> · PDF ↓</a>
+              <a href="https://dogsizecomparison.com/#b=chihuahua:m,beagle:m,great-dane:m">Try online<span class="sr-only"> · Up to my shoulder</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · Up to my shoulder</span></summary>
+              <p><strong>Materials</strong> · A pencil.</p>
+              <p><strong>Follow-up</strong> · Would sitting down change a dog&#x27;s shoulder height?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=9">Answer key · page 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-giants" data-min="8" data-max="10" data-level="2">
+          <img width="108" height="90" src="/assets/tools/tyrannosaurus-rex.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 8–10 · Challenge · 15 min</p>
+            <h3>Weighing a dinosaur</h3><p>Read a range of possible weights.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/giants-en.pdf">Worksheet<span class="sr-only"> · Weighing a dinosaur</span> · PDF ↓</a>
+              <a href="https://animalsize.com/?guess=1&amp;a=tyrannosaurus-rex,african-bush-elephant">Try online<span class="sr-only"> · Weighing a dinosaur</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · Weighing a dinosaur</span></summary>
+              <p><strong>Materials</strong> · A pencil.</p>
+              <p><strong>Follow-up</strong> · Draw a third range that overlaps both. Can we tell which animal was heaviest?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=9">Answer key · page 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-planets" data-min="7" data-max="10" data-level="1">
+          <img width="108" height="90" src="/assets/planets/jupiter.png" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 7–10 · Explorer · 10 min</p>
+            <h3>A ruler made of Earths</h3><p>Measure straight across a planet through its centre.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/planets-en.pdf">Worksheet<span class="sr-only"> · A ruler made of Earths</span> · PDF ↓</a>
+              <a href="/en/tools/planets/">Try online<span class="sr-only"> · A ruler made of Earths</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · A ruler made of Earths</span></summary>
+              <p><strong>Materials</strong> · A pencil and a strip of paper.</p>
+              <p><strong>Follow-up</strong> · How many Earths would fit across Saturn without its rings?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=9">Answer key · page 9 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-height" data-min="5" data-max="8" data-level="0">
+          <img width="108" height="90" src="/assets/tools/giraffe.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 5–8 · Starter · 10 min</p>
+            <h3>How big am I?</h3><p>Compare your height with a giraffe on one scale.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/height-en.pdf">Worksheet<span class="sr-only"> · How big am I?</span> · PDF ↓</a>
+              <a href="https://animalsize.com/?a=giraffe&amp;ref=human">Try online<span class="sr-only"> · How big am I?</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · How big am I?</span></summary>
+              <p><strong>Materials</strong> · A pencil and a strip of paper. A tape measure is optional. Use 120 cm if you prefer. Online, move the human height slider.</p>
+              <p><strong>Follow-up</strong> · Would measuring in shoes change the giraffe’s height?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=10">Answer key · page 10 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-race" data-min="7" data-max="10" data-level="2">
+          <img width="108" height="90" src="/assets/tools/cheetah.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 7–10 · Challenge · 15 min</p>
+            <h3>Animal Olympics</h3><p>Predict a race result and compare top speeds.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/race-en.pdf">Worksheet<span class="sr-only"> · Animal Olympics</span> · PDF ↓</a>
+              <a href="https://animalsize.com/speed/?guess=1&amp;a=greyhound,cheetah">Try online<span class="sr-only"> · Animal Olympics</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · Animal Olympics</span></summary>
+              <p><strong>Materials</strong> · A pencil. Cover the speed chart before asking for predictions.</p>
+              <p><strong>Follow-up</strong> · What else would you need to predict a long race?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=10">Answer key · page 10 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-wolves" data-min="8" data-max="10" data-level="1">
+          <img width="108" height="90" src="/assets/tools/northwestern-wolf.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 8–10 · Explorer · 15 min</p>
+            <h3>From wolves to dogs</h3><p>Explain how traits can change over generations.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/wolves-en.pdf">Worksheet<span class="sr-only"> · From wolves to dogs</span> · PDF ↓</a>
+              <a href="/en/knowledge/how-wolves-became-dogs/">Try online<span class="sr-only"> · From wolves to dogs</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · From wolves to dogs</span></summary>
+              <p><strong>Materials</strong> · A pencil. Read the three clues aloud in pairs.</p>
+              <p><strong>Follow-up</strong> · How is teaching a dog to sit different from breeding dogs?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=10">Answer key · page 10 →</a>
+            </details>
+          </div>
+        </article><article class="lesson" id="sheet-habitats" data-min="5" data-max="8" data-level="0">
+          <img width="108" height="90" src="/assets/tools/emperor-penguin.webp" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">Ages 5–8 · Starter · 10 min</p>
+            <h3>Animals around the world</h3><p>Match three animals to places and habitats.</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/habitats-en.pdf">Worksheet<span class="sr-only"> · Animals around the world</span> · PDF ↓</a>
+              <a href="/en/explore/atlas/">Try online<span class="sr-only"> · Animals around the world</span> →</a>
+            </div>
+            <details><summary>Teaching notes<span class="sr-only"> · Animals around the world</span></summary>
+              <p><strong>Materials</strong> · A pencil. A world map is optional.</p>
+              <p><strong>Follow-up</strong> · Find Kenya on a map. Which animal could reach leaves high above the ground?</p>
+              <a href="/output/pdf/explorers-en.pdf#page=10">Answer key · page 10 →</a>
+            </details>
+          </div>
+        </article></div>
     </div></section>
 <div class="wrap collection"><article class="listing"><img class="appicon" src="/assets/worlds/atlas-160.webp" alt="" width="80" height="80">
           <div><h2><a href="/en/apps/atlas/">Atlas →</a></h2>

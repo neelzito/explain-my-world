@@ -32,7 +32,13 @@ def main():
         raise ValueError("Unsupported comparison schema")
     def measure(key, site, metric):
         return catalog["records"][key]["profiles"][site]["measurements"][metric]["m"]
+    for key in ("giraffe", "northwestern-wolf", "emperor-penguin", "red-kangaroo"):
+        image = catalog["records"][key]["profiles"]["animalsize"]["postures"]["default"]["image"]
+        files[ROOT / f"assets/tools/{key}.webp"] = (APPS / "media/comparisons" / image).read_bytes()
     labs = {
+        "giraffeHeightCm": mean(measure("giraffe", "animalsize", "totalHeightCm")),
+        "topKmh": {k: catalog["records"][k]["profiles"]["animalsize"]["speed"]["topKmh"]
+                   for k in ("cheetah", "greyhound")},
         "planets": planets,
         "lengthCm": {"blue-whale": mean(measure("blue-whale", "animalsize", "lengthCm")),
                      **{k: catalog["references"][k]["lengthCm"] for k in ("school-bus", "sedan")}},

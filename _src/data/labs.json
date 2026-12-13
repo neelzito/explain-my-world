@@ -1,4 +1,9 @@
 {
+  "giraffeHeightCm": 515,
+  "topKmh": {
+    "cheetah": 104,
+    "greyhound": 61
+  },
   "planets": {
     "mercury": {
       "km": 4879,

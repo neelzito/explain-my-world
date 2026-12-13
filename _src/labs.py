@@ -3,6 +3,7 @@ from html import escape
 import json
 from pathlib import Path
 from . import worlds
+from .classroom import LEVELS, lessons
 
 PLANETS = json.loads((Path(__file__).parent / "data/labs.json").read_text())["planets"]
 
@@ -27,32 +28,49 @@ def card(lang):
 
 
 def sheets(lang):
-    de = lang == "de"
-    tasks = [
-        ("whale", "blue-whale", "How long is a whale?", "Wie lang ist ein Wal?", "Measure with buses and cars.", "Mit Bussen und Autos messen.", "whale-bus"),
-        ("dogs", "great-dane", "Up to my shoulder", "Bis zur Schulter", "Compare heights on one scale.", "Schulterhöhen am Maßstab ablesen.", "dog-heights"),
-        ("giants", "tyrannosaurus-rex", "Weighing a dinosaur", "Wie schwer war ein Dino?", "Read and compare weight ranges.", "Gewichtsspannen vergleichen.", "dinosaur-elephant"),
-        ("planets", "jupiter", "A ruler made of Earths", "Die Erde als Lineal", "Measure a planet across its centre.", "Den Durchmesser eines Planeten messen.", None),
-    ]
+    def t(en, de):
+        return de if lang == "de" else en
     links = {a["id"]: a["urls"][lang] for a in json.loads((Path(__file__).parent / "data/comparisons.json").read_text())}
     rows = []
-    for key, image, en, german, tip, hinweis, task in tasks:
-        src = "/assets/planets/jupiter.png" if not task else f"/assets/tools/{image}.webp"
-        url = escape(links[task]) if task else route(lang)
-        if key == "dogs":
-            url = links[task].split("?")[0] + "#b=chihuahua:m,beagle:m,great-dane:m"
-        label = ("Online ausprobieren" if de else "Try online") + (" (Englisch)" if de and key in ("whale", "giants") else "")
-        rows.append(f'''<article class="listing" id="sheet-{key}">
-          <img width="80" height="80" style="object-fit:contain" src="{src}" alt="">
-          <div><h3>{german if de else en}</h3><p>{hinweis if de else tip}</p>
-          <a href="{url}">{label} →</a></div>
-          <a class="gold" href="/output/pdf/{key}-{lang}.pdf">{"Arbeitsblatt" if de else "Worksheet"} · PDF ↓</a></article>''')
-    return f'''<section class="cream" id="worksheets"><div class="wrap collection">
-      <span class="kicker">{"Zum Ausdrucken · 10 Minuten pro Aufgabe" if de else "Print and play · 10 minutes each"}</span>
-      <h2>{"Vier Arbeitsblätter für neugierige Kinder" if de else "Four investigations to print"}</h2>
-      <p>{"Ihr braucht einen Stift und einen Papierstreifen. Die Kinder können zeichnen, schreiben oder ihre Antwort zeigen. Im Paket stehen die Lösungen auf Seite 5." if de else "Bring a pencil and a strip of paper. Children can draw, write or point to show their answers. The pack includes a teacher’s key on page 5."}</p>
-      <a class="gold" href="/output/pdf/explorers-{lang}.pdf">{"Alle Blätter mit Lösungen" if de else "Full pack with answers"} · PDF ↓</a>
-      {''.join(rows)}
+    for i, lesson in enumerate(lessons(lang), 1):
+        key = lesson.key
+        url = lesson.url if lesson.url.startswith(("/", "https://")) else links[lesson.url]
+        label = t("Try online", "Online ausprobieren")
+        if lang == "de" and lesson.english_only:
+            label += " (Englisch)"
+        lo, hi = lesson.ages
+        age = t(f"Ages {lo}–{hi}", f"{lo}–{hi} Jahre")
+        title = escape(lesson.title)
+        rows.append(f'''<article class="lesson" id="sheet-{key}" data-min="{lo}" data-max="{hi}" data-level="{lesson.level}">
+          <img width="108" height="90" src="/assets/{lesson.image}" alt="">
+          <div class="lesson-body">
+            <p class="lesson-meta">{age} · {LEVELS[lang][lesson.level]} · {lesson.minutes} min</p>
+            <h3>{title}</h3><p>{escape(lesson.aim)}</p>
+            <div class="lesson-links">
+              <a href="/output/pdf/{key}-{lang}.pdf">{t("Worksheet", "Arbeitsblatt")}<span class="sr-only"> · {title}</span> · PDF ↓</a>
+              <a href="{escape(url)}">{label}<span class="sr-only"> · {title}</span> →</a>
+            </div>
+            <details><summary>{t("Teaching notes", "Für den Unterricht")}<span class="sr-only"> · {title}</span></summary>
+              <p><strong>{t("Materials", "Material")}</strong> · {escape(lesson.prep)}</p>
+              <p><strong>{t("Follow-up", "Weiterdenken")}</strong> · {escape(lesson.follow_up)}</p>
+              <a href="/output/pdf/explorers-{lang}.pdf#page={9+(i-1)//4}">{t("Answer key", "Lösungen")} · {t("page", "Seite")} {9+(i-1)//4} →</a>
+            </details>
+          </div>
+        </article>''')
+    return f'''<section class="cream classroom" id="worksheets"><div class="wrap collection">
+      <span class="kicker">{t("Free to print · Ages 5–10", "Kostenlos zum Ausdrucken · 5–10 Jahre")}</span>
+      <h2>{t("Choose an investigation", "Wählt einen Forschungsauftrag")}</h2>
+      <p>{t("Each activity works offline. Children can draw, write or explain their ideas aloud. Print pages 1–8 for learners and keep pages 9–10 for the answers.", "Alle Aufgaben funktionieren ohne Bildschirm. Kinder können zeichnen, schreiben oder erzählen. Druckt die Seiten 1–8 für die Kinder aus. Auf den Seiten 9–10 stehen die Lösungen.")}</p>
+      <a class="gold" href="/output/pdf/explorers-{lang}.pdf">{t("Full pack with answers", "Alle Blätter mit Lösungen")} · PDF ↓</a>
+      <div class="lesson-filters" hidden>
+        <label>{t("Age", "Alter")} <select id="lesson-age"><option value="">{t("All ages", "Alle")}</option>
+          {''.join(f'<option>{a}</option>' for a in range(5, 11))}</select></label>
+        <label>{t("Difficulty", "Schwierigkeit")} <select id="lesson-level"><option value="">{t("All levels", "Alle")}</option>
+          {''.join(f'<option value="{i}">{label}</option>' for i,label in enumerate(LEVELS[lang]))}</select></label>
+        <button type="button">{t("Reset", "Zurücksetzen")}</button>
+        <span role="status"></span>
+      </div>
+      <div class="lesson-grid">{''.join(rows)}</div>
     </div></section>'''
 
 

@@ -1,0 +1,34 @@
+.planet-lab{text-align:center;padding:24px 0 36px}
+.planet-lab h1{font-size:clamp(35px,5vw,62px);margin:16px 0 10px}
+.planet-lab p{margin:0 auto 18px;max-width:62ch;text-wrap:balance}
+.planet-controls:not([hidden]),.planet-options{display:flex;justify-content:center;align-items:end;gap:12px;flex-wrap:wrap}
+.planet-controls label{text-align:left;color:var(--gold);font-size:14px;font-weight:800}
+.planet-lab button,.planet-lab select{cursor:pointer;border:1px solid #ffffff70;background:#19344f;color:var(--cream);font:750 17px/1.2 var(--sans);min-height:44px;border-radius:26px;padding:10px 20px}
+.planet-controls select{display:block;min-width:145px;margin-top:3px}
+.planet-lab button:hover,.planet-lab select:hover,.planet-lab button[aria-pressed=true]{border-color:var(--gold);background:#30516d}
+.planet-lab button.correct{color:var(--ink);background:var(--gold)}
+.planet-stage{display:flex;align-items:center;justify-content:space-evenly;max-width:850px;margin:26px auto 44px}
+.planet-stage>div{width:42%;aspect-ratio:1;display:grid;place-items:center;position:relative}
+.planet-stage>div:first-child{--size:.09113}
+.planet-stage>div::after{content:attr(data-name);position:absolute;top:calc(100% + 6px);font:700 20px var(--serif)}
+.planet-stage>div>img{width:calc(100% * var(--size,1));border-radius:50%;filter:drop-shadow(0 0 20px #90d9ff20)}
+.planet-stage>div::before{content:"";position:absolute;width:calc(100% * var(--size,1));aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 26%,#fff1,transparent 29%,#05112a44 62%,#020a1def 100%);box-shadow:inset 1px 1px 2px #fff4;z-index:1}
+.count-row:not([hidden]){position:absolute;width:100%;display:flex;overflow:hidden;align-items:center;background:#06162a70;z-index:2}
+.count-row img{flex:none;max-width:none;box-shadow:inset 0 0 0 2px white;border:1px solid white;border-radius:50%;box-sizing:border-box}
+.planet-lab .planet-caption{color:#d6e5ed;font-size:14px;margin-bottom:20px}
+.planet-quiz{max-width:780px;margin:auto;padding:20px;border-radius:22px;border:1px solid #fff3;background:#06182c88}
+.planet-quiz h2{font-size:clamp(22px,3vw,32px);text-wrap:balance}
+.planet-answer:not(:empty){margin:14px auto 0;max-width:54ch;text-wrap:balance}
+.planet-lab .planet-count{font-size:15px;text-decoration:underline;text-underline-offset:4px;background:none;border:0;color:var(--gold)}
+.lab-notes{padding-block:30px}
+.lab-notes summary{cursor:pointer;font-weight:800}
+.lab-notes .textlink{display:inline-block;margin-top:16px}
+@media(max-width:540px){
+  .planet-controls:not([hidden]){gap:8px}
+  .planet-controls label{width:calc(50% - 5px)}
+  .planet-controls select{width:100%;min-width:0;padding:8px}
+  .planet-stage>div{width:46%}
+  .planet-quiz{padding:16px 9px 5px}
+  .planet-options{gap:6px}
+  .planet-options button{padding-inline:11px}
+}

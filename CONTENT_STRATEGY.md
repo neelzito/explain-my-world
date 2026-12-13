@@ -240,6 +240,8 @@ The private apps repository holds the comparison catalogue and its refresh guide
 
 Edit bilingual activities in the apps repository’s `content/comparisons/activities.json`. Its export updates `_src/data/comparisons.json` and the selected illustrations in `assets/tools/`. Run `python3 build.py` here to rebuild the English and German directory and daily questions from the local snapshot. No app repository or external requests are needed during the web build.
 
+To refresh the planet tool and worksheets, run `python3 _src/tools/import_labs.py` after updating the comparison catalogue or Space app data. It reads the sibling `Explain my World Apps` checkout (override with `EMW_APPS_DIR`) and copies the measurements and eight planet images. Run `python3 _src/tools/make_worksheets.py` with ReportLab and Pillow with WebP support, then rebuild the site. Check both answer keys on page 5 and publish the individual sheets and packs together in `output/pdf/`.
+
 ### 8.4 SEO and discovery
 - Sitemap, `robots.txt` and Google Search Console are already set up. New pages are added to the sitemap automatically.
 - App pages target app-type searches ("world atlas app for kids"). Explore pages target question searches ("how did wolves become dogs").

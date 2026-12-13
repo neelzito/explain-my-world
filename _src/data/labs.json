@@ -1,0 +1,88 @@
+{
+  "planets": {
+    "mercury": {
+      "km": 4879,
+      "name": {
+        "en": "Mercury",
+        "de": "Merkur"
+      },
+      "source": "https://science.nasa.gov/mercury/facts/"
+    },
+    "venus": {
+      "km": 12104,
+      "name": {
+        "en": "Venus",
+        "de": "Venus"
+      },
+      "source": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    "earth": {
+      "km": 12742,
+      "name": {
+        "en": "Earth",
+        "de": "Erde"
+      },
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    "mars": {
+      "km": 6779,
+      "name": {
+        "en": "Mars",
+        "de": "Mars"
+      },
+      "source": "https://science.nasa.gov/mars/facts/"
+    },
+    "jupiter": {
+      "km": 139820,
+      "name": {
+        "en": "Jupiter",
+        "de": "Jupiter"
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    "saturn": {
+      "km": 116460,
+      "name": {
+        "en": "Saturn",
+        "de": "Saturn"
+      },
+      "source": "https://science.nasa.gov/saturn/facts/"
+    },
+    "uranus": {
+      "km": 50724,
+      "name": {
+        "en": "Uranus",
+        "de": "Uranus"
+      },
+      "source": "https://science.nasa.gov/uranus/facts/"
+    },
+    "neptune": {
+      "km": 49244,
+      "name": {
+        "en": "Neptune",
+        "de": "Neptun"
+      },
+      "source": "https://science.nasa.gov/neptune/neptune-facts/"
+    }
+  },
+  "lengthCm": {
+    "blue-whale": 2550,
+    "school-bus": 1200,
+    "sedan": 460
+  },
+  "shoulderHeightCm": {
+    "chihuahua": 16.5,
+    "beagle": 35.5,
+    "great-dane": 78.75
+  },
+  "weightKg": {
+    "tyrannosaurus-rex": [
+      7500,
+      9500
+    ],
+    "african-bush-elephant": [
+      5000,
+      6500
+    ]
+  }
+}

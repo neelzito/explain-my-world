@@ -1,4 +1,4 @@
-// Pick a challenge by local calendar day. The four main cards also work without JS.
+// Pick a challenge by local calendar day. The main cards also work without JS.
 (() => {
   const panel = document.querySelector(".daily");
   const cards = [...document.querySelectorAll(".tool-card")];
@@ -21,7 +21,7 @@
     panel.querySelector("small").textContent = (index === today
       ? (de ? "Aufgabe des Tages" : "Today’s challenge")
       : (de ? "Neue Aufgabe" : "Surprise challenge")) + " · " + activity.site;
-    panel.querySelector("a").textContent = activity.title + " ↗";
+    panel.querySelector("a").textContent = activity.title + (new URL(activity.url).origin === location.origin ? " →" : " ↗");
     panel.querySelector("a").href = activity.url;
   }
   panel.querySelector("button").addEventListener("click", () => {

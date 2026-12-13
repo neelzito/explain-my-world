@@ -142,5 +142,29 @@
       "de": "https://animalsize.com/?guess=1&a=blue-whale&ref=sedan",
       "en": "https://animalsize.com/?guess=1&a=blue-whale&ref=sedan"
     }
+  },
+  {
+    "action": {
+      "de": "Riesen vergleichen",
+      "en": "Compare giants"
+    },
+    "id": "dinosaur-elephant",
+    "images": [
+      "tyrannosaurus-rex",
+      "african-bush-elephant"
+    ],
+    "question": {
+      "de": "Wer wog mehr, ein T. rex oder ein Elefant?",
+      "en": "Which weighed more, a T. rex or an elephant?"
+    },
+    "site": "animalsize",
+    "tip": {
+      "de": "Vergleiche das Gewicht. Wechsle vom typischen zum großen Tier. Ändert sich deine Antwort?",
+      "en": "Compare the weights. Switch from a typical adult to a large one. Does your answer change?"
+    },
+    "urls": {
+      "de": "https://animalsize.com/?guess=1&a=tyrannosaurus-rex,african-bush-elephant",
+      "en": "https://animalsize.com/?guess=1&a=tyrannosaurus-rex,african-bush-elephant"
+    }
   }
 ]

@@ -28,7 +28,7 @@ import pathlib
 import re
 import shutil
 
-from _src import comparisons, worlds
+from _src import comparisons, labs, worlds
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "_src" / "pages"
@@ -150,6 +150,10 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
     robots = '<meta name="robots" content="noindex">\n  ' if meta.get("noindex") == "true" else ""
     en_url, de_url = (url, alt) if lang == "en" else (alt, url)
 
+    lab_assets = ""
+    if url == labs.route(lang):
+        lab_assets = (f'<link rel="stylesheet" href="/assets/css/planets.css?v={asset_version("assets/css/planets.css")}">\n  '
+                      f'<script src="/assets/js/planets.js?v={asset_version("assets/js/planets.js")}" defer></script>\n  ')
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -172,7 +176,7 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
   <link rel="icon" href="{FAVICON}">
   <link rel="stylesheet" href="/assets/css/site.css?v={asset_version('assets/css/site.css')}">
   <link rel="stylesheet" href="/assets/css/worlds.css?v={asset_version('assets/css/worlds.css')}">
-  <script src="/assets/js/site.js?v={asset_version('assets/js/site.js')}" defer></script>
+  {lab_assets}<script src="/assets/js/site.js?v={asset_version('assets/js/site.js')}" defer></script>
 </head>
 <body class="{body_class}">
   <a class="skip" href="#main">{t['skip']}</a>
@@ -243,6 +247,10 @@ def main() -> None:
         if "{{ comparison_tools }}" in body:
             body = body.replace("{{ comparison_tools }}", comparisons.render(lang))
             body += f'<script src="/assets/js/challenges.js?v={asset_version("assets/js/challenges.js")}" defer></script>'
+        if "{{ planet_lab }}" in body:
+            body = body.replace("{{ planet_lab }}", labs.planet_lab(lang))
+        if "{{ worksheets }}" in body:
+            body = body.replace("{{ worksheets }}", labs.sheets(lang))
         body = expand(body)
         out = ROOT / rel
         out.parent.mkdir(parents=True, exist_ok=True)

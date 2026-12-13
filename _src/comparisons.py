@@ -1,6 +1,7 @@
 """Render from a local public snapshot. No app repository needed to build the site."""
 from html import escape
 import json
+from . import labs
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,5 +33,5 @@ def render(lang):
     <h2>{question}</h2><p>{escape(task["tip"][lang])}</p>
     <span class="gold">{escape(task["action"][lang])} ↗</span>
   </a>''')
-    return "\n".join(['<div class="wrap section tool-grid">', *cards, '</div>',
+    return "\n".join(['<div class="wrap section tool-grid">', *cards, labs.card(lang), '</div>',
                       '<template id="more-challenges">', *extras, '</template>'])

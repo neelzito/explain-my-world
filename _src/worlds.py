@@ -74,6 +74,12 @@ def product(key, lang):
     app = APPS[key]
     copy = app[lang]
     privacy = "/de/datenschutz/" if de else "/en/privacy/"
+    from . import labs
+    activity_link = ""
+    if key in ("atlas", "space"):
+        link = labs.route(lang) if key == "space" else labs.teachers(lang) + "#sheet-whale"
+        label = ("Planeten vergleichen" if de else "Compare planets online") if key == "space" else ("Wal-Arbeitsblatt entdecken" if de else "Try the whale worksheet")
+        activity_link = f'<p><a class="textlink" href="{link}">{label} →</a></p>'
     base = MEDIA + app["hero"]
     small = 400 if key == "constellations" else 560
     return f"""<section class="night"><div class="wrap spread feature">
@@ -87,7 +93,7 @@ def product(key, lang):
       {gallery(key,lang)}
       <section class="cream"><div class="wrap spread">
         <div><span class="kicker">{'Zum Ausprobieren' if de else 'Try this together'}</span>
-        <h2>{name(key, lang)}</h2><p>{copy['activity']}</p>{store(key, lang)}</div>
+        <h2>{name(key, lang)}</h2><p>{copy['activity']}</p>{activity_link}{store(key, lang)}</div>
         <div><h3>{'Für Familien' if de else 'For families'}</h3>
         <p>{copy['note']}</p><p>{'Deutsch, Englisch und Kantonesisch' if de else 'English, German and Cantonese'}</p>
         <a href="{privacy}#{key}">{'Datenschutz' if de else 'Privacy'}</a> · <a href="{privacy}#support">Support</a></div>

@@ -28,7 +28,7 @@ import pathlib
 import re
 import shutil
 
-from _src import applinks, comparisons, countries, labs, worlds
+from _src import applinks, comparisons, countries, labs, prehistory, timeline, worlds
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "_src" / "pages"
@@ -160,6 +160,12 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
     if url == labs.route(lang):
         lab_assets = (f'<link rel="stylesheet" href="/assets/css/planets.css?v={asset_version("assets/css/planets.css")}">\n  '
                       f'<script src="/assets/js/planets.js?v={asset_version("assets/js/planets.js")}" defer></script>\n  ')
+    if url == prehistory.route(lang):
+        lab_assets = (f'<link rel="stylesheet" href="/assets/css/prehistoric.css?v={asset_version("assets/css/prehistoric.css")}">\n  '
+                      f'<script src="/assets/js/prehistoric.js?v={asset_version("assets/js/prehistoric.js")}" defer></script>\n  ')
+    if url == timeline.route(lang):
+        lab_assets = (f'<link rel="stylesheet" href="/assets/css/timeline.css?v={asset_version("assets/css/timeline.css")}">\n  '
+                      f'<script src="/assets/js/timeline.js?v={asset_version("assets/js/timeline.js")}" defer></script>\n  ')
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -257,6 +263,10 @@ def main() -> None:
             body = body.replace("{{ country_lab }}", countries.render(lang))
         if "{{ planet_lab }}" in body:
             body = body.replace("{{ planet_lab }}", labs.planet_lab(lang))
+        if "{{ prehistoric_lab }}" in body:
+            body = body.replace("{{ prehistoric_lab }}", prehistory.render(lang))
+        if "{{ timeline }}" in body:
+            body = body.replace("{{ timeline }}", timeline.render(lang))
         if "{{ worksheets }}" in body:
             body = body.replace("{{ worksheets }}", labs.sheets(lang))
         body = expand(body)

@@ -1,0 +1,794 @@
+{
+ "animals": {
+  "argentinosaurus": {
+   "name": {
+    "en": "Argentinosaurus",
+    "de": "Argentinosaurus"
+   },
+   "latin": "Argentinosaurus huinculensis",
+   "image": "argentinosaurus.webp",
+   "aspect": 1.6476,
+   "anchorY": 1.0,
+   "metric": "totalHeight",
+   "size": [
+    1500,
+    1800
+   ],
+   "lengthCm": [
+    3000,
+    3500
+   ],
+   "heightCm": [
+    1500,
+    1800
+   ],
+   "weightKg": [
+    65000,
+    80000
+   ],
+   "years": [
+    96000000,
+    92000000
+   ],
+   "period": {
+    "en": "Late Cretaceous",
+    "de": "Oberkreide"
+   },
+   "region": {
+    "en": "Patagonia, Argentina",
+    "de": "Patagonien, Argentinien"
+   },
+   "sources": [
+    {
+     "label": "Huincul Formation (late Cenomanian–early Turonian)",
+     "url": "https://en.wikipedia.org/wiki/Huincul_Formation"
+    }
+   ],
+   "partner": "blue-whale"
+  },
+  "spinosaurus": {
+   "name": {
+    "en": "Spinosaurus",
+    "de": "Spinosaurus"
+   },
+   "latin": "Spinosaurus aegyptiacus",
+   "image": "spinosaurus.webp",
+   "aspect": 2.6182,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    1350,
+    1500
+   ],
+   "lengthCm": [
+    1350,
+    1500
+   ],
+   "heightCm": [
+    430,
+    490
+   ],
+   "weightKg": [
+    6500,
+    7800
+   ],
+   "years": [
+    99000000,
+    93500000
+   ],
+   "period": {
+    "en": "Late Cretaceous",
+    "de": "Oberkreide"
+   },
+   "region": {
+    "en": "North Africa",
+    "de": "Nordafrika"
+   },
+   "sources": [
+    {
+     "label": "Natural History Museum, London – Spinosaurus",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/spinosaurus.html"
+    }
+   ],
+   "partner": "saltwater-crocodile"
+  },
+  "velociraptor": {
+   "name": {
+    "en": "Velociraptor",
+    "de": "Velociraptor"
+   },
+   "latin": "Velociraptor mongoliensis",
+   "image": "velociraptor.webp",
+   "aspect": 2.3762,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    180,
+    207
+   ],
+   "lengthCm": [
+    180,
+    207
+   ],
+   "heightCm": [
+    50,
+    60
+   ],
+   "weightKg": [
+    15,
+    20
+   ],
+   "years": [
+    75000000,
+    71000000
+   ],
+   "period": {
+    "en": "Late Cretaceous",
+    "de": "Oberkreide"
+   },
+   "region": {
+    "en": "Gobi Desert, Mongolia",
+    "de": "Wüste Gobi, Mongolei"
+   },
+   "sources": [
+    {
+     "label": "University of Maryland – Velociraptor mongoliensis",
+     "url": "https://www.geol.umd.edu/~jmerck/EFMB/animals/velociraptor.html"
+    }
+   ],
+   "partner": "human"
+  },
+  "tyrannosaurus-rex": {
+   "name": {
+    "en": "Tyrannosaurus rex",
+    "de": "Tyrannosaurus rex"
+   },
+   "latin": "Tyrannosaurus rex",
+   "image": "tyrannosaurus-rex.webp",
+   "aspect": 2.4242,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    1200,
+    1280
+   ],
+   "lengthCm": [
+    1200,
+    1280
+   ],
+   "heightCm": [
+    380,
+    430
+   ],
+   "weightKg": [
+    7500,
+    9500
+   ],
+   "years": [
+    68000000,
+    66000000
+   ],
+   "period": {
+    "en": "Late Cretaceous",
+    "de": "Oberkreide"
+   },
+   "region": {
+    "en": "Western North America",
+    "de": "Westliches Nordamerika"
+   },
+   "sources": [
+    {
+     "label": "Smithsonian – Tyrannosaurus rex fact sheet",
+     "url": "https://www.si.edu/newsdesk/factsheets/tyrannosaurus-rex"
+    }
+   ],
+   "partner": "african-bush-elephant"
+  },
+  "triceratops": {
+   "name": {
+    "en": "Triceratops",
+    "de": "Triceratops"
+   },
+   "latin": "Triceratops horridus",
+   "image": "triceratops.webp",
+   "aspect": 2.1622,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    800,
+    900
+   ],
+   "lengthCm": [
+    800,
+    900
+   ],
+   "heightCm": [
+    260,
+    300
+   ],
+   "weightKg": [
+    7000,
+    10000
+   ],
+   "years": [
+    68000000,
+    66000000
+   ],
+   "period": {
+    "en": "Late Cretaceous",
+    "de": "Oberkreide"
+   },
+   "region": {
+    "en": "Western North America",
+    "de": "Westliches Nordamerika"
+   },
+   "sources": [
+    {
+     "label": "Natural History Museum, London – Triceratops",
+     "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html"
+    }
+   ],
+   "partner": "white-rhinoceros"
+  },
+  "quetzalcoatlus": {
+   "name": {
+    "en": "Quetzalcoatlus",
+    "de": "Quetzalcoatlus"
+   },
+   "latin": "Quetzalcoatlus northropi",
+   "image": "quetzalcoatlus-standing.webp",
+   "aspect": 1.2811,
+   "anchorY": 1.0,
+   "metric": "totalHeight",
+   "size": [
+    480,
+    550
+   ],
+   "lengthCm": null,
+   "heightCm": [
+    480,
+    550
+   ],
+   "weightKg": [
+    200,
+    250
+   ],
+   "years": [
+    68000000,
+    66000000
+   ],
+   "period": {
+    "en": "Late Cretaceous",
+    "de": "Oberkreide"
+   },
+   "region": {
+    "en": "Texas, USA",
+    "de": "Texas, USA"
+   },
+   "sources": [
+    {
+     "label": "National Park Service – Pterosaurs in Big Bend",
+     "url": "https://www.nps.gov/bibe/learn/nature/pterosaur.htm"
+    }
+   ],
+   "partner": "giraffe"
+  },
+  "titanoboa": {
+   "name": {
+    "en": "Titanoboa",
+    "de": "Titanoboa"
+   },
+   "latin": "Titanoboa cerrejonensis",
+   "image": "titanoboa.webp",
+   "aspect": 13.0909,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    1150,
+    1300
+   ],
+   "lengthCm": [
+    1150,
+    1300
+   ],
+   "heightCm": null,
+   "weightKg": [
+    800,
+    1000
+   ],
+   "years": [
+    60000000,
+    58000000
+   ],
+   "period": {
+    "en": "Paleocene",
+    "de": "Paläozän"
+   },
+   "region": {
+    "en": "Colombia",
+    "de": "Kolumbien"
+   },
+   "sources": [
+    {
+     "label": "Smithsonian – World's largest snake discovered in fossilized rainforest",
+     "url": "https://www.si.edu/newsdesk/releases/world-s-largest-snake-discovered-fossilized-rainforest"
+    }
+   ],
+   "partner": "reticulated-python"
+  },
+  "megalodon": {
+   "name": {
+    "en": "Megalodon",
+    "de": "Megalodon"
+   },
+   "latin": "Otodus megalodon",
+   "image": "megalodon.webp",
+   "aspect": 2.5806,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    1400,
+    1600
+   ],
+   "lengthCm": [
+    1400,
+    1600
+   ],
+   "heightCm": null,
+   "weightKg": [
+    35000,
+    50000
+   ],
+   "years": [
+    20000000,
+    3600000
+   ],
+   "period": {
+    "en": "Miocene to Pliocene",
+    "de": "Miozän bis Pliozän"
+   },
+   "region": {
+    "en": "Oceans worldwide",
+    "de": "Weltmeere"
+   },
+   "sources": [
+    {
+     "label": "Natural History Museum, London – Is megalodon still alive?",
+     "url": "https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html"
+    }
+   ],
+   "partner": "great-white-shark"
+  },
+  "smilodon": {
+   "name": {
+    "en": "Smilodon (Saber-toothed Cat)",
+    "de": "Smilodon"
+   },
+   "latin": "Smilodon populator",
+   "image": "smilodon.webp",
+   "aspect": 1.5894,
+   "anchorY": 0.942,
+   "metric": "shoulderHeight",
+   "size": [
+    110,
+    120
+   ],
+   "lengthCm": [
+    190,
+    220
+   ],
+   "heightCm": [
+    110,
+    120
+   ],
+   "weightKg": [
+    250,
+    360
+   ],
+   "years": [
+    2000000,
+    10000
+   ],
+   "period": {
+    "en": "Ice Age (Pleistocene)",
+    "de": "Eiszeitalter (Pleistozän)"
+   },
+   "region": {
+    "en": "South America",
+    "de": "Südamerika"
+   },
+   "sources": [
+    {
+     "label": "Revista Chilena de Historia Natural (2010) – Smilodon in Patagonia",
+     "url": "https://dx.doi.org/10.4067/S0716-078X2010000200010"
+    }
+   ],
+   "partner": "african-lion"
+  },
+  "woolly-mammoth": {
+   "name": {
+    "en": "Woolly Mammoth",
+    "de": "Wollhaarmammut"
+   },
+   "latin": "Mammuthus primigenius",
+   "image": "woolly-mammoth.webp",
+   "aspect": 1.5929,
+   "anchorY": 0.998,
+   "metric": "shoulderHeight",
+   "size": [
+    280,
+    340
+   ],
+   "lengthCm": [
+    520,
+    600
+   ],
+   "heightCm": [
+    280,
+    340
+   ],
+   "weightKg": [
+    5500,
+    6500
+   ],
+   "years": [
+    400000,
+    4000
+   ],
+   "period": {
+    "en": "Ice Age (Pleistocene) to Holocene",
+    "de": "Eiszeitalter (Pleistozän) bis Holozän"
+   },
+   "region": {
+    "en": "Northern Eurasia and North America",
+    "de": "Nördliches Eurasien und Nordamerika"
+   },
+   "sources": [
+    {
+     "label": "Natural History Museum, London – Were all mammoths woolly?",
+     "url": "https://www.nhm.ac.uk/discover/were-all-mammoths-woolly.html"
+    },
+    {
+     "label": "National Geographic – The last woolly mammoths (Wrangel Island, about 4,000 years ago)",
+     "url": "https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics"
+    }
+   ],
+   "partner": "asian-elephant"
+  }
+ },
+ "partners": {
+  "human": {
+   "name": {
+    "de": "Mensch",
+    "en": "Adult human"
+   },
+   "shape": "human",
+   "metric": "totalHeight",
+   "size": [
+    175,
+    175
+   ],
+   "lengthCm": [
+    50,
+    50
+   ],
+   "heightCm": [
+    175,
+    175
+   ],
+   "weightKg": [
+    75,
+    75
+   ]
+  },
+  "school-bus": {
+   "name": {
+    "de": "Schulbus",
+    "en": "School bus"
+   },
+   "shape": "school-bus",
+   "metric": "length",
+   "size": [
+    1200,
+    1200
+   ],
+   "lengthCm": [
+    1200,
+    1200
+   ],
+   "heightCm": [
+    320,
+    320
+   ],
+   "weightKg": [
+    11500,
+    11500
+   ]
+  },
+  "african-bush-elephant": {
+   "name": {
+    "en": "African Bush Elephant",
+    "de": "Afrikanischer Elefant"
+   },
+   "latin": "Loxodonta africana",
+   "image": "african-bush-elephant.webp",
+   "aspect": 1.5287,
+   "anchorY": 0.998,
+   "metric": "shoulderHeight",
+   "size": [
+    300,
+    350
+   ],
+   "lengthCm": [
+    600,
+    720
+   ],
+   "heightCm": [
+    300,
+    350
+   ],
+   "weightKg": [
+    5000,
+    6500
+   ]
+  },
+  "asian-elephant": {
+   "name": {
+    "en": "Asian Elephant",
+    "de": "Asiatischer Elefant"
+   },
+   "latin": "Elephas maximus",
+   "image": "asian-elephant.webp",
+   "aspect": 1.3873,
+   "anchorY": 1.0,
+   "metric": "shoulderHeight",
+   "size": [
+    260,
+    300
+   ],
+   "lengthCm": [
+    550,
+    640
+   ],
+   "heightCm": [
+    260,
+    300
+   ],
+   "weightKg": [
+    3500,
+    5000
+   ]
+  },
+  "giraffe": {
+   "name": {
+    "en": "Giraffe",
+    "de": "Giraffe"
+   },
+   "latin": "Giraffa camelopardalis",
+   "image": "giraffe.webp",
+   "aspect": 0.8298,
+   "anchorY": 1.0,
+   "metric": "totalHeight",
+   "size": [
+    480,
+    550
+   ],
+   "lengthCm": [
+    380,
+    440
+   ],
+   "heightCm": [
+    480,
+    550
+   ],
+   "weightKg": [
+    1100,
+    1400
+   ]
+  },
+  "white-rhinoceros": {
+   "name": {
+    "en": "White Rhinoceros",
+    "de": "Breitmaulnashorn"
+   },
+   "latin": "Ceratotherium simum",
+   "image": "white-rhinoceros.webp",
+   "aspect": 1.8947,
+   "anchorY": 0.997,
+   "metric": "shoulderHeight",
+   "size": [
+    170,
+    186
+   ],
+   "lengthCm": [
+    360,
+    400
+   ],
+   "heightCm": [
+    170,
+    186
+   ],
+   "weightKg": [
+    2000,
+    2500
+   ]
+  },
+  "african-lion": {
+   "name": {
+    "en": "African Lion",
+    "de": "Afrikanischer Löwe"
+   },
+   "latin": "Panthera leo",
+   "image": "african-lion.webp",
+   "aspect": 1.6327,
+   "anchorY": 0.825,
+   "metric": "shoulderHeight",
+   "size": [
+    110,
+    123
+   ],
+   "lengthCm": [
+    184,
+    208
+   ],
+   "heightCm": [
+    110,
+    123
+   ],
+   "weightKg": [
+    170,
+    225
+   ]
+  },
+  "saltwater-crocodile": {
+   "name": {
+    "en": "Saltwater Crocodile",
+    "de": "Leistenkrokodil"
+   },
+   "latin": "Crocodylus porosus",
+   "image": "saltwater-crocodile.webp",
+   "aspect": 5.2174,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    430,
+    520
+   ],
+   "lengthCm": [
+    430,
+    520
+   ],
+   "heightCm": null,
+   "weightKg": [
+    400,
+    750
+   ]
+  },
+  "reticulated-python": {
+   "name": {
+    "en": "Reticulated Python",
+    "de": "Netzpython"
+   },
+   "latin": "Malayopython reticulatus",
+   "image": "reticulated-python.webp",
+   "aspect": 14.6939,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    350,
+    450
+   ],
+   "lengthCm": [
+    350,
+    450
+   ],
+   "heightCm": null,
+   "weightKg": [
+    30,
+    55
+   ]
+  },
+  "great-white-shark": {
+   "name": {
+    "en": "Great White Shark",
+    "de": "Weißer Hai"
+   },
+   "latin": "Carcharodon carcharias",
+   "image": "great-white-shark.webp",
+   "aspect": 2.6182,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    350,
+    420
+   ],
+   "lengthCm": [
+    350,
+    420
+   ],
+   "heightCm": null,
+   "weightKg": [
+    550,
+    850
+   ]
+  },
+  "blue-whale": {
+   "name": {
+    "en": "Blue Whale",
+    "de": "Blauwal"
+   },
+   "latin": "Balaenoptera musculus",
+   "image": "blue-whale.webp",
+   "aspect": 5.3333,
+   "anchorY": 1.0,
+   "metric": "length",
+   "size": [
+    2400,
+    2700
+   ],
+   "lengthCm": [
+    2400,
+    2700
+   ],
+   "heightCm": null,
+   "weightKg": [
+    100000,
+    140000
+   ]
+  },
+  "ostrich": {
+   "name": {
+    "en": "Common Ostrich",
+    "de": "Strauß"
+   },
+   "latin": "Struthio camelus",
+   "image": "ostrich.webp",
+   "aspect": 0.8222,
+   "anchorY": 1.0,
+   "metric": "totalHeight",
+   "size": [
+    210,
+    275
+   ],
+   "lengthCm": [
+    200,
+    250
+   ],
+   "heightCm": [
+    210,
+    275
+   ],
+   "weightKg": [
+    100,
+    130
+   ]
+  },
+  "wandering-albatross": {
+   "name": {
+    "en": "Wandering Albatross",
+    "de": "Wanderalbatros"
+   },
+   "latin": "Diomedea exulans",
+   "image": "wandering-albatross.webp",
+   "aspect": 5.1429,
+   "anchorY": 1.0,
+   "metric": "wingspan",
+   "size": [
+    290,
+    330
+   ],
+   "lengthCm": [
+    115,
+    135
+   ],
+   "heightCm": [
+    110,
+    130
+   ],
+   "weightKg": [
+    8.5,
+    11.5
+   ]
+  }
+ }
+}

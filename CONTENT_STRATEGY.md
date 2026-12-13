@@ -234,6 +234,12 @@ Show the teaching method on the website. Start with a question and a real screen
   - *Where do humans come from?* → *Early Humans* app
   - *How wolves became dogs* → *Dogs* app (and dogsizecomparison.com)
 
+### Comparison tools and shared facts
+
+The private apps repository holds the comparison catalogue and its refresh guide in `content/comparisons/`. Animal Size supplies wildlife measurements and Dog Size Comparison supplies breed ranges. Atlas supplies sight translations and context. Keep conflicting ranges separate until the underlying evidence has been reviewed.
+
+Edit bilingual activities in the apps repository’s `content/comparisons/activities.json`. Its export updates `_src/data/comparisons.json` and the selected illustrations in `assets/tools/`. Run `python3 build.py` here to rebuild the English and German directory and daily questions from the local snapshot. No app repository or external requests are needed during the web build.
+
 ### 8.4 SEO and discovery
 - Sitemap, `robots.txt` and Google Search Console are already set up. New pages are added to the sitemap automatically.
 - App pages target app-type searches ("world atlas app for kids"). Explore pages target question searches ("how did wolves become dogs").

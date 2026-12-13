@@ -28,7 +28,7 @@ import pathlib
 import re
 import shutil
 
-from _src import worlds
+from _src import comparisons, worlds
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "_src" / "pages"
@@ -240,6 +240,9 @@ def main() -> None:
             body = body.replace("{{ panorama }}", worlds.panorama(lang))
         if "{{ activities }}" in body:
             body = body.replace("{{ activities }}", worlds.activities(lang))
+        if "{{ comparison_tools }}" in body:
+            body = body.replace("{{ comparison_tools }}", comparisons.render(lang))
+            body += f'<script src="/assets/js/challenges.js?v={asset_version("assets/js/challenges.js")}" defer></script>'
         body = expand(body)
         out = ROOT / rel
         out.parent.mkdir(parents=True, exist_ok=True)

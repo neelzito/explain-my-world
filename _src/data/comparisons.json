@@ -1,0 +1,146 @@
+[
+  {
+    "action": {
+      "de": "Größen vergleichen",
+      "en": "Compare sizes"
+    },
+    "id": "whale-bus",
+    "images": [
+      "blue-whale"
+    ],
+    "question": {
+      "de": "Wie viele Busse ist ein Blauwal lang?",
+      "en": "How many buses long is a blue whale?"
+    },
+    "site": "animalsize",
+    "tip": {
+      "de": "Vergleiche den Wal mit einem Schulbus. Wechsle dann zum Auto und schätze noch einmal.",
+      "en": "Compare the whale with a school bus. Then switch to a car and guess again."
+    },
+    "urls": {
+      "de": "https://animalsize.com/?guess=1&a=blue-whale&ref=school-bus",
+      "en": "https://animalsize.com/?guess=1&a=blue-whale&ref=school-bus"
+    }
+  },
+  {
+    "action": {
+      "de": "Hunde vergleichen",
+      "en": "Compare dogs"
+    },
+    "id": "dog-heights",
+    "images": [
+      "chihuahua",
+      "great-dane"
+    ],
+    "question": {
+      "de": "Wie viele Chihuahuas hoch ist eine Dogge?",
+      "en": "How many Chihuahuas tall is a Great Dane?"
+    },
+    "site": "dogs",
+    "tip": {
+      "de": "Schau auf die Schulterhöhe. Finde eine dritte Rasse, die dazwischenpasst.",
+      "en": "Look at their shoulders. Add a third breed that you think fits in between."
+    },
+    "urls": {
+      "de": "https://dogsizecomparison.com/de/?guess=1#b=chihuahua:m,great-dane:m",
+      "en": "https://dogsizecomparison.com/?guess=1#b=chihuahua:m,great-dane:m"
+    }
+  },
+  {
+    "action": {
+      "de": "Tierrennen starten",
+      "en": "Race animals"
+    },
+    "id": "greyhound-cheetah",
+    "images": [
+      "greyhound",
+      "cheetah"
+    ],
+    "question": {
+      "de": "Ist ein Greyhound schneller als ein Gepard?",
+      "en": "Can a Greyhound outrun a cheetah?"
+    },
+    "site": "animalsize",
+    "tip": {
+      "de": "Tippe auf einen Sieger und starte das simulierte 100-Meter-Rennen. Lass dann einen Strauß mitlaufen.",
+      "en": "Pick a winner, then start the simulated 100-metre race. Try adding an ostrich."
+    },
+    "urls": {
+      "de": "https://animalsize.com/speed/?guess=1&a=greyhound,cheetah",
+      "en": "https://animalsize.com/speed/?guess=1&a=greyhound,cheetah"
+    }
+  },
+  {
+    "action": {
+      "de": "Hunderennen starten",
+      "en": "Race dogs"
+    },
+    "id": "dog-sprint",
+    "images": [
+      "beagle",
+      "whippet",
+      "greyhound"
+    ],
+    "question": {
+      "de": "Welcher Hund kommt zuerst ins Ziel?",
+      "en": "Which dog crosses the line first?"
+    },
+    "site": "dogs",
+    "tip": {
+      "de": "Lass Beagle, Whippet und Greyhound antreten. Tausche eine Rasse aus und starte noch einmal.",
+      "en": "Race a Beagle, a Whippet and a Greyhound. Swap in another breed and try again."
+    },
+    "urls": {
+      "de": "https://dogsizecomparison.com/de/hunde-wettrennen/?guess=1&b=beagle,whippet,greyhound&x=none",
+      "en": "https://dogsizecomparison.com/speed/?guess=1&b=beagle,whippet,greyhound&x=none"
+    }
+  },
+  {
+    "id": "african-giants",
+    "question": {
+      "de": "Wer wiegt mehr, Giraffe oder Elefant?",
+      "en": "Which weighs more, a giraffe or an elephant?"
+    },
+    "site": "animalsize",
+    "urls": {
+      "de": "https://animalsize.com/?guess=1&a=giraffe,african-bush-elephant",
+      "en": "https://animalsize.com/?guess=1&a=giraffe,african-bush-elephant"
+    }
+  },
+  {
+    "id": "beagle-labrador",
+    "question": {
+      "de": "Wie groß ist ein Labrador neben einem Beagle?",
+      "en": "How tall is a Labrador next to a Beagle?"
+    },
+    "site": "dogs",
+    "urls": {
+      "de": "https://dogsizecomparison.com/de/?guess=1#b=beagle:m,labrador-retriever:m",
+      "en": "https://dogsizecomparison.com/?guess=1#b=beagle:m,labrador-retriever:m"
+    }
+  },
+  {
+    "id": "ostrich-lion",
+    "question": {
+      "de": "Ist ein Strauß schneller als ein Löwe?",
+      "en": "Can an ostrich outrun a lion?"
+    },
+    "site": "animalsize",
+    "urls": {
+      "de": "https://animalsize.com/speed/?guess=1&a=ostrich,african-lion",
+      "en": "https://animalsize.com/speed/?guess=1&a=ostrich,african-lion"
+    }
+  },
+  {
+    "id": "whale-car",
+    "question": {
+      "de": "Wie viele Autos ist ein Blauwal lang?",
+      "en": "How many cars long is a blue whale?"
+    },
+    "site": "animalsize",
+    "urls": {
+      "de": "https://animalsize.com/?guess=1&a=blue-whale&ref=sedan",
+      "en": "https://animalsize.com/?guess=1&a=blue-whale&ref=sedan"
+    }
+  }
+]

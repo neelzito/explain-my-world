@@ -242,6 +242,8 @@ Edit bilingual activities in the apps repository’s `content/comparisons/activi
 
 To refresh the planet tool and worksheets, run `python3 _src/tools/import_labs.py` after updating the comparison catalogue or Space app data. It reads the sibling `Explain my World Apps` checkout (override with `EMW_APPS_DIR`) and copies the measurements and eight planet images. Run `python3 _src/tools/make_worksheets.py` with ReportLab and Pillow with WebP support, then rebuild the site. Keep the lesson order in `_src/classroom.py` aligned with the worksheet activities. Check the eight learner pages and answer keys on pages 9–10 in each language, then publish the individual sheets and packs together in `output/pdf/`.
 
+The country comparison uses the Atlas names, areas, page links and map notes. Refresh `_src/data/countries.json` through `_src/tools/make_atlas.py`. After changes to place IDs, centres or area classifications, run `python3 _src/tools/make_outlines.py` with Shapely 2.1+ and pyproj to rebuild `_src/data/outlines.json`. This optional step uses pinned [Natural Earth map units](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-details/) at 1:50m and 1:10m. Each outline has its own local equal-area projection. The browser scales the final simplified polygon by its filled area and the Atlas value. Ordinary site builds need only the snapshots.
+
 ### 8.4 SEO and discovery
 - Sitemap, `robots.txt` and Google Search Console are already set up. New pages are added to the sitemap automatically.
 - App pages target app-type searches ("world atlas app for kids"). Explore pages target question searches ("how did wolves become dogs").

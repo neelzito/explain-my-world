@@ -1,0 +1,3437 @@
+{
+  "DE": {
+    "km": 357592,
+    "centre": {
+      "lat": 51.1,
+      "lon": 10.4
+    },
+    "en": {
+      "name": "Germany",
+      "url": "/en/explore/atlas/europe/germany/"
+    },
+    "de": {
+      "name": "Deutschland",
+      "url": "/de/entdecken/atlas/europa/deutschland/"
+    }
+  },
+  "FR": {
+    "km": 551695,
+    "centre": {
+      "lat": 46.6,
+      "lon": 2.4
+    },
+    "en": {
+      "name": "France",
+      "url": "/en/explore/atlas/europe/france/"
+    },
+    "de": {
+      "name": "Frankreich",
+      "url": "/de/entdecken/atlas/europa/frankreich/"
+    }
+  },
+  "IT": {
+    "km": 302073,
+    "centre": {
+      "lat": 42.6,
+      "lon": 12.6
+    },
+    "en": {
+      "name": "Italy",
+      "url": "/en/explore/atlas/europe/italy/"
+    },
+    "de": {
+      "name": "Italien",
+      "url": "/de/entdecken/atlas/europa/italien/"
+    }
+  },
+  "GB": {
+    "km": 243610,
+    "centre": {
+      "lat": 54.4,
+      "lon": -2.4
+    },
+    "en": {
+      "name": "United Kingdom",
+      "url": "/en/explore/atlas/europe/united-kingdom/"
+    },
+    "de": {
+      "name": "Vereinigtes Königreich",
+      "url": "/de/entdecken/atlas/europa/vereinigtes-koenigreich/"
+    }
+  },
+  "ES": {
+    "km": 505990,
+    "centre": {
+      "lat": 40.3,
+      "lon": -3.7
+    },
+    "en": {
+      "name": "Spain",
+      "url": "/en/explore/atlas/europe/spain/"
+    },
+    "de": {
+      "name": "Spanien",
+      "url": "/de/entdecken/atlas/europa/spanien/"
+    }
+  },
+  "CH": {
+    "km": 41285,
+    "centre": {
+      "lat": 46.8,
+      "lon": 8.2
+    },
+    "en": {
+      "name": "Switzerland",
+      "url": "/en/explore/atlas/europe/switzerland/"
+    },
+    "de": {
+      "name": "Schweiz",
+      "url": "/de/entdecken/atlas/europa/schweiz/"
+    }
+  },
+  "NO": {
+    "km": 385207,
+    "centre": {
+      "lat": 62.5,
+      "lon": 9.8
+    },
+    "en": {
+      "name": "Norway",
+      "url": "/en/explore/atlas/europe/norway/"
+    },
+    "de": {
+      "name": "Norwegen",
+      "url": "/de/entdecken/atlas/europa/norwegen/"
+    }
+  },
+  "GR": {
+    "km": 131957,
+    "centre": {
+      "lat": 39.1,
+      "lon": 22.9
+    },
+    "en": {
+      "name": "Greece",
+      "url": "/en/explore/atlas/europe/greece/"
+    },
+    "de": {
+      "name": "Griechenland",
+      "url": "/de/entdecken/atlas/europa/griechenland/"
+    }
+  },
+  "EG": {
+    "km": 1002450,
+    "centre": {
+      "lat": 26.8,
+      "lon": 30.8
+    },
+    "en": {
+      "name": "Egypt",
+      "url": "/en/explore/atlas/africa/egypt/"
+    },
+    "de": {
+      "name": "Ägypten",
+      "url": "/de/entdecken/atlas/afrika/aegypten/"
+    }
+  },
+  "MA": {
+    "km": 446550,
+    "centre": {
+      "lat": 31.8,
+      "lon": -6.5
+    },
+    "en": {
+      "name": "Morocco",
+      "url": "/en/explore/atlas/africa/morocco/"
+    },
+    "de": {
+      "name": "Marokko",
+      "url": "/de/entdecken/atlas/afrika/marokko/"
+    }
+  },
+  "KE": {
+    "km": 580367,
+    "centre": {
+      "lat": 0.4,
+      "lon": 37.9
+    },
+    "en": {
+      "name": "Kenya",
+      "url": "/en/explore/atlas/africa/kenya/"
+    },
+    "de": {
+      "name": "Kenia",
+      "url": "/de/entdecken/atlas/afrika/kenia/"
+    }
+  },
+  "TZ": {
+    "km": 947303,
+    "centre": {
+      "lat": -6.3,
+      "lon": 34.9
+    },
+    "en": {
+      "name": "Tanzania",
+      "url": "/en/explore/atlas/africa/tanzania/"
+    },
+    "de": {
+      "name": "Tansania",
+      "url": "/de/entdecken/atlas/afrika/tansania/"
+    }
+  },
+  "ZA": {
+    "km": 1221037,
+    "centre": {
+      "lat": -29.0,
+      "lon": 24.5
+    },
+    "en": {
+      "name": "South Africa",
+      "url": "/en/explore/atlas/africa/south-africa/"
+    },
+    "de": {
+      "name": "Südafrika",
+      "url": "/de/entdecken/atlas/afrika/suedafrika/"
+    }
+  },
+  "MG": {
+    "km": 587041,
+    "centre": {
+      "lat": -19.0,
+      "lon": 46.7
+    },
+    "en": {
+      "name": "Madagascar",
+      "url": "/en/explore/atlas/africa/madagascar/"
+    },
+    "de": {
+      "name": "Madagaskar",
+      "url": "/de/entdecken/atlas/afrika/madagaskar/"
+    }
+  },
+  "US": {
+    "km": 9833520,
+    "centre": {
+      "lat": 39.5,
+      "lon": -98.5
+    },
+    "en": {
+      "name": "United States",
+      "url": "/en/explore/atlas/north-america/united-states/"
+    },
+    "de": {
+      "name": "Vereinigte Staaten (USA)",
+      "url": "/de/entdecken/atlas/nordamerika/vereinigte-staaten-usa/"
+    }
+  },
+  "CA": {
+    "km": 9984670,
+    "centre": {
+      "lat": 56.5,
+      "lon": -106.0
+    },
+    "en": {
+      "name": "Canada",
+      "url": "/en/explore/atlas/north-america/canada/"
+    },
+    "de": {
+      "name": "Kanada",
+      "url": "/de/entdecken/atlas/nordamerika/kanada/"
+    }
+  },
+  "MX": {
+    "km": 1964375,
+    "centre": {
+      "lat": 23.6,
+      "lon": -102.5
+    },
+    "en": {
+      "name": "Mexico",
+      "url": "/en/explore/atlas/north-america/mexico/"
+    },
+    "de": {
+      "name": "Mexiko",
+      "url": "/de/entdecken/atlas/nordamerika/mexiko/"
+    }
+  },
+  "BR": {
+    "km": 8515767,
+    "centre": {
+      "lat": -11.5,
+      "lon": -52.0
+    },
+    "en": {
+      "name": "Brazil",
+      "url": "/en/explore/atlas/south-america/brazil/"
+    },
+    "de": {
+      "name": "Brasilien",
+      "url": "/de/entdecken/atlas/suedamerika/brasilien/"
+    }
+  },
+  "PE": {
+    "km": 1285216,
+    "centre": {
+      "lat": -9.5,
+      "lon": -75.0
+    },
+    "en": {
+      "name": "Peru",
+      "url": "/en/explore/atlas/south-america/peru/"
+    },
+    "de": {
+      "name": "Peru",
+      "url": "/de/entdecken/atlas/suedamerika/peru/"
+    }
+  },
+  "AR": {
+    "km": 2780400,
+    "centre": {
+      "lat": -36.5,
+      "lon": -64.5
+    },
+    "en": {
+      "name": "Argentina",
+      "url": "/en/explore/atlas/south-america/argentina/"
+    },
+    "de": {
+      "name": "Argentinien",
+      "url": "/de/entdecken/atlas/suedamerika/argentinien/"
+    }
+  },
+  "CL": {
+    "km": 756102,
+    "centre": {
+      "lat": -33.0,
+      "lon": -71.0
+    },
+    "en": {
+      "name": "Chile",
+      "url": "/en/explore/atlas/south-america/chile/"
+    },
+    "de": {
+      "name": "Chile",
+      "url": "/de/entdecken/atlas/suedamerika/chile/"
+    }
+  },
+  "JP": {
+    "km": 377975,
+    "centre": {
+      "lat": 36.2,
+      "lon": 138.2
+    },
+    "en": {
+      "name": "Japan",
+      "url": "/en/explore/atlas/asia/japan/"
+    },
+    "de": {
+      "name": "Japan",
+      "url": "/de/entdecken/atlas/asien/japan/"
+    }
+  },
+  "CN": {
+    "km": 9596961,
+    "centre": {
+      "lat": 35.5,
+      "lon": 103.5
+    },
+    "en": {
+      "name": "China",
+      "url": "/en/explore/atlas/asia/china/"
+    },
+    "de": {
+      "name": "China",
+      "url": "/de/entdecken/atlas/asien/china/"
+    }
+  },
+  "IN": {
+    "km": 3287263,
+    "centre": {
+      "lat": 22.0,
+      "lon": 79.0
+    },
+    "en": {
+      "name": "India",
+      "url": "/en/explore/atlas/asia/india/"
+    },
+    "de": {
+      "name": "Indien",
+      "url": "/de/entdecken/atlas/asien/indien/"
+    }
+  },
+  "NP": {
+    "km": 147516,
+    "centre": {
+      "lat": 28.4,
+      "lon": 84.1
+    },
+    "en": {
+      "name": "Nepal",
+      "url": "/en/explore/atlas/asia/nepal/"
+    },
+    "de": {
+      "name": "Nepal",
+      "url": "/de/entdecken/atlas/asien/nepal/"
+    }
+  },
+  "TH": {
+    "km": 513120,
+    "centre": {
+      "lat": 15.2,
+      "lon": 101.0
+    },
+    "en": {
+      "name": "Thailand",
+      "url": "/en/explore/atlas/asia/thailand/"
+    },
+    "de": {
+      "name": "Thailand",
+      "url": "/de/entdecken/atlas/asien/thailand/"
+    }
+  },
+  "ID": {
+    "km": 1904569,
+    "centre": {
+      "lat": -2.5,
+      "lon": 117.0
+    },
+    "en": {
+      "name": "Indonesia",
+      "url": "/en/explore/atlas/asia/indonesia/"
+    },
+    "de": {
+      "name": "Indonesien",
+      "url": "/de/entdecken/atlas/asien/indonesien/"
+    }
+  },
+  "AU": {
+    "km": 7692024,
+    "centre": {
+      "lat": -25.2,
+      "lon": 133.8
+    },
+    "en": {
+      "name": "Australia",
+      "url": "/en/explore/atlas/oceania/australia/"
+    },
+    "de": {
+      "name": "Australien",
+      "url": "/de/entdecken/atlas/ozeanien/australien/"
+    }
+  },
+  "NZ": {
+    "km": 268021,
+    "centre": {
+      "lat": -41.5,
+      "lon": 172.5
+    },
+    "en": {
+      "name": "New Zealand",
+      "url": "/en/explore/atlas/oceania/new-zealand/"
+    },
+    "de": {
+      "name": "Neuseeland",
+      "url": "/de/entdecken/atlas/ozeanien/neuseeland/"
+    }
+  },
+  "AQ": {
+    "km": 14200000,
+    "centre": {
+      "lat": -78.0,
+      "lon": 15.0
+    },
+    "en": {
+      "name": "Antarctica",
+      "url": "/en/explore/atlas/antarctica/antarctica/"
+    },
+    "de": {
+      "name": "Antarktis",
+      "url": "/de/entdecken/atlas/antarktis/antarktis/"
+    }
+  },
+  "AE": {
+    "km": 83600,
+    "centre": {
+      "lat": 24.0,
+      "lon": 54.0
+    },
+    "en": {
+      "name": "United Arab Emirates",
+      "url": "/en/explore/atlas/asia/#area-AE"
+    },
+    "de": {
+      "name": "Vereinigte Arabische Emirate",
+      "url": "/de/entdecken/atlas/asien/#area-AE"
+    }
+  },
+  "AF": {
+    "km": 652230,
+    "centre": {
+      "lat": 33.0,
+      "lon": 65.0
+    },
+    "en": {
+      "name": "Afghanistan",
+      "url": "/en/explore/atlas/asia/#area-AF"
+    },
+    "de": {
+      "name": "Afghanistan",
+      "url": "/de/entdecken/atlas/asien/#area-AF"
+    }
+  },
+  "AL": {
+    "km": 28748,
+    "centre": {
+      "lat": 41.0,
+      "lon": 20.0
+    },
+    "en": {
+      "name": "Albania",
+      "url": "/en/explore/atlas/europe/#area-AL"
+    },
+    "de": {
+      "name": "Albanien",
+      "url": "/de/entdecken/atlas/europa/#area-AL"
+    }
+  },
+  "AM": {
+    "km": 29743,
+    "centre": {
+      "lat": 40.0,
+      "lon": 45.0
+    },
+    "en": {
+      "name": "Armenia",
+      "url": "/en/explore/atlas/asia/#area-AM"
+    },
+    "de": {
+      "name": "Armenien",
+      "url": "/de/entdecken/atlas/asien/#area-AM"
+    }
+  },
+  "AO": {
+    "km": 1246700,
+    "centre": {
+      "lat": -12.5,
+      "lon": 18.5
+    },
+    "en": {
+      "name": "Angola",
+      "url": "/en/explore/atlas/africa/#area-AO"
+    },
+    "de": {
+      "name": "Angola",
+      "url": "/de/entdecken/atlas/afrika/#area-AO"
+    }
+  },
+  "AT": {
+    "km": 83871,
+    "centre": {
+      "lat": 47.333,
+      "lon": 13.333
+    },
+    "en": {
+      "name": "Austria",
+      "url": "/en/explore/atlas/europe/#area-AT"
+    },
+    "de": {
+      "name": "Österreich",
+      "url": "/de/entdecken/atlas/europa/#area-AT"
+    }
+  },
+  "AZ": {
+    "km": 86600,
+    "centre": {
+      "lat": 40.5,
+      "lon": 47.5
+    },
+    "en": {
+      "name": "Azerbaijan",
+      "url": "/en/explore/atlas/asia/#area-AZ"
+    },
+    "de": {
+      "name": "Aserbaidschan",
+      "url": "/de/entdecken/atlas/asien/#area-AZ"
+    }
+  },
+  "BA": {
+    "km": 51209,
+    "centre": {
+      "lat": 44.0,
+      "lon": 18.0
+    },
+    "en": {
+      "name": "Bosnia and Herzegovina",
+      "url": "/en/explore/atlas/europe/#area-BA"
+    },
+    "de": {
+      "name": "Bosnien und Herzegowina",
+      "url": "/de/entdecken/atlas/europa/#area-BA"
+    }
+  },
+  "BD": {
+    "km": 147570,
+    "centre": {
+      "lat": 24.0,
+      "lon": 90.0
+    },
+    "en": {
+      "name": "Bangladesh",
+      "url": "/en/explore/atlas/asia/#area-BD"
+    },
+    "de": {
+      "name": "Bangladesch",
+      "url": "/de/entdecken/atlas/asien/#area-BD"
+    }
+  },
+  "BE": {
+    "km": 30528,
+    "centre": {
+      "lat": 50.833,
+      "lon": 4.0
+    },
+    "en": {
+      "name": "Belgium",
+      "url": "/en/explore/atlas/europe/#area-BE"
+    },
+    "de": {
+      "name": "Belgien",
+      "url": "/de/entdecken/atlas/europa/#area-BE"
+    }
+  },
+  "BF": {
+    "km": 272967,
+    "centre": {
+      "lat": 13.0,
+      "lon": -2.0
+    },
+    "en": {
+      "name": "Burkina Faso",
+      "url": "/en/explore/atlas/africa/#area-BF"
+    },
+    "de": {
+      "name": "Burkina Faso",
+      "url": "/de/entdecken/atlas/afrika/#area-BF"
+    }
+  },
+  "BG": {
+    "km": 110879,
+    "centre": {
+      "lat": 43.0,
+      "lon": 25.0
+    },
+    "en": {
+      "name": "Bulgaria",
+      "url": "/en/explore/atlas/europe/#area-BG"
+    },
+    "de": {
+      "name": "Bulgarien",
+      "url": "/de/entdecken/atlas/europa/#area-BG"
+    }
+  },
+  "BI": {
+    "km": 27834,
+    "centre": {
+      "lat": -3.5,
+      "lon": 30.0
+    },
+    "en": {
+      "name": "Burundi",
+      "url": "/en/explore/atlas/africa/#area-BI"
+    },
+    "de": {
+      "name": "Burundi",
+      "url": "/de/entdecken/atlas/afrika/#area-BI"
+    }
+  },
+  "BJ": {
+    "km": 112622,
+    "centre": {
+      "lat": 9.5,
+      "lon": 2.25
+    },
+    "en": {
+      "name": "Benin",
+      "url": "/en/explore/atlas/africa/#area-BJ"
+    },
+    "de": {
+      "name": "Benin",
+      "url": "/de/entdecken/atlas/afrika/#area-BJ"
+    }
+  },
+  "BN": {
+    "km": 5765,
+    "centre": {
+      "lat": 4.5,
+      "lon": 114.667
+    },
+    "en": {
+      "name": "Brunei",
+      "url": "/en/explore/atlas/asia/#area-BN"
+    },
+    "de": {
+      "name": "Brunei",
+      "url": "/de/entdecken/atlas/asien/#area-BN"
+    }
+  },
+  "BO": {
+    "km": 1098581,
+    "centre": {
+      "lat": -17.0,
+      "lon": -65.0
+    },
+    "en": {
+      "name": "Bolivia",
+      "url": "/en/explore/atlas/south-america/#area-BO"
+    },
+    "de": {
+      "name": "Bolivien",
+      "url": "/de/entdecken/atlas/suedamerika/#area-BO"
+    }
+  },
+  "BS": {
+    "km": 13943,
+    "centre": {
+      "lat": 24.25,
+      "lon": -76.0
+    },
+    "en": {
+      "name": "Bahamas",
+      "url": "/en/explore/atlas/north-america/#area-BS"
+    },
+    "de": {
+      "name": "Bahamas",
+      "url": "/de/entdecken/atlas/nordamerika/#area-BS"
+    }
+  },
+  "BT": {
+    "km": 38394,
+    "centre": {
+      "lat": 27.5,
+      "lon": 90.5
+    },
+    "en": {
+      "name": "Bhutan",
+      "url": "/en/explore/atlas/asia/#area-BT"
+    },
+    "de": {
+      "name": "Bhutan",
+      "url": "/de/entdecken/atlas/asien/#area-BT"
+    }
+  },
+  "BW": {
+    "km": 582000,
+    "centre": {
+      "lat": -22.0,
+      "lon": 24.0
+    },
+    "en": {
+      "name": "Botswana",
+      "url": "/en/explore/atlas/africa/#area-BW"
+    },
+    "de": {
+      "name": "Botswana",
+      "url": "/de/entdecken/atlas/afrika/#area-BW"
+    }
+  },
+  "BY": {
+    "km": 207600,
+    "centre": {
+      "lat": 53.0,
+      "lon": 28.0
+    },
+    "en": {
+      "name": "Belarus",
+      "url": "/en/explore/atlas/europe/#area-BY"
+    },
+    "de": {
+      "name": "Belarus",
+      "url": "/de/entdecken/atlas/europa/#area-BY"
+    }
+  },
+  "BZ": {
+    "km": 22966,
+    "centre": {
+      "lat": 17.25,
+      "lon": -88.75
+    },
+    "en": {
+      "name": "Belize",
+      "url": "/en/explore/atlas/north-america/#area-BZ"
+    },
+    "de": {
+      "name": "Belize",
+      "url": "/de/entdecken/atlas/nordamerika/#area-BZ"
+    }
+  },
+  "CD": {
+    "km": 2344858,
+    "centre": {
+      "lat": 0.0,
+      "lon": 25.0
+    },
+    "en": {
+      "name": "DR Congo",
+      "url": "/en/explore/atlas/africa/#area-CD"
+    },
+    "de": {
+      "name": "Kongo (Dem. Rep.)",
+      "url": "/de/entdecken/atlas/afrika/#area-CD"
+    }
+  },
+  "CF": {
+    "km": 622984,
+    "centre": {
+      "lat": 7.0,
+      "lon": 21.0
+    },
+    "en": {
+      "name": "Central African Republic",
+      "url": "/en/explore/atlas/africa/#area-CF"
+    },
+    "de": {
+      "name": "Zentralafrikanische Republik",
+      "url": "/de/entdecken/atlas/afrika/#area-CF"
+    }
+  },
+  "CG": {
+    "km": 342000,
+    "centre": {
+      "lat": -1.0,
+      "lon": 15.0
+    },
+    "en": {
+      "name": "Congo",
+      "url": "/en/explore/atlas/africa/#area-CG"
+    },
+    "de": {
+      "name": "Kongo",
+      "url": "/de/entdecken/atlas/afrika/#area-CG"
+    }
+  },
+  "CI": {
+    "km": 322463,
+    "centre": {
+      "lat": 8.0,
+      "lon": -5.0
+    },
+    "en": {
+      "name": "Ivory Coast",
+      "url": "/en/explore/atlas/africa/#area-CI"
+    },
+    "de": {
+      "name": "Côte d'Ivoire",
+      "url": "/de/entdecken/atlas/afrika/#area-CI"
+    }
+  },
+  "CM": {
+    "km": 475442,
+    "centre": {
+      "lat": 6.0,
+      "lon": 12.0
+    },
+    "en": {
+      "name": "Cameroon",
+      "url": "/en/explore/atlas/africa/#area-CM"
+    },
+    "de": {
+      "name": "Kamerun",
+      "url": "/de/entdecken/atlas/afrika/#area-CM"
+    }
+  },
+  "CN-TW": {
+    "km": 36197,
+    "centre": {
+      "lat": 23.7,
+      "lon": 121.0
+    },
+    "en": {
+      "name": "Taiwan",
+      "url": "/en/explore/atlas/asia/#area-CN-TW"
+    },
+    "de": {
+      "name": "Taiwan",
+      "url": "/de/entdecken/atlas/asien/#area-CN-TW"
+    }
+  },
+  "CO": {
+    "km": 1141748,
+    "centre": {
+      "lat": 4.0,
+      "lon": -72.0
+    },
+    "en": {
+      "name": "Colombia",
+      "url": "/en/explore/atlas/south-america/#area-CO"
+    },
+    "de": {
+      "name": "Kolumbien",
+      "url": "/de/entdecken/atlas/suedamerika/#area-CO"
+    }
+  },
+  "CR": {
+    "km": 51100,
+    "centre": {
+      "lat": 10.0,
+      "lon": -84.0
+    },
+    "en": {
+      "name": "Costa Rica",
+      "url": "/en/explore/atlas/north-america/#area-CR"
+    },
+    "de": {
+      "name": "Costa Rica",
+      "url": "/de/entdecken/atlas/nordamerika/#area-CR"
+    }
+  },
+  "CU": {
+    "km": 109884,
+    "centre": {
+      "lat": 21.5,
+      "lon": -80.0
+    },
+    "en": {
+      "name": "Cuba",
+      "url": "/en/explore/atlas/north-america/#area-CU"
+    },
+    "de": {
+      "name": "Kuba",
+      "url": "/de/entdecken/atlas/nordamerika/#area-CU"
+    }
+  },
+  "CY": {
+    "km": 9251,
+    "centre": {
+      "lat": 35.0,
+      "lon": 33.0
+    },
+    "en": {
+      "name": "Cyprus",
+      "url": "/en/explore/atlas/asia/#area-CY"
+    },
+    "de": {
+      "name": "Zypern",
+      "url": "/de/entdecken/atlas/asien/#area-CY"
+    }
+  },
+  "CZ": {
+    "km": 78865,
+    "centre": {
+      "lat": 49.75,
+      "lon": 15.5
+    },
+    "en": {
+      "name": "Czechia",
+      "url": "/en/explore/atlas/europe/#area-CZ"
+    },
+    "de": {
+      "name": "Tschechien",
+      "url": "/de/entdecken/atlas/europa/#area-CZ"
+    }
+  },
+  "DJ": {
+    "km": 23200,
+    "centre": {
+      "lat": 11.5,
+      "lon": 43.0
+    },
+    "en": {
+      "name": "Djibouti",
+      "url": "/en/explore/atlas/africa/#area-DJ"
+    },
+    "de": {
+      "name": "Dschibuti",
+      "url": "/de/entdecken/atlas/afrika/#area-DJ"
+    }
+  },
+  "DK": {
+    "km": 43094,
+    "centre": {
+      "lat": 56.0,
+      "lon": 10.0
+    },
+    "en": {
+      "name": "Denmark",
+      "url": "/en/explore/atlas/europe/#area-DK"
+    },
+    "de": {
+      "name": "Dänemark",
+      "url": "/de/entdecken/atlas/europa/#area-DK"
+    }
+  },
+  "DO": {
+    "km": 48671,
+    "centre": {
+      "lat": 19.0,
+      "lon": -70.667
+    },
+    "en": {
+      "name": "Dominican Republic",
+      "url": "/en/explore/atlas/north-america/#area-DO"
+    },
+    "de": {
+      "name": "Dominikanische Republik",
+      "url": "/de/entdecken/atlas/nordamerika/#area-DO"
+    }
+  },
+  "DZ": {
+    "km": 2381741,
+    "centre": {
+      "lat": 28.0,
+      "lon": 3.0
+    },
+    "en": {
+      "name": "Algeria",
+      "url": "/en/explore/atlas/africa/#area-DZ"
+    },
+    "de": {
+      "name": "Algerien",
+      "url": "/de/entdecken/atlas/afrika/#area-DZ"
+    }
+  },
+  "EC": {
+    "km": 276841,
+    "centre": {
+      "lat": -2.0,
+      "lon": -77.5
+    },
+    "en": {
+      "name": "Ecuador",
+      "url": "/en/explore/atlas/south-america/#area-EC"
+    },
+    "de": {
+      "name": "Ecuador",
+      "url": "/de/entdecken/atlas/suedamerika/#area-EC"
+    }
+  },
+  "EE": {
+    "km": 45227,
+    "centre": {
+      "lat": 59.0,
+      "lon": 26.0
+    },
+    "en": {
+      "name": "Estonia",
+      "url": "/en/explore/atlas/europe/#area-EE"
+    },
+    "de": {
+      "name": "Estland",
+      "url": "/de/entdecken/atlas/europa/#area-EE"
+    }
+  },
+  "EH": {
+    "km": 266000,
+    "centre": {
+      "lat": 24.5,
+      "lon": -13.0
+    },
+    "en": {
+      "name": "Western Sahara",
+      "url": "/en/explore/atlas/africa/#area-EH"
+    },
+    "de": {
+      "name": "Westsahara",
+      "url": "/de/entdecken/atlas/afrika/#area-EH"
+    }
+  },
+  "ER": {
+    "km": 117600,
+    "centre": {
+      "lat": 15.0,
+      "lon": 39.0
+    },
+    "en": {
+      "name": "Eritrea",
+      "url": "/en/explore/atlas/africa/#area-ER"
+    },
+    "de": {
+      "name": "Eritrea",
+      "url": "/de/entdecken/atlas/afrika/#area-ER"
+    }
+  },
+  "ET": {
+    "km": 1104300,
+    "centre": {
+      "lat": 8.0,
+      "lon": 38.0
+    },
+    "en": {
+      "name": "Ethiopia",
+      "url": "/en/explore/atlas/africa/#area-ET"
+    },
+    "de": {
+      "name": "Äthiopien",
+      "url": "/de/entdecken/atlas/afrika/#area-ET"
+    }
+  },
+  "FI": {
+    "km": 338424,
+    "centre": {
+      "lat": 64.0,
+      "lon": 26.0
+    },
+    "en": {
+      "name": "Finland",
+      "url": "/en/explore/atlas/europe/#area-FI"
+    },
+    "de": {
+      "name": "Finnland",
+      "url": "/de/entdecken/atlas/europa/#area-FI"
+    }
+  },
+  "FJ": {
+    "km": 18272,
+    "centre": {
+      "lat": -18.0,
+      "lon": 175.0
+    },
+    "en": {
+      "name": "Fiji",
+      "url": "/en/explore/atlas/oceania/#area-FJ"
+    },
+    "de": {
+      "name": "Fidschi",
+      "url": "/de/entdecken/atlas/ozeanien/#area-FJ"
+    }
+  },
+  "FK": {
+    "km": 12173,
+    "centre": {
+      "lat": -51.75,
+      "lon": -59.0
+    },
+    "en": {
+      "name": "Falkland Islands",
+      "url": "/en/explore/atlas/south-america/#area-FK"
+    },
+    "de": {
+      "name": "Falklandinseln",
+      "url": "/de/entdecken/atlas/suedamerika/#area-FK"
+    }
+  },
+  "GA": {
+    "km": 267668,
+    "centre": {
+      "lat": -1.0,
+      "lon": 11.75
+    },
+    "en": {
+      "name": "Gabon",
+      "url": "/en/explore/atlas/africa/#area-GA"
+    },
+    "de": {
+      "name": "Gabun",
+      "url": "/de/entdecken/atlas/afrika/#area-GA"
+    }
+  },
+  "GE": {
+    "km": 69700,
+    "centre": {
+      "lat": 42.0,
+      "lon": 43.5
+    },
+    "en": {
+      "name": "Georgia",
+      "url": "/en/explore/atlas/asia/#area-GE"
+    },
+    "de": {
+      "name": "Georgien",
+      "url": "/de/entdecken/atlas/asien/#area-GE"
+    }
+  },
+  "GH": {
+    "km": 238533,
+    "centre": {
+      "lat": 8.0,
+      "lon": -2.0
+    },
+    "en": {
+      "name": "Ghana",
+      "url": "/en/explore/atlas/africa/#area-GH"
+    },
+    "de": {
+      "name": "Ghana",
+      "url": "/de/entdecken/atlas/afrika/#area-GH"
+    }
+  },
+  "GL": {
+    "km": 2166086,
+    "centre": {
+      "lat": 72.0,
+      "lon": -40.0
+    },
+    "en": {
+      "name": "Greenland",
+      "url": "/en/explore/atlas/north-america/#area-GL"
+    },
+    "de": {
+      "name": "Grönland",
+      "url": "/de/entdecken/atlas/nordamerika/#area-GL"
+    }
+  },
+  "GM": {
+    "km": 10689,
+    "centre": {
+      "lat": 13.467,
+      "lon": -16.567
+    },
+    "en": {
+      "name": "Gambia",
+      "url": "/en/explore/atlas/africa/#area-GM"
+    },
+    "de": {
+      "name": "Gambia",
+      "url": "/de/entdecken/atlas/afrika/#area-GM"
+    }
+  },
+  "GN": {
+    "km": 245857,
+    "centre": {
+      "lat": 11.0,
+      "lon": -10.0
+    },
+    "en": {
+      "name": "Guinea",
+      "url": "/en/explore/atlas/africa/#area-GN"
+    },
+    "de": {
+      "name": "Guinea",
+      "url": "/de/entdecken/atlas/afrika/#area-GN"
+    }
+  },
+  "GQ": {
+    "km": 28051,
+    "centre": {
+      "lat": 2.0,
+      "lon": 10.0
+    },
+    "en": {
+      "name": "Equatorial Guinea",
+      "url": "/en/explore/atlas/africa/#area-GQ"
+    },
+    "de": {
+      "name": "Äquatorialguinea",
+      "url": "/de/entdecken/atlas/afrika/#area-GQ"
+    }
+  },
+  "GT": {
+    "km": 108889,
+    "centre": {
+      "lat": 15.5,
+      "lon": -90.25
+    },
+    "en": {
+      "name": "Guatemala",
+      "url": "/en/explore/atlas/north-america/#area-GT"
+    },
+    "de": {
+      "name": "Guatemala",
+      "url": "/de/entdecken/atlas/nordamerika/#area-GT"
+    }
+  },
+  "GW": {
+    "km": 36125,
+    "centre": {
+      "lat": 12.0,
+      "lon": -15.0
+    },
+    "en": {
+      "name": "Guinea-Bissau",
+      "url": "/en/explore/atlas/africa/#area-GW"
+    },
+    "de": {
+      "name": "Guinea-Bissau",
+      "url": "/de/entdecken/atlas/afrika/#area-GW"
+    }
+  },
+  "GY": {
+    "km": 214969,
+    "centre": {
+      "lat": 5.0,
+      "lon": -59.0
+    },
+    "en": {
+      "name": "Guyana",
+      "url": "/en/explore/atlas/south-america/#area-GY"
+    },
+    "de": {
+      "name": "Guyana",
+      "url": "/de/entdecken/atlas/suedamerika/#area-GY"
+    }
+  },
+  "HN": {
+    "km": 112492,
+    "centre": {
+      "lat": 15.0,
+      "lon": -86.5
+    },
+    "en": {
+      "name": "Honduras",
+      "url": "/en/explore/atlas/north-america/#area-HN"
+    },
+    "de": {
+      "name": "Honduras",
+      "url": "/de/entdecken/atlas/nordamerika/#area-HN"
+    }
+  },
+  "HR": {
+    "km": 56594,
+    "centre": {
+      "lat": 45.167,
+      "lon": 15.5
+    },
+    "en": {
+      "name": "Croatia",
+      "url": "/en/explore/atlas/europe/#area-HR"
+    },
+    "de": {
+      "name": "Kroatien",
+      "url": "/de/entdecken/atlas/europa/#area-HR"
+    }
+  },
+  "HT": {
+    "km": 27750,
+    "centre": {
+      "lat": 19.0,
+      "lon": -72.417
+    },
+    "en": {
+      "name": "Haiti",
+      "url": "/en/explore/atlas/north-america/#area-HT"
+    },
+    "de": {
+      "name": "Haiti",
+      "url": "/de/entdecken/atlas/nordamerika/#area-HT"
+    }
+  },
+  "HU": {
+    "km": 93028,
+    "centre": {
+      "lat": 47.0,
+      "lon": 20.0
+    },
+    "en": {
+      "name": "Hungary",
+      "url": "/en/explore/atlas/europe/#area-HU"
+    },
+    "de": {
+      "name": "Ungarn",
+      "url": "/de/entdecken/atlas/europa/#area-HU"
+    }
+  },
+  "IE": {
+    "km": 70273,
+    "centre": {
+      "lat": 53.0,
+      "lon": -8.0
+    },
+    "en": {
+      "name": "Ireland",
+      "url": "/en/explore/atlas/europe/#area-IE"
+    },
+    "de": {
+      "name": "Irland",
+      "url": "/de/entdecken/atlas/europa/#area-IE"
+    }
+  },
+  "IL": {
+    "km": 20770,
+    "centre": {
+      "lat": 31.47,
+      "lon": 35.13
+    },
+    "en": {
+      "name": "Israel",
+      "url": "/en/explore/atlas/asia/#area-IL"
+    },
+    "de": {
+      "name": "Israel",
+      "url": "/de/entdecken/atlas/asien/#area-IL"
+    }
+  },
+  "IQ": {
+    "km": 438317,
+    "centre": {
+      "lat": 33.0,
+      "lon": 44.0
+    },
+    "en": {
+      "name": "Iraq",
+      "url": "/en/explore/atlas/asia/#area-IQ"
+    },
+    "de": {
+      "name": "Irak",
+      "url": "/de/entdecken/atlas/asien/#area-IQ"
+    }
+  },
+  "IR": {
+    "km": 1648195,
+    "centre": {
+      "lat": 32.0,
+      "lon": 53.0
+    },
+    "en": {
+      "name": "Iran",
+      "url": "/en/explore/atlas/asia/#area-IR"
+    },
+    "de": {
+      "name": "Iran",
+      "url": "/de/entdecken/atlas/asien/#area-IR"
+    }
+  },
+  "IS": {
+    "km": 103000,
+    "centre": {
+      "lat": 65.0,
+      "lon": -18.0
+    },
+    "en": {
+      "name": "Iceland",
+      "url": "/en/explore/atlas/europe/#area-IS"
+    },
+    "de": {
+      "name": "Island",
+      "url": "/de/entdecken/atlas/europa/#area-IS"
+    }
+  },
+  "JM": {
+    "km": 10991,
+    "centre": {
+      "lat": 18.25,
+      "lon": -77.5
+    },
+    "en": {
+      "name": "Jamaica",
+      "url": "/en/explore/atlas/north-america/#area-JM"
+    },
+    "de": {
+      "name": "Jamaika",
+      "url": "/de/entdecken/atlas/nordamerika/#area-JM"
+    }
+  },
+  "JO": {
+    "km": 89342,
+    "centre": {
+      "lat": 31.0,
+      "lon": 36.0
+    },
+    "en": {
+      "name": "Jordan",
+      "url": "/en/explore/atlas/asia/#area-JO"
+    },
+    "de": {
+      "name": "Jordanien",
+      "url": "/de/entdecken/atlas/asien/#area-JO"
+    }
+  },
+  "KG": {
+    "km": 199951,
+    "centre": {
+      "lat": 41.0,
+      "lon": 75.0
+    },
+    "en": {
+      "name": "Kyrgyzstan",
+      "url": "/en/explore/atlas/asia/#area-KG"
+    },
+    "de": {
+      "name": "Kirgisistan",
+      "url": "/de/entdecken/atlas/asien/#area-KG"
+    }
+  },
+  "KH": {
+    "km": 181035,
+    "centre": {
+      "lat": 13.0,
+      "lon": 105.0
+    },
+    "en": {
+      "name": "Cambodia",
+      "url": "/en/explore/atlas/asia/#area-KH"
+    },
+    "de": {
+      "name": "Kambodscha",
+      "url": "/de/entdecken/atlas/asien/#area-KH"
+    }
+  },
+  "KP": {
+    "km": 120538,
+    "centre": {
+      "lat": 40.0,
+      "lon": 127.0
+    },
+    "en": {
+      "name": "North Korea",
+      "url": "/en/explore/atlas/asia/#area-KP"
+    },
+    "de": {
+      "name": "Nordkorea",
+      "url": "/de/entdecken/atlas/asien/#area-KP"
+    }
+  },
+  "KR": {
+    "km": 100210,
+    "centre": {
+      "lat": 37.0,
+      "lon": 127.5
+    },
+    "en": {
+      "name": "South Korea",
+      "url": "/en/explore/atlas/asia/#area-KR"
+    },
+    "de": {
+      "name": "Südkorea",
+      "url": "/de/entdecken/atlas/asien/#area-KR"
+    }
+  },
+  "KW": {
+    "km": 17818,
+    "centre": {
+      "lat": 29.5,
+      "lon": 45.75
+    },
+    "en": {
+      "name": "Kuwait",
+      "url": "/en/explore/atlas/asia/#area-KW"
+    },
+    "de": {
+      "name": "Kuwait",
+      "url": "/de/entdecken/atlas/asien/#area-KW"
+    }
+  },
+  "KZ": {
+    "km": 2724900,
+    "centre": {
+      "lat": 48.0,
+      "lon": 68.0
+    },
+    "en": {
+      "name": "Kazakhstan",
+      "url": "/en/explore/atlas/asia/#area-KZ"
+    },
+    "de": {
+      "name": "Kasachstan",
+      "url": "/de/entdecken/atlas/asien/#area-KZ"
+    }
+  },
+  "LA": {
+    "km": 236800,
+    "centre": {
+      "lat": 18.0,
+      "lon": 105.0
+    },
+    "en": {
+      "name": "Laos",
+      "url": "/en/explore/atlas/asia/#area-LA"
+    },
+    "de": {
+      "name": "Laos",
+      "url": "/de/entdecken/atlas/asien/#area-LA"
+    }
+  },
+  "LB": {
+    "km": 10452,
+    "centre": {
+      "lat": 33.833,
+      "lon": 35.833
+    },
+    "en": {
+      "name": "Lebanon",
+      "url": "/en/explore/atlas/asia/#area-LB"
+    },
+    "de": {
+      "name": "Libanon",
+      "url": "/de/entdecken/atlas/asien/#area-LB"
+    }
+  },
+  "LK": {
+    "km": 65610,
+    "centre": {
+      "lat": 7.0,
+      "lon": 81.0
+    },
+    "en": {
+      "name": "Sri Lanka",
+      "url": "/en/explore/atlas/asia/#area-LK"
+    },
+    "de": {
+      "name": "Sri Lanka",
+      "url": "/de/entdecken/atlas/asien/#area-LK"
+    }
+  },
+  "LR": {
+    "km": 111369,
+    "centre": {
+      "lat": 6.5,
+      "lon": -9.5
+    },
+    "en": {
+      "name": "Liberia",
+      "url": "/en/explore/atlas/africa/#area-LR"
+    },
+    "de": {
+      "name": "Liberia",
+      "url": "/de/entdecken/atlas/afrika/#area-LR"
+    }
+  },
+  "LS": {
+    "km": 30355,
+    "centre": {
+      "lat": -29.5,
+      "lon": 28.5
+    },
+    "en": {
+      "name": "Lesotho",
+      "url": "/en/explore/atlas/africa/#area-LS"
+    },
+    "de": {
+      "name": "Lesotho",
+      "url": "/de/entdecken/atlas/afrika/#area-LS"
+    }
+  },
+  "LT": {
+    "km": 65300,
+    "centre": {
+      "lat": 56.0,
+      "lon": 24.0
+    },
+    "en": {
+      "name": "Lithuania",
+      "url": "/en/explore/atlas/europe/#area-LT"
+    },
+    "de": {
+      "name": "Litauen",
+      "url": "/de/entdecken/atlas/europa/#area-LT"
+    }
+  },
+  "LV": {
+    "km": 64559,
+    "centre": {
+      "lat": 57.0,
+      "lon": 25.0
+    },
+    "en": {
+      "name": "Latvia",
+      "url": "/en/explore/atlas/europe/#area-LV"
+    },
+    "de": {
+      "name": "Lettland",
+      "url": "/de/entdecken/atlas/europa/#area-LV"
+    }
+  },
+  "LY": {
+    "km": 1759540,
+    "centre": {
+      "lat": 25.0,
+      "lon": 17.0
+    },
+    "en": {
+      "name": "Libya",
+      "url": "/en/explore/atlas/africa/#area-LY"
+    },
+    "de": {
+      "name": "Libyen",
+      "url": "/de/entdecken/atlas/afrika/#area-LY"
+    }
+  },
+  "MD": {
+    "km": 33846,
+    "centre": {
+      "lat": 47.0,
+      "lon": 29.0
+    },
+    "en": {
+      "name": "Moldova",
+      "url": "/en/explore/atlas/europe/#area-MD"
+    },
+    "de": {
+      "name": "Moldawien",
+      "url": "/de/entdecken/atlas/europa/#area-MD"
+    }
+  },
+  "ME": {
+    "km": 13812,
+    "centre": {
+      "lat": 42.5,
+      "lon": 19.3
+    },
+    "en": {
+      "name": "Montenegro",
+      "url": "/en/explore/atlas/europe/#area-ME"
+    },
+    "de": {
+      "name": "Montenegro",
+      "url": "/de/entdecken/atlas/europa/#area-ME"
+    }
+  },
+  "MK": {
+    "km": 25713,
+    "centre": {
+      "lat": 41.833,
+      "lon": 22.0
+    },
+    "en": {
+      "name": "North Macedonia",
+      "url": "/en/explore/atlas/europe/#area-MK"
+    },
+    "de": {
+      "name": "Nordmazedonien",
+      "url": "/de/entdecken/atlas/europa/#area-MK"
+    }
+  },
+  "ML": {
+    "km": 1240192,
+    "centre": {
+      "lat": 17.0,
+      "lon": -4.0
+    },
+    "en": {
+      "name": "Mali",
+      "url": "/en/explore/atlas/africa/#area-ML"
+    },
+    "de": {
+      "name": "Mali",
+      "url": "/de/entdecken/atlas/afrika/#area-ML"
+    }
+  },
+  "MM": {
+    "km": 676578,
+    "centre": {
+      "lat": 22.0,
+      "lon": 98.0
+    },
+    "en": {
+      "name": "Myanmar",
+      "url": "/en/explore/atlas/asia/#area-MM"
+    },
+    "de": {
+      "name": "Myanmar",
+      "url": "/de/entdecken/atlas/asien/#area-MM"
+    }
+  },
+  "MN": {
+    "km": 1564110,
+    "centre": {
+      "lat": 46.0,
+      "lon": 105.0
+    },
+    "en": {
+      "name": "Mongolia",
+      "url": "/en/explore/atlas/asia/#area-MN"
+    },
+    "de": {
+      "name": "Mongolei",
+      "url": "/de/entdecken/atlas/asien/#area-MN"
+    }
+  },
+  "MR": {
+    "km": 1030700,
+    "centre": {
+      "lat": 20.0,
+      "lon": -12.0
+    },
+    "en": {
+      "name": "Mauritania",
+      "url": "/en/explore/atlas/africa/#area-MR"
+    },
+    "de": {
+      "name": "Mauretanien",
+      "url": "/de/entdecken/atlas/afrika/#area-MR"
+    }
+  },
+  "MW": {
+    "km": 118484,
+    "centre": {
+      "lat": -13.5,
+      "lon": 34.0
+    },
+    "en": {
+      "name": "Malawi",
+      "url": "/en/explore/atlas/africa/#area-MW"
+    },
+    "de": {
+      "name": "Malawi",
+      "url": "/de/entdecken/atlas/afrika/#area-MW"
+    }
+  },
+  "MY": {
+    "km": 330803,
+    "centre": {
+      "lat": 2.5,
+      "lon": 112.5
+    },
+    "en": {
+      "name": "Malaysia",
+      "url": "/en/explore/atlas/asia/#area-MY"
+    },
+    "de": {
+      "name": "Malaysia",
+      "url": "/de/entdecken/atlas/asien/#area-MY"
+    }
+  },
+  "MZ": {
+    "km": 801590,
+    "centre": {
+      "lat": -18.25,
+      "lon": 35.0
+    },
+    "en": {
+      "name": "Mozambique",
+      "url": "/en/explore/atlas/africa/#area-MZ"
+    },
+    "de": {
+      "name": "Mosambik",
+      "url": "/de/entdecken/atlas/afrika/#area-MZ"
+    }
+  },
+  "NA": {
+    "km": 825615,
+    "centre": {
+      "lat": -22.0,
+      "lon": 17.0
+    },
+    "en": {
+      "name": "Namibia",
+      "url": "/en/explore/atlas/africa/#area-NA"
+    },
+    "de": {
+      "name": "Namibia",
+      "url": "/de/entdecken/atlas/afrika/#area-NA"
+    }
+  },
+  "NC": {
+    "km": 18575,
+    "centre": {
+      "lat": -21.5,
+      "lon": 165.5
+    },
+    "en": {
+      "name": "New Caledonia",
+      "url": "/en/explore/atlas/oceania/#area-NC"
+    },
+    "de": {
+      "name": "Neukaledonien",
+      "url": "/de/entdecken/atlas/ozeanien/#area-NC"
+    }
+  },
+  "NE": {
+    "km": 1267000,
+    "centre": {
+      "lat": 16.0,
+      "lon": 8.0
+    },
+    "en": {
+      "name": "Niger",
+      "url": "/en/explore/atlas/africa/#area-NE"
+    },
+    "de": {
+      "name": "Niger",
+      "url": "/de/entdecken/atlas/afrika/#area-NE"
+    }
+  },
+  "NG": {
+    "km": 923768,
+    "centre": {
+      "lat": 10.0,
+      "lon": 8.0
+    },
+    "en": {
+      "name": "Nigeria",
+      "url": "/en/explore/atlas/africa/#area-NG"
+    },
+    "de": {
+      "name": "Nigeria",
+      "url": "/de/entdecken/atlas/afrika/#area-NG"
+    }
+  },
+  "NI": {
+    "km": 130373,
+    "centre": {
+      "lat": 13.0,
+      "lon": -85.0
+    },
+    "en": {
+      "name": "Nicaragua",
+      "url": "/en/explore/atlas/north-america/#area-NI"
+    },
+    "de": {
+      "name": "Nicaragua",
+      "url": "/de/entdecken/atlas/nordamerika/#area-NI"
+    }
+  },
+  "NL": {
+    "km": 41850,
+    "centre": {
+      "lat": 52.5,
+      "lon": 5.75
+    },
+    "en": {
+      "name": "Netherlands",
+      "url": "/en/explore/atlas/europe/#area-NL"
+    },
+    "de": {
+      "name": "Niederlande",
+      "url": "/de/entdecken/atlas/europa/#area-NL"
+    }
+  },
+  "OM": {
+    "km": 309500,
+    "centre": {
+      "lat": 21.0,
+      "lon": 57.0
+    },
+    "en": {
+      "name": "Oman",
+      "url": "/en/explore/atlas/asia/#area-OM"
+    },
+    "de": {
+      "name": "Oman",
+      "url": "/de/entdecken/atlas/asien/#area-OM"
+    }
+  },
+  "PA": {
+    "km": 75417,
+    "centre": {
+      "lat": 9.0,
+      "lon": -80.0
+    },
+    "en": {
+      "name": "Panama",
+      "url": "/en/explore/atlas/north-america/#area-PA"
+    },
+    "de": {
+      "name": "Panama",
+      "url": "/de/entdecken/atlas/nordamerika/#area-PA"
+    }
+  },
+  "PG": {
+    "km": 462840,
+    "centre": {
+      "lat": -6.0,
+      "lon": 147.0
+    },
+    "en": {
+      "name": "Papua New Guinea",
+      "url": "/en/explore/atlas/oceania/#area-PG"
+    },
+    "de": {
+      "name": "Papua-Neuguinea",
+      "url": "/de/entdecken/atlas/ozeanien/#area-PG"
+    }
+  },
+  "PH": {
+    "km": 342353,
+    "centre": {
+      "lat": 13.0,
+      "lon": 122.0
+    },
+    "en": {
+      "name": "Philippines",
+      "url": "/en/explore/atlas/asia/#area-PH"
+    },
+    "de": {
+      "name": "Philippinen",
+      "url": "/de/entdecken/atlas/asien/#area-PH"
+    }
+  },
+  "PK": {
+    "km": 881912,
+    "centre": {
+      "lat": 30.0,
+      "lon": 70.0
+    },
+    "en": {
+      "name": "Pakistan",
+      "url": "/en/explore/atlas/asia/#area-PK"
+    },
+    "de": {
+      "name": "Pakistan",
+      "url": "/de/entdecken/atlas/asien/#area-PK"
+    }
+  },
+  "PL": {
+    "km": 312679,
+    "centre": {
+      "lat": 52.0,
+      "lon": 20.0
+    },
+    "en": {
+      "name": "Poland",
+      "url": "/en/explore/atlas/europe/#area-PL"
+    },
+    "de": {
+      "name": "Polen",
+      "url": "/de/entdecken/atlas/europa/#area-PL"
+    }
+  },
+  "PR": {
+    "km": 8870,
+    "centre": {
+      "lat": 18.25,
+      "lon": -66.5
+    },
+    "en": {
+      "name": "Puerto Rico",
+      "url": "/en/explore/atlas/north-america/#area-PR"
+    },
+    "de": {
+      "name": "Puerto Rico",
+      "url": "/de/entdecken/atlas/nordamerika/#area-PR"
+    }
+  },
+  "PT": {
+    "km": 92090,
+    "centre": {
+      "lat": 39.5,
+      "lon": -8.0
+    },
+    "en": {
+      "name": "Portugal",
+      "url": "/en/explore/atlas/europe/#area-PT"
+    },
+    "de": {
+      "name": "Portugal",
+      "url": "/de/entdecken/atlas/europa/#area-PT"
+    }
+  },
+  "PY": {
+    "km": 406752,
+    "centre": {
+      "lat": -23.0,
+      "lon": -58.0
+    },
+    "en": {
+      "name": "Paraguay",
+      "url": "/en/explore/atlas/south-america/#area-PY"
+    },
+    "de": {
+      "name": "Paraguay",
+      "url": "/de/entdecken/atlas/suedamerika/#area-PY"
+    }
+  },
+  "QA": {
+    "km": 11586,
+    "centre": {
+      "lat": 25.5,
+      "lon": 51.25
+    },
+    "en": {
+      "name": "Qatar",
+      "url": "/en/explore/atlas/asia/#area-QA"
+    },
+    "de": {
+      "name": "Katar",
+      "url": "/de/entdecken/atlas/asien/#area-QA"
+    }
+  },
+  "RO": {
+    "km": 238391,
+    "centre": {
+      "lat": 46.0,
+      "lon": 25.0
+    },
+    "en": {
+      "name": "Romania",
+      "url": "/en/explore/atlas/europe/#area-RO"
+    },
+    "de": {
+      "name": "Rumänien",
+      "url": "/de/entdecken/atlas/europa/#area-RO"
+    }
+  },
+  "RS": {
+    "km": 88361,
+    "centre": {
+      "lat": 44.0,
+      "lon": 21.0
+    },
+    "en": {
+      "name": "Serbia",
+      "url": "/en/explore/atlas/europe/#area-RS"
+    },
+    "de": {
+      "name": "Serbien",
+      "url": "/de/entdecken/atlas/europa/#area-RS"
+    }
+  },
+  "RU": {
+    "km": 17098242,
+    "centre": {
+      "lat": 60.0,
+      "lon": 100.0
+    },
+    "en": {
+      "name": "Russia",
+      "url": "/en/explore/atlas/europe/#area-RU"
+    },
+    "de": {
+      "name": "Russland",
+      "url": "/de/entdecken/atlas/europa/#area-RU"
+    }
+  },
+  "RW": {
+    "km": 26338,
+    "centre": {
+      "lat": -2.0,
+      "lon": 30.0
+    },
+    "en": {
+      "name": "Rwanda",
+      "url": "/en/explore/atlas/africa/#area-RW"
+    },
+    "de": {
+      "name": "Ruanda",
+      "url": "/de/entdecken/atlas/afrika/#area-RW"
+    }
+  },
+  "SA": {
+    "km": 2149690,
+    "centre": {
+      "lat": 25.0,
+      "lon": 45.0
+    },
+    "en": {
+      "name": "Saudi Arabia",
+      "url": "/en/explore/atlas/asia/#area-SA"
+    },
+    "de": {
+      "name": "Saudi-Arabien",
+      "url": "/de/entdecken/atlas/asien/#area-SA"
+    }
+  },
+  "SD": {
+    "km": 1886068,
+    "centre": {
+      "lat": 15.0,
+      "lon": 30.0
+    },
+    "en": {
+      "name": "Sudan",
+      "url": "/en/explore/atlas/africa/#area-SD"
+    },
+    "de": {
+      "name": "Sudan",
+      "url": "/de/entdecken/atlas/afrika/#area-SD"
+    }
+  },
+  "SE": {
+    "km": 450295,
+    "centre": {
+      "lat": 62.0,
+      "lon": 15.0
+    },
+    "en": {
+      "name": "Sweden",
+      "url": "/en/explore/atlas/europe/#area-SE"
+    },
+    "de": {
+      "name": "Schweden",
+      "url": "/de/entdecken/atlas/europa/#area-SE"
+    }
+  },
+  "SI": {
+    "km": 20273,
+    "centre": {
+      "lat": 46.117,
+      "lon": 14.817
+    },
+    "en": {
+      "name": "Slovenia",
+      "url": "/en/explore/atlas/europe/#area-SI"
+    },
+    "de": {
+      "name": "Slowenien",
+      "url": "/de/entdecken/atlas/europa/#area-SI"
+    }
+  },
+  "SK": {
+    "km": 49037,
+    "centre": {
+      "lat": 48.667,
+      "lon": 19.5
+    },
+    "en": {
+      "name": "Slovakia",
+      "url": "/en/explore/atlas/europe/#area-SK"
+    },
+    "de": {
+      "name": "Slowakei",
+      "url": "/de/entdecken/atlas/europa/#area-SK"
+    }
+  },
+  "SL": {
+    "km": 71740,
+    "centre": {
+      "lat": 8.5,
+      "lon": -11.5
+    },
+    "en": {
+      "name": "Sierra Leone",
+      "url": "/en/explore/atlas/africa/#area-SL"
+    },
+    "de": {
+      "name": "Sierra Leone",
+      "url": "/de/entdecken/atlas/afrika/#area-SL"
+    }
+  },
+  "SN": {
+    "km": 196722,
+    "centre": {
+      "lat": 14.0,
+      "lon": -14.0
+    },
+    "en": {
+      "name": "Senegal",
+      "url": "/en/explore/atlas/africa/#area-SN"
+    },
+    "de": {
+      "name": "Senegal",
+      "url": "/de/entdecken/atlas/afrika/#area-SN"
+    }
+  },
+  "SO": {
+    "km": 637657,
+    "centre": {
+      "lat": 10.0,
+      "lon": 49.0
+    },
+    "en": {
+      "name": "Somalia",
+      "url": "/en/explore/atlas/africa/#area-SO"
+    },
+    "de": {
+      "name": "Somalia",
+      "url": "/de/entdecken/atlas/afrika/#area-SO"
+    }
+  },
+  "SR": {
+    "km": 163820,
+    "centre": {
+      "lat": 4.0,
+      "lon": -56.0
+    },
+    "en": {
+      "name": "Suriname",
+      "url": "/en/explore/atlas/south-america/#area-SR"
+    },
+    "de": {
+      "name": "Suriname",
+      "url": "/de/entdecken/atlas/suedamerika/#area-SR"
+    }
+  },
+  "SS": {
+    "km": 619745,
+    "centre": {
+      "lat": 7.0,
+      "lon": 30.0
+    },
+    "en": {
+      "name": "South Sudan",
+      "url": "/en/explore/atlas/africa/#area-SS"
+    },
+    "de": {
+      "name": "Südsudan",
+      "url": "/de/entdecken/atlas/afrika/#area-SS"
+    }
+  },
+  "SV": {
+    "km": 21041,
+    "centre": {
+      "lat": 13.833,
+      "lon": -88.917
+    },
+    "en": {
+      "name": "El Salvador",
+      "url": "/en/explore/atlas/north-america/#area-SV"
+    },
+    "de": {
+      "name": "El Salvador",
+      "url": "/de/entdecken/atlas/nordamerika/#area-SV"
+    }
+  },
+  "SY": {
+    "km": 185180,
+    "centre": {
+      "lat": 35.0,
+      "lon": 38.0
+    },
+    "en": {
+      "name": "Syria",
+      "url": "/en/explore/atlas/asia/#area-SY"
+    },
+    "de": {
+      "name": "Syrien",
+      "url": "/de/entdecken/atlas/asien/#area-SY"
+    }
+  },
+  "SZ": {
+    "km": 17364,
+    "centre": {
+      "lat": -26.5,
+      "lon": 31.5
+    },
+    "en": {
+      "name": "Eswatini",
+      "url": "/en/explore/atlas/africa/#area-SZ"
+    },
+    "de": {
+      "name": "Eswatini",
+      "url": "/de/entdecken/atlas/afrika/#area-SZ"
+    }
+  },
+  "TD": {
+    "km": 1284000,
+    "centre": {
+      "lat": 15.0,
+      "lon": 19.0
+    },
+    "en": {
+      "name": "Chad",
+      "url": "/en/explore/atlas/africa/#area-TD"
+    },
+    "de": {
+      "name": "Tschad",
+      "url": "/de/entdecken/atlas/afrika/#area-TD"
+    }
+  },
+  "TF": {
+    "km": 7747,
+    "centre": {
+      "lat": -49.25,
+      "lon": 69.167
+    },
+    "en": {
+      "name": "French Southern and Antarctic Lands",
+      "url": "/en/explore/atlas/oceania/#area-TF"
+    },
+    "de": {
+      "name": "Französische Süd- und Antarktisgebiete",
+      "url": "/de/entdecken/atlas/ozeanien/#area-TF"
+    }
+  },
+  "TG": {
+    "km": 56785,
+    "centre": {
+      "lat": 8.0,
+      "lon": 1.167
+    },
+    "en": {
+      "name": "Togo",
+      "url": "/en/explore/atlas/africa/#area-TG"
+    },
+    "de": {
+      "name": "Togo",
+      "url": "/de/entdecken/atlas/afrika/#area-TG"
+    }
+  },
+  "TJ": {
+    "km": 143100,
+    "centre": {
+      "lat": 39.0,
+      "lon": 71.0
+    },
+    "en": {
+      "name": "Tajikistan",
+      "url": "/en/explore/atlas/asia/#area-TJ"
+    },
+    "de": {
+      "name": "Tadschikistan",
+      "url": "/de/entdecken/atlas/asien/#area-TJ"
+    }
+  },
+  "TL": {
+    "km": 14874,
+    "centre": {
+      "lat": -8.833,
+      "lon": 125.917
+    },
+    "en": {
+      "name": "Timor-Leste",
+      "url": "/en/explore/atlas/asia/#area-TL"
+    },
+    "de": {
+      "name": "Osttimor",
+      "url": "/de/entdecken/atlas/asien/#area-TL"
+    }
+  },
+  "TM": {
+    "km": 488100,
+    "centre": {
+      "lat": 40.0,
+      "lon": 60.0
+    },
+    "en": {
+      "name": "Turkmenistan",
+      "url": "/en/explore/atlas/asia/#area-TM"
+    },
+    "de": {
+      "name": "Turkmenistan",
+      "url": "/de/entdecken/atlas/asien/#area-TM"
+    }
+  },
+  "TN": {
+    "km": 163610,
+    "centre": {
+      "lat": 34.0,
+      "lon": 9.0
+    },
+    "en": {
+      "name": "Tunisia",
+      "url": "/en/explore/atlas/africa/#area-TN"
+    },
+    "de": {
+      "name": "Tunesien",
+      "url": "/de/entdecken/atlas/afrika/#area-TN"
+    }
+  },
+  "TR": {
+    "km": 783562,
+    "centre": {
+      "lat": 39.0,
+      "lon": 35.0
+    },
+    "en": {
+      "name": "Türkiye",
+      "url": "/en/explore/atlas/asia/#area-TR"
+    },
+    "de": {
+      "name": "Türkei",
+      "url": "/de/entdecken/atlas/asien/#area-TR"
+    }
+  },
+  "TT": {
+    "km": 5130,
+    "centre": {
+      "lat": 11.0,
+      "lon": -61.0
+    },
+    "en": {
+      "name": "Trinidad and Tobago",
+      "url": "/en/explore/atlas/north-america/#area-TT"
+    },
+    "de": {
+      "name": "Trinidad und Tobago",
+      "url": "/de/entdecken/atlas/nordamerika/#area-TT"
+    }
+  },
+  "UA": {
+    "km": 603500,
+    "centre": {
+      "lat": 49.0,
+      "lon": 32.0
+    },
+    "en": {
+      "name": "Ukraine",
+      "url": "/en/explore/atlas/europe/#area-UA"
+    },
+    "de": {
+      "name": "Ukraine",
+      "url": "/de/entdecken/atlas/europa/#area-UA"
+    }
+  },
+  "UG": {
+    "km": 241550,
+    "centre": {
+      "lat": 1.0,
+      "lon": 32.0
+    },
+    "en": {
+      "name": "Uganda",
+      "url": "/en/explore/atlas/africa/#area-UG"
+    },
+    "de": {
+      "name": "Uganda",
+      "url": "/de/entdecken/atlas/afrika/#area-UG"
+    }
+  },
+  "UY": {
+    "km": 181034,
+    "centre": {
+      "lat": -33.0,
+      "lon": -56.0
+    },
+    "en": {
+      "name": "Uruguay",
+      "url": "/en/explore/atlas/south-america/#area-UY"
+    },
+    "de": {
+      "name": "Uruguay",
+      "url": "/de/entdecken/atlas/suedamerika/#area-UY"
+    }
+  },
+  "UZ": {
+    "km": 447400,
+    "centre": {
+      "lat": 41.0,
+      "lon": 64.0
+    },
+    "en": {
+      "name": "Uzbekistan",
+      "url": "/en/explore/atlas/asia/#area-UZ"
+    },
+    "de": {
+      "name": "Usbekistan",
+      "url": "/de/entdecken/atlas/asien/#area-UZ"
+    }
+  },
+  "VE": {
+    "km": 916445,
+    "centre": {
+      "lat": 8.0,
+      "lon": -66.0
+    },
+    "en": {
+      "name": "Venezuela",
+      "url": "/en/explore/atlas/south-america/#area-VE"
+    },
+    "de": {
+      "name": "Venezuela",
+      "url": "/de/entdecken/atlas/suedamerika/#area-VE"
+    }
+  },
+  "VN": {
+    "km": 331212,
+    "centre": {
+      "lat": 16.167,
+      "lon": 107.833
+    },
+    "en": {
+      "name": "Vietnam",
+      "url": "/en/explore/atlas/asia/#area-VN"
+    },
+    "de": {
+      "name": "Vietnam",
+      "url": "/de/entdecken/atlas/asien/#area-VN"
+    }
+  },
+  "XK": {
+    "km": 10908,
+    "centre": {
+      "lat": 42.667,
+      "lon": 21.167
+    },
+    "en": {
+      "name": "Kosovo",
+      "url": "/en/explore/atlas/europe/#area-XK"
+    },
+    "de": {
+      "name": "Kosovo",
+      "url": "/de/entdecken/atlas/europa/#area-XK"
+    }
+  },
+  "YE": {
+    "km": 527968,
+    "centre": {
+      "lat": 15.0,
+      "lon": 48.0
+    },
+    "en": {
+      "name": "Yemen",
+      "url": "/en/explore/atlas/asia/#area-YE"
+    },
+    "de": {
+      "name": "Jemen",
+      "url": "/de/entdecken/atlas/asien/#area-YE"
+    }
+  },
+  "ZM": {
+    "km": 752612,
+    "centre": {
+      "lat": -15.0,
+      "lon": 30.0
+    },
+    "en": {
+      "name": "Zambia",
+      "url": "/en/explore/atlas/africa/#area-ZM"
+    },
+    "de": {
+      "name": "Sambia",
+      "url": "/de/entdecken/atlas/afrika/#area-ZM"
+    }
+  },
+  "ZW": {
+    "km": 390757,
+    "centre": {
+      "lat": -20.0,
+      "lon": 30.0
+    },
+    "en": {
+      "name": "Zimbabwe",
+      "url": "/en/explore/atlas/africa/#area-ZW"
+    },
+    "de": {
+      "name": "Simbabwe",
+      "url": "/de/entdecken/atlas/afrika/#area-ZW"
+    }
+  },
+  "AD": {
+    "km": 468,
+    "centre": {
+      "lat": 42.5,
+      "lon": 1.5
+    },
+    "en": {
+      "name": "Andorra",
+      "url": "/en/explore/atlas/europe/#area-AD"
+    },
+    "de": {
+      "name": "Andorra",
+      "url": "/de/entdecken/atlas/europa/#area-AD"
+    }
+  },
+  "AG": {
+    "km": 442,
+    "centre": {
+      "lat": 17.05,
+      "lon": -61.8
+    },
+    "en": {
+      "name": "Antigua and Barbuda",
+      "url": "/en/explore/atlas/north-america/#area-AG"
+    },
+    "de": {
+      "name": "Antigua und Barbuda",
+      "url": "/de/entdecken/atlas/nordamerika/#area-AG"
+    }
+  },
+  "BB": {
+    "km": 430,
+    "centre": {
+      "lat": 13.167,
+      "lon": -59.533
+    },
+    "en": {
+      "name": "Barbados",
+      "url": "/en/explore/atlas/north-america/#area-BB"
+    },
+    "de": {
+      "name": "Barbados",
+      "url": "/de/entdecken/atlas/nordamerika/#area-BB"
+    }
+  },
+  "BH": {
+    "km": 765,
+    "centre": {
+      "lat": 26.0,
+      "lon": 50.55
+    },
+    "en": {
+      "name": "Bahrain",
+      "url": "/en/explore/atlas/asia/#area-BH"
+    },
+    "de": {
+      "name": "Bahrain",
+      "url": "/de/entdecken/atlas/asien/#area-BH"
+    }
+  },
+  "CV": {
+    "km": 4033,
+    "centre": {
+      "lat": 16.0,
+      "lon": -24.0
+    },
+    "en": {
+      "name": "Cape Verde",
+      "url": "/en/explore/atlas/africa/#area-CV"
+    },
+    "de": {
+      "name": "Kap Verde",
+      "url": "/de/entdecken/atlas/afrika/#area-CV"
+    }
+  },
+  "DM": {
+    "km": 751,
+    "centre": {
+      "lat": 15.417,
+      "lon": -61.333
+    },
+    "en": {
+      "name": "Dominica",
+      "url": "/en/explore/atlas/north-america/#area-DM"
+    },
+    "de": {
+      "name": "Dominica",
+      "url": "/de/entdecken/atlas/nordamerika/#area-DM"
+    }
+  },
+  "FM": {
+    "km": 702,
+    "centre": {
+      "lat": 6.917,
+      "lon": 158.25
+    },
+    "en": {
+      "name": "Micronesia",
+      "url": "/en/explore/atlas/oceania/#area-FM"
+    },
+    "de": {
+      "name": "Mikronesien",
+      "url": "/de/entdecken/atlas/ozeanien/#area-FM"
+    }
+  },
+  "GD": {
+    "km": 344,
+    "centre": {
+      "lat": 12.117,
+      "lon": -61.667
+    },
+    "en": {
+      "name": "Grenada",
+      "url": "/en/explore/atlas/north-america/#area-GD"
+    },
+    "de": {
+      "name": "Grenada",
+      "url": "/de/entdecken/atlas/nordamerika/#area-GD"
+    }
+  },
+  "KI": {
+    "km": 811,
+    "centre": {
+      "lat": 1.417,
+      "lon": 173.0
+    },
+    "en": {
+      "name": "Kiribati",
+      "url": "/en/explore/atlas/oceania/#area-KI"
+    },
+    "de": {
+      "name": "Kiribati",
+      "url": "/de/entdecken/atlas/ozeanien/#area-KI"
+    }
+  },
+  "KM": {
+    "km": 1862,
+    "centre": {
+      "lat": -12.167,
+      "lon": 44.25
+    },
+    "en": {
+      "name": "Comoros",
+      "url": "/en/explore/atlas/africa/#area-KM"
+    },
+    "de": {
+      "name": "Komoren",
+      "url": "/de/entdecken/atlas/afrika/#area-KM"
+    }
+  },
+  "KN": {
+    "km": 261,
+    "centre": {
+      "lat": 17.333,
+      "lon": -62.75
+    },
+    "en": {
+      "name": "Saint Kitts and Nevis",
+      "url": "/en/explore/atlas/north-america/#area-KN"
+    },
+    "de": {
+      "name": "St. Kitts und Nevis",
+      "url": "/de/entdecken/atlas/nordamerika/#area-KN"
+    }
+  },
+  "LC": {
+    "km": 616,
+    "centre": {
+      "lat": 13.883,
+      "lon": -60.967
+    },
+    "en": {
+      "name": "Saint Lucia",
+      "url": "/en/explore/atlas/north-america/#area-LC"
+    },
+    "de": {
+      "name": "St. Lucia",
+      "url": "/de/entdecken/atlas/nordamerika/#area-LC"
+    }
+  },
+  "LI": {
+    "km": 160,
+    "centre": {
+      "lat": 47.267,
+      "lon": 9.533
+    },
+    "en": {
+      "name": "Liechtenstein",
+      "url": "/en/explore/atlas/europe/#area-LI"
+    },
+    "de": {
+      "name": "Liechtenstein",
+      "url": "/de/entdecken/atlas/europa/#area-LI"
+    }
+  },
+  "LU": {
+    "km": 2586,
+    "centre": {
+      "lat": 49.75,
+      "lon": 6.167
+    },
+    "en": {
+      "name": "Luxembourg",
+      "url": "/en/explore/atlas/europe/#area-LU"
+    },
+    "de": {
+      "name": "Luxemburg",
+      "url": "/de/entdecken/atlas/europa/#area-LU"
+    }
+  },
+  "MC": {
+    "km": 2,
+    "centre": {
+      "lat": 43.733,
+      "lon": 7.4
+    },
+    "en": {
+      "name": "Monaco",
+      "url": "/en/explore/atlas/europe/#area-MC"
+    },
+    "de": {
+      "name": "Monaco",
+      "url": "/de/entdecken/atlas/europa/#area-MC"
+    }
+  },
+  "MH": {
+    "km": 181,
+    "centre": {
+      "lat": 9.0,
+      "lon": 168.0
+    },
+    "en": {
+      "name": "Marshall Islands",
+      "url": "/en/explore/atlas/oceania/#area-MH"
+    },
+    "de": {
+      "name": "Marshallinseln",
+      "url": "/de/entdecken/atlas/ozeanien/#area-MH"
+    }
+  },
+  "MT": {
+    "km": 316,
+    "centre": {
+      "lat": 35.833,
+      "lon": 14.583
+    },
+    "en": {
+      "name": "Malta",
+      "url": "/en/explore/atlas/europe/#area-MT"
+    },
+    "de": {
+      "name": "Malta",
+      "url": "/de/entdecken/atlas/europa/#area-MT"
+    }
+  },
+  "MU": {
+    "km": 2040,
+    "centre": {
+      "lat": -20.283,
+      "lon": 57.55
+    },
+    "en": {
+      "name": "Mauritius",
+      "url": "/en/explore/atlas/africa/#area-MU"
+    },
+    "de": {
+      "name": "Mauritius",
+      "url": "/de/entdecken/atlas/afrika/#area-MU"
+    }
+  },
+  "MV": {
+    "km": 300,
+    "centre": {
+      "lat": 3.25,
+      "lon": 73.0
+    },
+    "en": {
+      "name": "Maldives",
+      "url": "/en/explore/atlas/asia/#area-MV"
+    },
+    "de": {
+      "name": "Malediven",
+      "url": "/de/entdecken/atlas/asien/#area-MV"
+    }
+  },
+  "NR": {
+    "km": 21,
+    "centre": {
+      "lat": -0.533,
+      "lon": 166.917
+    },
+    "en": {
+      "name": "Nauru",
+      "url": "/en/explore/atlas/oceania/#area-NR"
+    },
+    "de": {
+      "name": "Nauru",
+      "url": "/de/entdecken/atlas/ozeanien/#area-NR"
+    }
+  },
+  "PW": {
+    "km": 459,
+    "centre": {
+      "lat": 7.5,
+      "lon": 134.5
+    },
+    "en": {
+      "name": "Palau",
+      "url": "/en/explore/atlas/oceania/#area-PW"
+    },
+    "de": {
+      "name": "Palau",
+      "url": "/de/entdecken/atlas/ozeanien/#area-PW"
+    }
+  },
+  "SB": {
+    "km": 28896,
+    "centre": {
+      "lat": -8.0,
+      "lon": 159.0
+    },
+    "en": {
+      "name": "Solomon Islands",
+      "url": "/en/explore/atlas/oceania/#area-SB"
+    },
+    "de": {
+      "name": "Salomonen",
+      "url": "/de/entdecken/atlas/ozeanien/#area-SB"
+    }
+  },
+  "SC": {
+    "km": 452,
+    "centre": {
+      "lat": -4.583,
+      "lon": 55.667
+    },
+    "en": {
+      "name": "Seychelles",
+      "url": "/en/explore/atlas/africa/#area-SC"
+    },
+    "de": {
+      "name": "Seychellen",
+      "url": "/de/entdecken/atlas/afrika/#area-SC"
+    }
+  },
+  "SG": {
+    "km": 710,
+    "centre": {
+      "lat": 1.367,
+      "lon": 103.8
+    },
+    "en": {
+      "name": "Singapore",
+      "url": "/en/explore/atlas/asia/#area-SG"
+    },
+    "de": {
+      "name": "Singapur",
+      "url": "/de/entdecken/atlas/asien/#area-SG"
+    }
+  },
+  "SM": {
+    "km": 61,
+    "centre": {
+      "lat": 43.767,
+      "lon": 12.417
+    },
+    "en": {
+      "name": "San Marino",
+      "url": "/en/explore/atlas/europe/#area-SM"
+    },
+    "de": {
+      "name": "San Marino",
+      "url": "/de/entdecken/atlas/europa/#area-SM"
+    }
+  },
+  "ST": {
+    "km": 964,
+    "centre": {
+      "lat": 1.0,
+      "lon": 7.0
+    },
+    "en": {
+      "name": "São Tomé and Príncipe",
+      "url": "/en/explore/atlas/africa/#area-ST"
+    },
+    "de": {
+      "name": "São Tomé und Príncipe",
+      "url": "/de/entdecken/atlas/afrika/#area-ST"
+    }
+  },
+  "TO": {
+    "km": 747,
+    "centre": {
+      "lat": -20.0,
+      "lon": -175.0
+    },
+    "en": {
+      "name": "Tonga",
+      "url": "/en/explore/atlas/oceania/#area-TO"
+    },
+    "de": {
+      "name": "Tonga",
+      "url": "/de/entdecken/atlas/ozeanien/#area-TO"
+    }
+  },
+  "TV": {
+    "km": 26,
+    "centre": {
+      "lat": -8.0,
+      "lon": 178.0
+    },
+    "en": {
+      "name": "Tuvalu",
+      "url": "/en/explore/atlas/oceania/#area-TV"
+    },
+    "de": {
+      "name": "Tuvalu",
+      "url": "/de/entdecken/atlas/ozeanien/#area-TV"
+    }
+  },
+  "VA": {
+    "km": 1,
+    "centre": {
+      "lat": 41.9,
+      "lon": 12.45
+    },
+    "en": {
+      "name": "Vatican City",
+      "url": "/en/explore/atlas/europe/#area-VA"
+    },
+    "de": {
+      "name": "Vatikanstadt",
+      "url": "/de/entdecken/atlas/europa/#area-VA"
+    }
+  },
+  "VC": {
+    "km": 389,
+    "centre": {
+      "lat": 13.25,
+      "lon": -61.2
+    },
+    "en": {
+      "name": "Saint Vincent and the Grenadines",
+      "url": "/en/explore/atlas/north-america/#area-VC"
+    },
+    "de": {
+      "name": "St. Vincent und die Grenadinen",
+      "url": "/de/entdecken/atlas/nordamerika/#area-VC"
+    }
+  },
+  "VU": {
+    "km": 12189,
+    "centre": {
+      "lat": -16.0,
+      "lon": 167.0
+    },
+    "en": {
+      "name": "Vanuatu",
+      "url": "/en/explore/atlas/oceania/#area-VU"
+    },
+    "de": {
+      "name": "Vanuatu",
+      "url": "/de/entdecken/atlas/ozeanien/#area-VU"
+    }
+  },
+  "WS": {
+    "km": 2842,
+    "centre": {
+      "lat": -13.583,
+      "lon": -172.333
+    },
+    "en": {
+      "name": "Samoa",
+      "url": "/en/explore/atlas/oceania/#area-WS"
+    },
+    "de": {
+      "name": "Samoa",
+      "url": "/de/entdecken/atlas/ozeanien/#area-WS"
+    }
+  },
+  "AS": {
+    "km": 199,
+    "centre": {
+      "lat": -14.333,
+      "lon": -170.0
+    },
+    "en": {
+      "name": "American Samoa",
+      "url": "/en/explore/atlas/oceania/#area-AS"
+    },
+    "de": {
+      "name": "Amerikanisch-Samoa",
+      "url": "/de/entdecken/atlas/ozeanien/#area-AS"
+    }
+  },
+  "AW": {
+    "km": 180,
+    "centre": {
+      "lat": 12.5,
+      "lon": -69.967
+    },
+    "en": {
+      "name": "Aruba",
+      "url": "/en/explore/atlas/north-america/#area-AW"
+    },
+    "de": {
+      "name": "Aruba",
+      "url": "/de/entdecken/atlas/nordamerika/#area-AW"
+    }
+  },
+  "BM": {
+    "km": 54,
+    "centre": {
+      "lat": 32.333,
+      "lon": -64.75
+    },
+    "en": {
+      "name": "Bermuda",
+      "url": "/en/explore/atlas/north-america/#area-BM"
+    },
+    "de": {
+      "name": "Bermuda",
+      "url": "/de/entdecken/atlas/nordamerika/#area-BM"
+    }
+  },
+  "CK": {
+    "km": 236,
+    "centre": {
+      "lat": -21.233,
+      "lon": -159.767
+    },
+    "en": {
+      "name": "Cook Islands",
+      "url": "/en/explore/atlas/oceania/#area-CK"
+    },
+    "de": {
+      "name": "Cookinseln",
+      "url": "/de/entdecken/atlas/ozeanien/#area-CK"
+    }
+  },
+  "CW": {
+    "km": 444,
+    "centre": {
+      "lat": 12.117,
+      "lon": -68.933
+    },
+    "en": {
+      "name": "Curaçao",
+      "url": "/en/explore/atlas/north-america/#area-CW"
+    },
+    "de": {
+      "name": "Curaçao",
+      "url": "/de/entdecken/atlas/nordamerika/#area-CW"
+    }
+  },
+  "FO": {
+    "km": 1393,
+    "centre": {
+      "lat": 62.0,
+      "lon": -7.0
+    },
+    "en": {
+      "name": "Faroe Islands",
+      "url": "/en/explore/atlas/europe/#area-FO"
+    },
+    "de": {
+      "name": "Färöer-Inseln",
+      "url": "/de/entdecken/atlas/europa/#area-FO"
+    }
+  },
+  "GF": {
+    "km": 83534,
+    "centre": {
+      "lat": 4.0,
+      "lon": -53.0
+    },
+    "en": {
+      "name": "French Guiana",
+      "url": "/en/explore/atlas/south-america/#area-GF"
+    },
+    "de": {
+      "name": "Französisch-Guayana",
+      "url": "/de/entdecken/atlas/suedamerika/#area-GF"
+    }
+  },
+  "GG": {
+    "km": 78,
+    "centre": {
+      "lat": 49.467,
+      "lon": -2.583
+    },
+    "en": {
+      "name": "Guernsey",
+      "url": "/en/explore/atlas/europe/#area-GG"
+    },
+    "de": {
+      "name": "Guernsey",
+      "url": "/de/entdecken/atlas/europa/#area-GG"
+    }
+  },
+  "GI": {
+    "km": 6,
+    "centre": {
+      "lat": 36.133,
+      "lon": -5.35
+    },
+    "en": {
+      "name": "Gibraltar",
+      "url": "/en/explore/atlas/europe/#area-GI"
+    },
+    "de": {
+      "name": "Gibraltar",
+      "url": "/de/entdecken/atlas/europa/#area-GI"
+    }
+  },
+  "GP": {
+    "km": 1628,
+    "centre": {
+      "lat": 16.25,
+      "lon": -61.583
+    },
+    "en": {
+      "name": "Guadeloupe",
+      "url": "/en/explore/atlas/north-america/#area-GP"
+    },
+    "de": {
+      "name": "Guadeloupe",
+      "url": "/de/entdecken/atlas/nordamerika/#area-GP"
+    }
+  },
+  "GU": {
+    "km": 549,
+    "centre": {
+      "lat": 13.467,
+      "lon": 144.783
+    },
+    "en": {
+      "name": "Guam",
+      "url": "/en/explore/atlas/oceania/#area-GU"
+    },
+    "de": {
+      "name": "Guam",
+      "url": "/de/entdecken/atlas/ozeanien/#area-GU"
+    }
+  },
+  "HK": {
+    "km": 1104,
+    "centre": {
+      "lat": 22.267,
+      "lon": 114.188
+    },
+    "en": {
+      "name": "Hong Kong",
+      "url": "/en/explore/atlas/asia/#area-HK"
+    },
+    "de": {
+      "name": "Hongkong",
+      "url": "/de/entdecken/atlas/asien/#area-HK"
+    }
+  },
+  "IM": {
+    "km": 572,
+    "centre": {
+      "lat": 54.25,
+      "lon": -4.5
+    },
+    "en": {
+      "name": "Isle of Man",
+      "url": "/en/explore/atlas/europe/#area-IM"
+    },
+    "de": {
+      "name": "Insel Man",
+      "url": "/de/entdecken/atlas/europa/#area-IM"
+    }
+  },
+  "JE": {
+    "km": 116,
+    "centre": {
+      "lat": 49.25,
+      "lon": -2.167
+    },
+    "en": {
+      "name": "Jersey",
+      "url": "/en/explore/atlas/europe/#area-JE"
+    },
+    "de": {
+      "name": "Jersey",
+      "url": "/de/entdecken/atlas/europa/#area-JE"
+    }
+  },
+  "KY": {
+    "km": 264,
+    "centre": {
+      "lat": 19.5,
+      "lon": -80.5
+    },
+    "en": {
+      "name": "Cayman Islands",
+      "url": "/en/explore/atlas/north-america/#area-KY"
+    },
+    "de": {
+      "name": "Kaimaninseln",
+      "url": "/de/entdecken/atlas/nordamerika/#area-KY"
+    }
+  },
+  "MO": {
+    "km": 30,
+    "centre": {
+      "lat": 22.167,
+      "lon": 113.55
+    },
+    "en": {
+      "name": "Macau",
+      "url": "/en/explore/atlas/asia/#area-MO"
+    },
+    "de": {
+      "name": "Macao",
+      "url": "/de/entdecken/atlas/asien/#area-MO"
+    }
+  },
+  "MP": {
+    "km": 464,
+    "centre": {
+      "lat": 15.2,
+      "lon": 145.75
+    },
+    "en": {
+      "name": "Northern Mariana Islands",
+      "url": "/en/explore/atlas/oceania/#area-MP"
+    },
+    "de": {
+      "name": "Nördliche Marianen",
+      "url": "/de/entdecken/atlas/ozeanien/#area-MP"
+    }
+  },
+  "MQ": {
+    "km": 1128,
+    "centre": {
+      "lat": 14.667,
+      "lon": -61.0
+    },
+    "en": {
+      "name": "Martinique",
+      "url": "/en/explore/atlas/north-america/#area-MQ"
+    },
+    "de": {
+      "name": "Martinique",
+      "url": "/de/entdecken/atlas/nordamerika/#area-MQ"
+    }
+  },
+  "PF": {
+    "km": 4167,
+    "centre": {
+      "lat": -15.0,
+      "lon": -140.0
+    },
+    "en": {
+      "name": "French Polynesia",
+      "url": "/en/explore/atlas/oceania/#area-PF"
+    },
+    "de": {
+      "name": "Französisch-Polynesien",
+      "url": "/de/entdecken/atlas/ozeanien/#area-PF"
+    }
+  },
+  "PS": {
+    "km": 6220,
+    "centre": {
+      "lat": 31.9,
+      "lon": 35.2
+    },
+    "en": {
+      "name": "Palestine",
+      "url": "/en/explore/atlas/asia/#area-PS"
+    },
+    "de": {
+      "name": "Palästina",
+      "url": "/de/entdecken/atlas/asien/#area-PS"
+    }
+  },
+  "RE": {
+    "km": 2511,
+    "centre": {
+      "lat": -21.15,
+      "lon": 55.5
+    },
+    "en": {
+      "name": "Réunion",
+      "url": "/en/explore/atlas/africa/#area-RE"
+    },
+    "de": {
+      "name": "Réunion",
+      "url": "/de/entdecken/atlas/afrika/#area-RE"
+    }
+  },
+  "SX": {
+    "km": 34,
+    "centre": {
+      "lat": 18.033,
+      "lon": -63.05
+    },
+    "en": {
+      "name": "Sint Maarten",
+      "url": "/en/explore/atlas/north-america/#area-SX"
+    },
+    "de": {
+      "name": "Sint Maarten",
+      "url": "/de/entdecken/atlas/nordamerika/#area-SX"
+    }
+  },
+  "TC": {
+    "km": 948,
+    "centre": {
+      "lat": 21.75,
+      "lon": -71.583
+    },
+    "en": {
+      "name": "Turks and Caicos Islands",
+      "url": "/en/explore/atlas/north-america/#area-TC"
+    },
+    "de": {
+      "name": "Turks-und Caicosinseln",
+      "url": "/de/entdecken/atlas/nordamerika/#area-TC"
+    }
+  },
+  "VG": {
+    "km": 151,
+    "centre": {
+      "lat": 18.431,
+      "lon": -64.623
+    },
+    "en": {
+      "name": "British Virgin Islands",
+      "url": "/en/explore/atlas/north-america/#area-VG"
+    },
+    "de": {
+      "name": "Britische Jungferninseln",
+      "url": "/de/entdecken/atlas/nordamerika/#area-VG"
+    }
+  },
+  "VI": {
+    "km": 347,
+    "centre": {
+      "lat": 18.35,
+      "lon": -64.933
+    },
+    "en": {
+      "name": "United States Virgin Islands",
+      "url": "/en/explore/atlas/north-america/#area-VI"
+    },
+    "de": {
+      "name": "Amerikanische Jungferninseln",
+      "url": "/de/entdecken/atlas/nordamerika/#area-VI"
+    }
+  },
+  "YT": {
+    "km": 374,
+    "centre": {
+      "lat": -12.833,
+      "lon": 45.167
+    },
+    "en": {
+      "name": "Mayotte",
+      "url": "/en/explore/atlas/africa/#area-YT"
+    },
+    "de": {
+      "name": "Mayotte",
+      "url": "/de/entdecken/atlas/afrika/#area-YT"
+    }
+  }
+}

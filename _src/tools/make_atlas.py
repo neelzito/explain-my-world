@@ -267,6 +267,33 @@ def sources_block(items: list[dict], last: str | None, lang: str) -> str:
     return f'<details class="sources"><summary>{t["sources"]}</summary><ol>{li}</ol>{checked}</details>'
 
 
+COMPARE = {"en": "/en/tools/countries/", "de": "/de/tools/laender/"}
+
+
+def compare_link(lang, code=None, area=None, name=None):
+    url = COMPARE[lang]
+    if code:
+        url += f"?pair={code},{'CH' if code == 'DE' else 'DE'}"
+    label = "Flächen vergleichen" if lang == "de" else "Compare areas"
+    if area is not None:
+        return f'<a href="{url}" aria-label="{label} · {esc(name)} · {area} km²">{area} km²</a>'
+    return f'<a class="textlink" href="{url}">{label} →</a>'
+
+
+def export_comparisons(countries, cont_url, ctry_url):
+    data = {}
+    for c in countries:
+        code = c["id"]
+        if code in data or c["areaKm2"] <= 0:
+            raise ValueError(f"Check area or identifier for {code}")
+        data[code] = {
+            "km": c["areaKm2"], "centre": c["center"],
+            **{lang: {"name": c["name"][lang], "url": ctry_url[lang].get(code, cont_url[lang][c["continentId"]] + "#area-" + code)}
+               for lang in LANGS}
+        }
+    (ROOT / "_src/data/countries.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 # ------------------------------------------------------------------ build
 def main() -> None:
     if not CONTENT.exists():
@@ -297,6 +324,7 @@ def main() -> None:
     for lang in LANGS:
         shutil.rmtree(OUT[lang], ignore_errors=True)
     write_world_svg(regions)
+    export_comparisons(countries, cont_url, ctry_url)
 
     pages = 0
     for lang in LANGS:
@@ -324,6 +352,7 @@ def main() -> None:
   <div class="wrap">
     <figure class="figure atlas-world-fig">{continent_map(continents, regions_by_cont, cont_url[lang], lang)}
       <figcaption>{t["map_policy"]}</figcaption></figure>
+    <p>{compare_link(lang)}</p>
     <h2>{t["continents"]}</h2>
     <div class="stories">{cards}</div>
     <h2 style="margin-top:48px">{t["featured"]}</h2>
@@ -359,8 +388,8 @@ def main() -> None:
                     mark = f' <sup><a href="#note-{m["id"]}" aria-label="{t["note"]}">ⓘ</a></sup>'
                     extra = "" if m["id"] in POLICY["noNeedForSeeDifferently"] else " " + POLICY["seeDifferently"][lang]
                     notes.append(f'<li id="note-{m["id"]}"><strong>{esc(m["name"][lang])}:</strong> {esc(POLICY["notes"][m["id"]][lang])}{esc(extra)}</li>')
-                rows.append(f'<tr><td><span aria-hidden="true">{m.get("flagEmoji", "")}</span> {nm}{mark}</td><td>{esc(m["capital"][lang])}</td>'
-                            f'<td class="num">{fmt_pop(m["population"], lang)}</td><td class="num">{fmt_int(m["areaKm2"], lang)} km²</td></tr>')
+                rows.append(f'<tr id="area-{m["id"]}"><td><span aria-hidden="true">{m.get("flagEmoji", "")}</span> {nm}{mark}</td><td>{esc(m["capital"][lang])}</td>'
+                            f'<td class="num">{fmt_pop(m["population"], lang)}</td><td class="num">{compare_link(lang, m["id"], fmt_int(m["areaKm2"], lang), m["name"][lang])}</td></tr>')
             notes_html = f'<div class="changed atlas-note"><span class="mod-label">ⓘ {t["note"]}</span><ul>{"".join(notes)}</ul></div>' if notes else ""
             feat_cards = "".join(
                 f'<a class="story is-knowledge" href="{ctry_url[lang][m["id"]]}"><div class="story-body"><div class="tag-row"><span class="tag">{m.get("flagEmoji", "")} {esc(m["capital"][lang])}</span></div>'
@@ -463,6 +492,7 @@ def main() -> None:
           <dt>{t["languages"]}</dt><dd>{esc(c["languages"][lang])}</dd>
           <dt>{t["currency"]}</dt><dd>{esc(c["currency"][lang])}</dd>
         </dl>
+        {compare_link(lang, c["id"])}
       </div>
     </aside>
   </div>

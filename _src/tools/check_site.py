@@ -1,7 +1,8 @@
 """Check static links, language pairs and fragment targets after running build.py."""
 from html.parser import HTMLParser
+import json
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -33,6 +34,16 @@ pages = {"/" + path.relative_to(ROOT).as_posix().removesuffix("index.html"): Pag
 pages["/"] = Page(ROOT / "index.html")
 pages["/404.html"] = Page(ROOT / "404.html")
 errors = set()
+# Include Atlas destinations stored in the comparison tool's JSON, which the
+# HTML parser cannot see until a visitor chooses a pair.
+places = json.loads((ROOT / "_src/data/countries.json").read_text())
+outlines = json.loads((ROOT / "_src/data/outlines.json").read_text())
+if places.keys() != outlines.keys():
+    errors.add("Country outlines and Atlas identifiers differ")
+country_pages = {"/en/tools/countries/": "en", "/de/tools/laender/": "de"}
+for path, lang in country_pages.items():
+    pages[path].links.extend(place[lang]["url"] for place in places.values())
+
 for url, page in pages.items():
     if url.startswith(("/en/", "/de/")):
         if page.alternate not in pages or pages[page.alternate].alternate != url:
@@ -40,6 +51,10 @@ for url, page in pages.items():
     for link in page.links:
         target = urlsplit(urljoin(url, link))
         if target.netloc == "www.explainmyworld.com" or not target.scheme:
+            if target.path in country_pages and "pair" in parse_qs(target.query, keep_blank_values=True):
+                pair = parse_qs(target.query, keep_blank_values=True)["pair"][0].split(",")
+                if len(pair) != 2 or pair[0] == pair[1] or not all(code in places for code in pair):
+                    errors.add(f"{url} invalid country pair {link}")
             if target.path in pages:
                 if target.fragment and target.fragment not in pages[target.path].ids:
                     errors.add(f"{url} missing fragment {link}")

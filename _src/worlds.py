@@ -74,12 +74,15 @@ def product(key, lang):
     app = APPS[key]
     copy = app[lang]
     privacy = "/de/datenschutz/" if de else "/en/privacy/"
-    from . import labs
+    from . import countries, labs
     activity_link = ""
     if key in ("atlas", "space"):
         link = labs.route(lang) if key == "space" else labs.teachers(lang) + "#sheet-whale"
         label = ("Planeten vergleichen" if de else "Compare planets online") if key == "space" else ("Wal-Arbeitsblatt entdecken" if de else "Try the whale worksheet")
         activity_link = f'<p><a class="textlink" href="{link}">{label} →</a></p>'
+    if key == "atlas":
+        label = "Länder vergleichen" if de else "Compare country sizes"
+        activity_link = f'<p><a class="textlink" href="{countries.route(lang)}">{label} →</a></p>' + activity_link
     base = MEDIA + app["hero"]
     small = 400 if key == "constellations" else 560
     return f"""<section class="night"><div class="wrap spread feature">

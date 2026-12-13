@@ -28,7 +28,7 @@ import pathlib
 import re
 import shutil
 
-from _src import comparisons, labs, worlds
+from _src import comparisons, countries, labs, worlds
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "_src" / "pages"
@@ -151,6 +151,9 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
     en_url, de_url = (url, alt) if lang == "en" else (alt, url)
 
     lab_assets = ""
+    if url == countries.route(lang):
+        lab_assets = (f'<link rel="stylesheet" href="/assets/css/countries.css?v={asset_version("assets/css/countries.css")}">\n  '
+                      f'<script src="/assets/js/countries.js?v={asset_version("assets/js/countries.js")}" defer></script>\n  ')
     if url == labs.teachers(lang):
         lab_assets = (f'<link rel="stylesheet" href="/assets/css/classroom.css?v={asset_version("assets/css/classroom.css")}">\n  '
                       f'<script src="/assets/js/classroom.js?v={asset_version("assets/js/classroom.js")}" defer></script>\n  ')
@@ -250,6 +253,8 @@ def main() -> None:
         if "{{ comparison_tools }}" in body:
             body = body.replace("{{ comparison_tools }}", comparisons.render(lang))
             body += f'<script src="/assets/js/challenges.js?v={asset_version("assets/js/challenges.js")}" defer></script>'
+        if "{{ country_lab }}" in body:
+            body = body.replace("{{ country_lab }}", countries.render(lang))
         if "{{ planet_lab }}" in body:
             body = body.replace("{{ planet_lab }}", labs.planet_lab(lang))
         if "{{ worksheets }}" in body:

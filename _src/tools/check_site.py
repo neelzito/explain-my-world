@@ -19,6 +19,12 @@ class Page(HTMLParser):
         attributes = dict(attrs)
         if "id" in attributes:
             self.ids.add(attributes["id"])
+        # Smart App Banner: the app-argument must be a real app link page
+        if tag == "meta" and attributes.get("name") == "apple-itunes-app":
+            for part in attributes.get("content", "").split(","):
+                key, _, value = part.strip().partition("=")
+                if key == "app-argument":
+                    self.links.append(value)
         for attr in ("href", "src"):
             if attributes.get(attr):
                 self.links.append(attributes[attr])
@@ -45,7 +51,8 @@ for path, lang in country_pages.items():
     pages[path].links.extend(place[lang]["url"] for place in places.values())
 
 for url, page in pages.items():
-    if url.startswith(("/en/", "/de/")):
+    # App link pages (/{lang}/open/...) only redirect, so they have no language switch.
+    if url.startswith(("/en/", "/de/")) and "/open/" not in url:
         if page.alternate not in pages or pages[page.alternate].alternate != url:
             errors.add(f"{url} unpaired translation {page.alternate}")
     for link in page.links:

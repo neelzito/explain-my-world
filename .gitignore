@@ -2,3 +2,6 @@
 # Book scans used only as format inspiration (copyrighted, keep out of the public repo)
 Inspiration/
 __pycache__/
+
+# iCloud sync duplicates ("index 2.html"); build.py regenerates en/ and de/ from scratch
+index [0-9]*.html

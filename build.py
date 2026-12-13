@@ -28,7 +28,7 @@ import pathlib
 import re
 import shutil
 
-from _src import comparisons, countries, labs, worlds
+from _src import applinks, comparisons, countries, labs, worlds
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "_src" / "pages"
@@ -177,7 +177,7 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
   <meta property="og:url" content="{SITE}{url}">
   <meta property="og:type" content="{'article' if 'article' in body_class else 'website'}">
   <meta property="og:locale" content="{'en_US' if lang == 'en' else 'de_DE'}">
-  <meta name="theme-color" content="#0b1c32">
+  {applinks.banner(lang, url)}<meta name="theme-color" content="#0b1c32">
   <meta property="og:image" content="{SITE}{meta.get('image', '/assets/worlds/atlas-960.webp')}">
   <link rel="icon" href="{FAVICON}">
   <link rel="stylesheet" href="/assets/css/site.css?v={asset_version('assets/css/site.css')}">
@@ -274,6 +274,18 @@ def main() -> None:
         out.write_text(layout(url.split("/")[1], url, meta, body), encoding="utf-8")
         count += 1
         indexable.append(url)
+    # App links: a fallback page for each /{lang}/open/... address, and the file that lets the apps claim them
+    links = 0
+    for url, page in applinks.pages():
+        out = ROOT / url.strip("/") / "index.html"
+        if out.exists():
+            raise SystemExit(f"Duplicate page: {url}")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page, encoding="utf-8")
+        links += 1
+    well_known = ROOT / ".well-known"
+    well_known.mkdir(exist_ok=True)
+    (well_known / "apple-app-site-association").write_text(applinks.aasa(), encoding="utf-8")
     # Sitemap + robots.txt: only pages that search engines may index
     urls = "\n".join(f"  <url><loc>{SITE}{u}</loc></url>" for u in indexable)
     (ROOT / "sitemap.xml").write_text(
@@ -282,7 +294,7 @@ def main() -> None:
         encoding="utf-8",
     )
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
-    print(f"Built {count} pages ({len(indexable)} in sitemap).")
+    print(f"Built {count} pages ({len(indexable)} in sitemap) and {links} app link pages.")
 
 
 if __name__ == "__main__":

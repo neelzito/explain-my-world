@@ -1,0 +1,1031 @@
+{
+ "team": "R35525CV2W",
+ "apps": {
+  "atlas": {
+   "bundle": "com.milivon.explainmyworld.atlas",
+   "appStoreId": "6844621860"
+  },
+  "space": {
+   "bundle": "com.milivon.explainmyworld.space",
+   "appStoreId": "6845380141"
+  },
+  "night-sky": {
+   "bundle": "com.milivon.explainmyworld.constellations",
+   "appStoreId": "6845707473"
+  }
+ },
+ "space": {
+  "object": {
+   "andromeda": {
+    "en": "Andromeda",
+    "de": "Andromeda"
+   },
+   "andromeda-galaxy": {
+    "en": "Andromeda Galaxy",
+    "de": "Andromedagalaxie"
+   },
+   "antlia": {
+    "en": "Antlia (The Air Pump)",
+    "de": "Luftpumpe"
+   },
+   "apus": {
+    "en": "Apus (The Bird of Paradise)",
+    "de": "Paradiesvogel"
+   },
+   "aquarius": {
+    "en": "Aquarius (The Water-Bearer)",
+    "de": "Wassermann"
+   },
+   "aquila": {
+    "en": "Aquila (The Eagle)",
+    "de": "Adler"
+   },
+   "ara": {
+    "en": "Ara (The Altar)",
+    "de": "Altar"
+   },
+   "aries": {
+    "en": "Aries (The Ram)",
+    "de": "Widder"
+   },
+   "asteroid-belt": {
+    "en": "The Asteroid Belt",
+    "de": "Der Asteroidengürtel"
+   },
+   "auriga": {
+    "en": "Auriga (The Charioteer)",
+    "de": "Fuhrmann"
+   },
+   "auroras-meteors": {
+    "en": "Auroras & Shooting Stars",
+    "de": "Polarlichter & Sternschnuppen"
+   },
+   "betelgeuse": {
+    "en": "Betelgeuse",
+    "de": "Beteigeuze"
+   },
+   "big-bang-cmb": {
+    "en": "How the Universe Began",
+    "de": "Wie das Universum begann"
+   },
+   "bootes": {
+    "en": "Boötes (The Herdsman)",
+    "de": "Bärenhüter"
+   },
+   "caelum": {
+    "en": "Caelum (The Chisel)",
+    "de": "Grabstichel"
+   },
+   "callisto": {
+    "en": "Callisto",
+    "de": "Kallisto"
+   },
+   "camelopardalis": {
+    "en": "Camelopardalis (The Giraffe)",
+    "de": "Giraffe"
+   },
+   "cancer": {
+    "en": "Cancer (The Crab)",
+    "de": "Krebs"
+   },
+   "canes-venatici": {
+    "en": "Canes Venatici (The Hunting Dogs)",
+    "de": "Jagdhunde"
+   },
+   "canis-major": {
+    "en": "Canis Major (The Great Dog)",
+    "de": "Großer Hund"
+   },
+   "canis-minor": {
+    "en": "Canis Minor (The Little Dog)",
+    "de": "Kleiner Hund"
+   },
+   "capricornus": {
+    "en": "Capricornus (The Sea-Goat)",
+    "de": "Steinbock"
+   },
+   "carina": {
+    "en": "Carina (The Keel)",
+    "de": "Kiel des Schiffs"
+   },
+   "cassiopeia": {
+    "en": "Cassiopeia (The Celestial W)",
+    "de": "Kassiopeia (Das Himmels-W)"
+   },
+   "centaurus": {
+    "en": "Centaurus (The Centaur)",
+    "de": "Zentaur"
+   },
+   "cepheus": {
+    "en": "Cepheus (The King)",
+    "de": "Kepheus"
+   },
+   "ceres": {
+    "en": "Ceres",
+    "de": "Ceres"
+   },
+   "cetus": {
+    "en": "Cetus (The Sea Monster)",
+    "de": "Walfisch"
+   },
+   "chamaeleon": {
+    "en": "Chamaeleon (The Chameleon)",
+    "de": "Chamäleon"
+   },
+   "charon": {
+    "en": "Charon",
+    "de": "Charon"
+   },
+   "circinus": {
+    "en": "Circinus (The Compass)",
+    "de": "Zirkel"
+   },
+   "columba": {
+    "en": "Columba (The Dove)",
+    "de": "Taube"
+   },
+   "coma-berenices": {
+    "en": "Coma Berenices (Berenice's Hair)",
+    "de": "Haar der Berenike"
+   },
+   "corona-australis": {
+    "en": "Corona Australis (The Southern Crown)",
+    "de": "Südliche Krone"
+   },
+   "corona-borealis": {
+    "en": "Corona Borealis (The Northern Crown)",
+    "de": "Nördliche Krone"
+   },
+   "corvus": {
+    "en": "Corvus (The Crow)",
+    "de": "Rabe"
+   },
+   "crab-nebula": {
+    "en": "Crab Nebula",
+    "de": "Krebsnebel"
+   },
+   "crater": {
+    "en": "Crater (The Cup)",
+    "de": "Becher"
+   },
+   "crux": {
+    "en": "Crux (The Southern Cross)",
+    "de": "Kreuz des Südens"
+   },
+   "cygnus": {
+    "en": "Cygnus (The Swan)",
+    "de": "Schwan (Kreuz des Nordens)"
+   },
+   "delphinus": {
+    "en": "Delphinus (The Dolphin)",
+    "de": "Delfin"
+   },
+   "dorado": {
+    "en": "Dorado (The Swordfish)",
+    "de": "Schwertfisch"
+   },
+   "draco": {
+    "en": "Draco (The Dragon)",
+    "de": "Drache"
+   },
+   "earth": {
+    "en": "Earth",
+    "de": "Erde"
+   },
+   "earth-atmosphere-layers": {
+    "en": "Layers of Earth's Atmosphere",
+    "de": "Schichten der Erdatmosphäre"
+   },
+   "eclipses": {
+    "en": "Solar & Lunar Eclipses",
+    "de": "Sonnen- & Mondfinsternisse"
+   },
+   "enceladus": {
+    "en": "Enceladus",
+    "de": "Enceladus"
+   },
+   "equuleus": {
+    "en": "Equuleus (The Little Horse)",
+    "de": "Füllen"
+   },
+   "eridanus": {
+    "en": "Eridanus (The River)",
+    "de": "Eridanus (Der Fluss)"
+   },
+   "eris": {
+    "en": "Eris",
+    "de": "Eris"
+   },
+   "europa": {
+    "en": "Europa",
+    "de": "Europa"
+   },
+   "fornax": {
+    "en": "Fornax (The Furnace)",
+    "de": "Chemischer Ofen"
+   },
+   "ganymede": {
+    "en": "Ganymede",
+    "de": "Ganymed"
+   },
+   "gemini": {
+    "en": "Gemini (The Twins)",
+    "de": "Zwillinge"
+   },
+   "grus": {
+    "en": "Grus (The Crane)",
+    "de": "Kranich"
+   },
+   "halley-comet": {
+    "en": "Halley's Comet",
+    "de": "Halleyscher Komet"
+   },
+   "haumea-makemake": {
+    "en": "Haumea & Makemake",
+    "de": "Haumea & Makemake"
+   },
+   "hercules": {
+    "en": "Hercules (The Hero)",
+    "de": "Herkules"
+   },
+   "history-ancient-astronomy": {
+    "en": "Ancient Stargazers",
+    "de": "Sternengucker der Antike"
+   },
+   "history-galileo-telescopes": {
+    "en": "Galileo & the First Telescopes",
+    "de": "Galileo & die ersten Teleskope"
+   },
+   "history-modern-rockets": {
+    "en": "Reusable Rockets & Modern Space",
+    "de": "Wiederverwendbare Raketen & moderne Raumfahrt"
+   },
+   "horologium": {
+    "en": "Horologium (The Pendulum Clock)",
+    "de": "Pendeluhr"
+   },
+   "hydra": {
+    "en": "Hydra (The Water Snake)",
+    "de": "Wasserschlange"
+   },
+   "hydrus": {
+    "en": "Hydrus (The Little Water Snake)",
+    "de": "Kleine Wasserschlange"
+   },
+   "indus": {
+    "en": "Indus (The Indian)",
+    "de": "Inder"
+   },
+   "io": {
+    "en": "Io",
+    "de": "Io"
+   },
+   "jupiter": {
+    "en": "Jupiter",
+    "de": "Jupiter"
+   },
+   "kuiper-oort": {
+    "en": "Kuiper Belt & Oort Cloud",
+    "de": "Kuipergürtel & Oortsche Wolke"
+   },
+   "lacerta": {
+    "en": "Lacerta (The Lizard)",
+    "de": "Eidechse"
+   },
+   "leo": {
+    "en": "Leo (The Lion)",
+    "de": "Löwe"
+   },
+   "leo-minor": {
+    "en": "Leo Minor (The Little Lion)",
+    "de": "Kleiner Löwe"
+   },
+   "lepus": {
+    "en": "Lepus (The Hare)",
+    "de": "Hase"
+   },
+   "libra": {
+    "en": "Libra (The Scales)",
+    "de": "Waage"
+   },
+   "lupus": {
+    "en": "Lupus (The Wolf)",
+    "de": "Wolf"
+   },
+   "lynx": {
+    "en": "Lynx",
+    "de": "Luchs"
+   },
+   "lyra": {
+    "en": "Lyra (The Lyre)",
+    "de": "Leier"
+   },
+   "mars": {
+    "en": "Mars",
+    "de": "Mars"
+   },
+   "mensa": {
+    "en": "Mensa (The Table Mountain)",
+    "de": "Tafelberg"
+   },
+   "mercury": {
+    "en": "Mercury",
+    "de": "Merkur"
+   },
+   "microscopium": {
+    "en": "Microscopium (The Microscope)",
+    "de": "Mikroskop"
+   },
+   "milky-way": {
+    "en": "Our Milky Way",
+    "de": "Unsere Milchstraße"
+   },
+   "miranda": {
+    "en": "Miranda",
+    "de": "Miranda"
+   },
+   "mission-apollo-11": {
+    "en": "Apollo 11",
+    "de": "Apollo 11"
+   },
+   "mission-artemis": {
+    "en": "Artemis Moon Programme",
+    "de": "Artemis-Mondprogramm"
+   },
+   "mission-astronauts-world": {
+    "en": "Astronauts Around the World",
+    "de": "Astronauten aus aller Welt"
+   },
+   "mission-cassini-huygens": {
+    "en": "Cassini-Huygens",
+    "de": "Cassini-Huygens"
+   },
+   "mission-hubble": {
+    "en": "Hubble Space Telescope",
+    "de": "Hubble-Weltraumteleskop"
+   },
+   "mission-iss": {
+    "en": "International Space Station",
+    "de": "Internationale Raumstation ISS"
+   },
+   "mission-juice": {
+    "en": "ESA JUICE Explorer",
+    "de": "ESA-Sonde JUICE"
+   },
+   "mission-jwst": {
+    "en": "James Webb Space Telescope",
+    "de": "James-Webb-Teleskop"
+   },
+   "mission-new-horizons": {
+    "en": "New Horizons",
+    "de": "New Horizons"
+   },
+   "mission-parker-solar": {
+    "en": "Parker Solar Probe",
+    "de": "Parker Solar Probe"
+   },
+   "mission-perseverance": {
+    "en": "Perseverance & Ingenuity",
+    "de": "Perseverance & Ingenuity"
+   },
+   "mission-rosetta": {
+    "en": "Rosetta & Philae",
+    "de": "Rosetta & Philae"
+   },
+   "mission-sputnik-gagarin": {
+    "en": "First Steps into Orbit",
+    "de": "Erste Schritte ins All"
+   },
+   "mission-voyager": {
+    "en": "Voyager 1 & 2",
+    "de": "Voyager 1 & 2"
+   },
+   "monoceros": {
+    "en": "Monoceros (The Unicorn)",
+    "de": "Einhorn"
+   },
+   "moon": {
+    "en": "The Moon",
+    "de": "Der Mond"
+   },
+   "musca": {
+    "en": "Musca (The Fly)",
+    "de": "Fliege"
+   },
+   "neptune": {
+    "en": "Neptune",
+    "de": "Neptun"
+   },
+   "neutron-stars-pulsars": {
+    "en": "Neutron Stars & Pulsars",
+    "de": "Neutronensterne & Pulsare"
+   },
+   "norma": {
+    "en": "Norma (The Carpenter's Square)",
+    "de": "Winkelmaß"
+   },
+   "octans": {
+    "en": "Octans (The Octant)",
+    "de": "Oktant"
+   },
+   "ophiuchus": {
+    "en": "Ophiuchus (The Secret 13th)",
+    "de": "Schlangenträger (Der geheime 13.)"
+   },
+   "orion": {
+    "en": "Orion (The Hunter)",
+    "de": "Orion (Der Himmelsjäger)"
+   },
+   "orion-nebula": {
+    "en": "Orion Nebula",
+    "de": "Orionnebel"
+   },
+   "pavo": {
+    "en": "Pavo (The Peacock)",
+    "de": "Pfau"
+   },
+   "pegasus": {
+    "en": "Pegasus (The Winged Horse)",
+    "de": "Pegasus"
+   },
+   "perseus": {
+    "en": "Perseus (The Hero)",
+    "de": "Perseus"
+   },
+   "phobos-deimos": {
+    "en": "Phobos & Deimos",
+    "de": "Phobos & Deimos"
+   },
+   "phoenix": {
+    "en": "Phoenix",
+    "de": "Phönix"
+   },
+   "pictor": {
+    "en": "Pictor (The Painter's Easel)",
+    "de": "Maler"
+   },
+   "pillars-of-creation": {
+    "en": "Pillars of Creation",
+    "de": "Säulen der Schöpfung"
+   },
+   "pisces": {
+    "en": "Pisces (The Fishes)",
+    "de": "Fische"
+   },
+   "piscis-austrinus": {
+    "en": "Piscis Austrinus (The Southern Fish)",
+    "de": "Südlicher Fisch"
+   },
+   "pleiades": {
+    "en": "The Pleiades",
+    "de": "Die Plejaden"
+   },
+   "pluto": {
+    "en": "Pluto",
+    "de": "Pluto"
+   },
+   "proxima-centauri": {
+    "en": "Proxima Centauri",
+    "de": "Proxima Centauri"
+   },
+   "puppis": {
+    "en": "Puppis (The Stern)",
+    "de": "Achterdeck des Schiffs"
+   },
+   "pyxis": {
+    "en": "Pyxis (The Compass)",
+    "de": "Schiffskompass"
+   },
+   "reticulum": {
+    "en": "Reticulum (The Reticle)",
+    "de": "Netz"
+   },
+   "sagitta": {
+    "en": "Sagitta (The Arrow)",
+    "de": "Pfeil"
+   },
+   "sagittarius": {
+    "en": "Sagittarius (The Teapot)",
+    "de": "Schütze (Die Himmels-Teekanne)"
+   },
+   "sagittarius-a-star": {
+    "en": "Sagittarius A*",
+    "de": "Sagittarius A*"
+   },
+   "satellite-orbits": {
+    "en": "Satellite Orbits Explained",
+    "de": "Satellitenbahnen erklärt"
+   },
+   "saturn": {
+    "en": "Saturn",
+    "de": "Saturn"
+   },
+   "scorpius": {
+    "en": "Scorpius (The Scorpion)",
+    "de": "Skorpion"
+   },
+   "sculptor": {
+    "en": "Sculptor",
+    "de": "Bildhauer"
+   },
+   "scutum": {
+    "en": "Scutum (The Shield)",
+    "de": "Schild"
+   },
+   "serpens": {
+    "en": "Serpens (The Serpent)",
+    "de": "Schlange"
+   },
+   "sextans": {
+    "en": "Sextans (The Sextant)",
+    "de": "Sextant"
+   },
+   "sky-flights-balloons": {
+    "en": "Planes, Balloons & the Edge of Space",
+    "de": "Flugzeuge, Wetterballons & Grenze zum All"
+   },
+   "stellar-black-holes": {
+    "en": "Black Holes",
+    "de": "Schwarze Löcher"
+   },
+   "story-heliocentric": {
+    "en": "Earth Orbits the Sun",
+    "de": "Die Erde kreist um die Sonne"
+   },
+   "sun": {
+    "en": "The Sun",
+    "de": "Die Sonne"
+   },
+   "taurus": {
+    "en": "Taurus (The Bull)",
+    "de": "Stier"
+   },
+   "telescopium": {
+    "en": "Telescopium (The Telescope)",
+    "de": "Teleskop"
+   },
+   "titan": {
+    "en": "Titan",
+    "de": "Titan"
+   },
+   "trappist-1": {
+    "en": "TRAPPIST-1 Worlds",
+    "de": "TRAPPIST-1 Planeten"
+   },
+   "triangulum": {
+    "en": "Triangulum (The Triangle)",
+    "de": "Dreieck"
+   },
+   "triangulum-australe": {
+    "en": "Triangulum Australe (The Southern Triangle)",
+    "de": "Südliches Dreieck"
+   },
+   "triton": {
+    "en": "Triton",
+    "de": "Triton"
+   },
+   "tucana": {
+    "en": "Tucana (The Toucan)",
+    "de": "Tukan"
+   },
+   "uranus": {
+    "en": "Uranus",
+    "de": "Uranus"
+   },
+   "ursa-major": {
+    "en": "Ursa Major (The Big Dipper)",
+    "de": "Großer Bär (Großer Wagen)"
+   },
+   "ursa-minor": {
+    "en": "Ursa Minor (The Little Dipper)",
+    "de": "Kleiner Bär (Kleiner Wagen)"
+   },
+   "vela": {
+    "en": "Vela (The Sails)",
+    "de": "Segel des Schiffs"
+   },
+   "venus": {
+    "en": "Venus",
+    "de": "Venus"
+   },
+   "virgo": {
+    "en": "Virgo (The Maiden)",
+    "de": "Jungfrau"
+   },
+   "volans": {
+    "en": "Volans (The Flying Fish)",
+    "de": "Fliegender Fisch"
+   },
+   "vulpecula": {
+    "en": "Vulpecula (The Little Fox)",
+    "de": "Fuchs"
+   }
+  }
+ },
+ "night-sky": {
+  "constellation": {
+   "ursa-major": {
+    "en": "Ursa Major (The Big Dipper)",
+    "de": "Großer Bär (Großer Wagen)"
+   },
+   "ursa-minor": {
+    "en": "Ursa Minor (The Little Dipper)",
+    "de": "Kleiner Bär (Kleiner Wagen)"
+   },
+   "orion": {
+    "en": "Orion (The Hunter)",
+    "de": "Orion (Der Himmelsjäger)"
+   },
+   "cassiopeia": {
+    "en": "Cassiopeia (The Celestial W)",
+    "de": "Kassiopeia (Das Himmels-W)"
+   },
+   "canis-major": {
+    "en": "Canis Major (The Great Dog)",
+    "de": "Großer Hund"
+   },
+   "cygnus": {
+    "en": "Cygnus (The Swan)",
+    "de": "Schwan (Kreuz des Nordens)"
+   },
+   "taurus": {
+    "en": "Taurus (The Bull)",
+    "de": "Stier"
+   },
+   "leo": {
+    "en": "Leo (The Lion)",
+    "de": "Löwe"
+   },
+   "scorpius": {
+    "en": "Scorpius (The Scorpion)",
+    "de": "Skorpion"
+   },
+   "sagittarius": {
+    "en": "Sagittarius (The Teapot)",
+    "de": "Schütze (Die Himmels-Teekanne)"
+   },
+   "aquarius": {
+    "en": "Aquarius (The Water-Bearer)",
+    "de": "Wassermann"
+   },
+   "ophiuchus": {
+    "en": "Ophiuchus (The Secret 13th)",
+    "de": "Schlangenträger (Der geheime 13.)"
+   },
+   "crux": {
+    "en": "Crux (The Southern Cross)",
+    "de": "Kreuz des Südens"
+   },
+   "andromeda": {
+    "en": "Andromeda",
+    "de": "Andromeda"
+   },
+   "antlia": {
+    "en": "Antlia (The Air Pump)",
+    "de": "Luftpumpe"
+   },
+   "apus": {
+    "en": "Apus (The Bird of Paradise)",
+    "de": "Paradiesvogel"
+   },
+   "aquila": {
+    "en": "Aquila (The Eagle)",
+    "de": "Adler"
+   },
+   "ara": {
+    "en": "Ara (The Altar)",
+    "de": "Altar"
+   },
+   "aries": {
+    "en": "Aries (The Ram)",
+    "de": "Widder"
+   },
+   "auriga": {
+    "en": "Auriga (The Charioteer)",
+    "de": "Fuhrmann"
+   },
+   "bootes": {
+    "en": "Boötes (The Herdsman)",
+    "de": "Bärenhüter"
+   },
+   "caelum": {
+    "en": "Caelum (The Chisel)",
+    "de": "Grabstichel"
+   },
+   "camelopardalis": {
+    "en": "Camelopardalis (The Giraffe)",
+    "de": "Giraffe"
+   },
+   "cancer": {
+    "en": "Cancer (The Crab)",
+    "de": "Krebs"
+   },
+   "canes-venatici": {
+    "en": "Canes Venatici (The Hunting Dogs)",
+    "de": "Jagdhunde"
+   },
+   "canis-minor": {
+    "en": "Canis Minor (The Little Dog)",
+    "de": "Kleiner Hund"
+   },
+   "capricornus": {
+    "en": "Capricornus (The Sea-Goat)",
+    "de": "Steinbock"
+   },
+   "carina": {
+    "en": "Carina (The Keel)",
+    "de": "Kiel des Schiffs"
+   },
+   "centaurus": {
+    "en": "Centaurus (The Centaur)",
+    "de": "Zentaur"
+   },
+   "cepheus": {
+    "en": "Cepheus (The King)",
+    "de": "Kepheus"
+   },
+   "cetus": {
+    "en": "Cetus (The Sea Monster)",
+    "de": "Walfisch"
+   },
+   "chamaeleon": {
+    "en": "Chamaeleon (The Chameleon)",
+    "de": "Chamäleon"
+   },
+   "circinus": {
+    "en": "Circinus (The Compass)",
+    "de": "Zirkel"
+   },
+   "columba": {
+    "en": "Columba (The Dove)",
+    "de": "Taube"
+   },
+   "coma-berenices": {
+    "en": "Coma Berenices (Berenice's Hair)",
+    "de": "Haar der Berenike"
+   },
+   "corona-australis": {
+    "en": "Corona Australis (The Southern Crown)",
+    "de": "Südliche Krone"
+   },
+   "corona-borealis": {
+    "en": "Corona Borealis (The Northern Crown)",
+    "de": "Nördliche Krone"
+   },
+   "corvus": {
+    "en": "Corvus (The Crow)",
+    "de": "Rabe"
+   },
+   "crater": {
+    "en": "Crater (The Cup)",
+    "de": "Becher"
+   },
+   "delphinus": {
+    "en": "Delphinus (The Dolphin)",
+    "de": "Delfin"
+   },
+   "dorado": {
+    "en": "Dorado (The Swordfish)",
+    "de": "Schwertfisch"
+   },
+   "draco": {
+    "en": "Draco (The Dragon)",
+    "de": "Drache"
+   },
+   "equuleus": {
+    "en": "Equuleus (The Little Horse)",
+    "de": "Füllen"
+   },
+   "eridanus": {
+    "en": "Eridanus (The River)",
+    "de": "Eridanus (Der Fluss)"
+   },
+   "fornax": {
+    "en": "Fornax (The Furnace)",
+    "de": "Chemischer Ofen"
+   },
+   "gemini": {
+    "en": "Gemini (The Twins)",
+    "de": "Zwillinge"
+   },
+   "grus": {
+    "en": "Grus (The Crane)",
+    "de": "Kranich"
+   },
+   "hercules": {
+    "en": "Hercules (The Hero)",
+    "de": "Herkules"
+   },
+   "horologium": {
+    "en": "Horologium (The Pendulum Clock)",
+    "de": "Pendeluhr"
+   },
+   "hydra": {
+    "en": "Hydra (The Water Snake)",
+    "de": "Wasserschlange"
+   },
+   "hydrus": {
+    "en": "Hydrus (The Little Water Snake)",
+    "de": "Kleine Wasserschlange"
+   },
+   "indus": {
+    "en": "Indus (The Indian)",
+    "de": "Inder"
+   },
+   "lacerta": {
+    "en": "Lacerta (The Lizard)",
+    "de": "Eidechse"
+   },
+   "leo-minor": {
+    "en": "Leo Minor (The Little Lion)",
+    "de": "Kleiner Löwe"
+   },
+   "lepus": {
+    "en": "Lepus (The Hare)",
+    "de": "Hase"
+   },
+   "libra": {
+    "en": "Libra (The Scales)",
+    "de": "Waage"
+   },
+   "lupus": {
+    "en": "Lupus (The Wolf)",
+    "de": "Wolf"
+   },
+   "lynx": {
+    "en": "Lynx",
+    "de": "Luchs"
+   },
+   "lyra": {
+    "en": "Lyra (The Lyre)",
+    "de": "Leier"
+   },
+   "mensa": {
+    "en": "Mensa (The Table Mountain)",
+    "de": "Tafelberg"
+   },
+   "microscopium": {
+    "en": "Microscopium (The Microscope)",
+    "de": "Mikroskop"
+   },
+   "monoceros": {
+    "en": "Monoceros (The Unicorn)",
+    "de": "Einhorn"
+   },
+   "musca": {
+    "en": "Musca (The Fly)",
+    "de": "Fliege"
+   },
+   "norma": {
+    "en": "Norma (The Carpenter's Square)",
+    "de": "Winkelmaß"
+   },
+   "octans": {
+    "en": "Octans (The Octant)",
+    "de": "Oktant"
+   },
+   "pavo": {
+    "en": "Pavo (The Peacock)",
+    "de": "Pfau"
+   },
+   "pegasus": {
+    "en": "Pegasus (The Winged Horse)",
+    "de": "Pegasus"
+   },
+   "perseus": {
+    "en": "Perseus (The Hero)",
+    "de": "Perseus"
+   },
+   "phoenix": {
+    "en": "Phoenix",
+    "de": "Phönix"
+   },
+   "pictor": {
+    "en": "Pictor (The Painter's Easel)",
+    "de": "Maler"
+   },
+   "pisces": {
+    "en": "Pisces (The Fishes)",
+    "de": "Fische"
+   },
+   "piscis-austrinus": {
+    "en": "Piscis Austrinus (The Southern Fish)",
+    "de": "Südlicher Fisch"
+   },
+   "puppis": {
+    "en": "Puppis (The Stern)",
+    "de": "Achterdeck des Schiffs"
+   },
+   "pyxis": {
+    "en": "Pyxis (The Compass)",
+    "de": "Schiffskompass"
+   },
+   "reticulum": {
+    "en": "Reticulum (The Reticle)",
+    "de": "Netz"
+   },
+   "sagitta": {
+    "en": "Sagitta (The Arrow)",
+    "de": "Pfeil"
+   },
+   "sculptor": {
+    "en": "Sculptor",
+    "de": "Bildhauer"
+   },
+   "scutum": {
+    "en": "Scutum (The Shield)",
+    "de": "Schild"
+   },
+   "serpens": {
+    "en": "Serpens (The Serpent)",
+    "de": "Schlange"
+   },
+   "sextans": {
+    "en": "Sextans (The Sextant)",
+    "de": "Sextant"
+   },
+   "telescopium": {
+    "en": "Telescopium (The Telescope)",
+    "de": "Teleskop"
+   },
+   "triangulum": {
+    "en": "Triangulum (The Triangle)",
+    "de": "Dreieck"
+   },
+   "triangulum-australe": {
+    "en": "Triangulum Australe (The Southern Triangle)",
+    "de": "Südliches Dreieck"
+   },
+   "tucana": {
+    "en": "Tucana (The Toucan)",
+    "de": "Tukan"
+   },
+   "vela": {
+    "en": "Vela (The Sails)",
+    "de": "Segel des Schiffs"
+   },
+   "virgo": {
+    "en": "Virgo (The Maiden)",
+    "de": "Jungfrau"
+   },
+   "volans": {
+    "en": "Volans (The Flying Fish)",
+    "de": "Fliegender Fisch"
+   },
+   "vulpecula": {
+    "en": "Vulpecula (The Little Fox)",
+    "de": "Fuchs"
+   }
+  },
+  "object": {
+   "sun": {
+    "en": "The Sun",
+    "de": "Die Sonne"
+   },
+   "moon": {
+    "en": "The Moon",
+    "de": "Der Mond"
+   },
+   "mercury": {
+    "en": "Mercury",
+    "de": "Merkur"
+   },
+   "venus": {
+    "en": "Venus",
+    "de": "Venus"
+   },
+   "mars": {
+    "en": "Mars",
+    "de": "Mars"
+   },
+   "jupiter": {
+    "en": "Jupiter",
+    "de": "Jupiter"
+   },
+   "saturn": {
+    "en": "Saturn",
+    "de": "Saturn"
+   },
+   "pleiades": {
+    "en": "The Pleiades",
+    "de": "Die Plejaden"
+   },
+   "orion-nebula": {
+    "en": "Orion Nebula",
+    "de": "Orionnebel"
+   },
+   "andromeda-galaxy": {
+    "en": "Andromeda Galaxy",
+    "de": "Andromedagalaxie"
+   },
+   "betelgeuse": {
+    "en": "Betelgeuse",
+    "de": "Beteigeuze"
+   },
+   "milky-way": {
+    "en": "Our Milky Way",
+    "de": "Unsere Milchstraße"
+   }
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "R35525CV2W.com.milivon.explainmyworld.atlas"
+        ],
+        "components": [
+          {
+            "/": "/*/open/atlas/*",
+            "comment": "atlas links, any site language"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "R35525CV2W.com.milivon.explainmyworld.space"
+        ],
+        "components": [
+          {
+            "/": "/*/open/space/*",
+            "comment": "space links, any site language"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "R35525CV2W.com.milivon.explainmyworld.constellations"
+        ],
+        "components": [
+          {
+            "/": "/*/open/night-sky/*",
+            "comment": "night-sky links, any site language"
+          }
+        ]
+      }
+    ]
+  }
+}

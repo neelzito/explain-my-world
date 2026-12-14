@@ -3,23 +3,24 @@
     "name": {"en":"Explain my World: Atlas","de":"Explain my World: Weltatlas"},
     "slug": {"en":"atlas","de":"weltatlas"},
     "devices": {"en":"for iPad, iPhone and Mac","de":"für iPad, iPhone und Mac"},
+    "languages": {"en":"English, German, Spanish, Japanese and Cantonese","de":"Deutsch, Englisch, Spanisch, Japanisch und Kantonesisch"},
     "app_store_url": "",
     "hero": "animal-scale",
     "en": {
       "intro":"Spin the globe and meet the animals that live there.",
       "headline":"How big is the world?",
       "pitch":"Follow a blue whale through the oceans, listen to a story about Mount Fuji and fill your passport as you go.",
-      "gallery":["Explore the world map","Compare a blue whale with two buses","Listen to the story of the Eiffel Tower","Collect passport stamps","Try the picture quiz","Switch to a paper atlas"],
+      "gallery":["Explore the world map","Compare an African elephant to real life","Listen to the story of the Eiffel Tower","Collect passport stamps","Try the picture quiz","Explore live geography layers"],
       "activity":"Find Japan on the map. Can you trace a route from your home to Mount Fuji? Name each sea you cross.",
-      "note":"Atlas works offline. A grown-up can unlock the full world with an in-app purchase."
+      "note":"Atlas works offline. World geography, expeditions and the quiz are free; a grown-up can unlock all 138 illustrated stories with an in-app purchase."
     },
     "de": {
       "intro":"Dreh den Globus und lerne die Tiere der Welt kennen.",
       "headline":"Wie groß ist die Welt?",
       "pitch":"Folge einem Blauwal durch die Ozeane, hör dir die Geschichte des Fuji an und sammle Stempel in deinem Reisepass.",
-      "gallery":["Die Weltkarte erkunden","Einen Blauwal mit zwei Bussen vergleichen","Die Geschichte des Eiffelturms hören","Reisepass-Stempel sammeln","Das Bilderquiz ausprobieren","Zum Papieratlas wechseln"],
+      "gallery":["Die Weltkarte erkunden","Einen Afrikanischen Elefanten im Maßstab vergleichen","Die Geschichte des Eiffelturms hören","Reisepass-Stempel sammeln","Das Bilderquiz ausprobieren","Live-Geografie-Ebenen entdecken"],
       "activity":"Finde Japan auf der Karte. Zeige den Weg von deinem Zuhause zum Fuji. Welche Meere überquerst du?",
-      "note":"Der Weltatlas funktioniert offline. Erwachsene können die ganze Welt per In-App-Kauf freischalten."
+      "note":"Der Weltatlas funktioniert offline. Weltgeografie, Expeditionen und Quiz sind kostenlos; Erwachsene können alle 138 illustrierten Geschichten einmalig freischalten."
     }
   },
   "space": {

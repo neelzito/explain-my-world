@@ -98,7 +98,7 @@ def product(key, lang):
         <div><span class="kicker">{'Zum Ausprobieren' if de else 'Try this together'}</span>
         <h2>{name(key, lang)}</h2><p>{copy['activity']}</p>{activity_link}{store(key, lang)}</div>
         <div><h3>{'Für Familien' if de else 'For families'}</h3>
-        <p>{copy['note']}</p><p>{'Deutsch, Englisch und Kantonesisch' if de else 'English, German and Cantonese'}</p>
+        <p>{copy['note']}</p><p>{app.get('languages', {}).get(lang, 'Deutsch, Englisch und Kantonesisch' if de else 'English, German and Cantonese')}</p>
         <a href="{privacy}#{key}">{'Datenschutz' if de else 'Privacy'}</a> · <a href="{privacy}#support">Support</a></div>
       </div></section>"""
 

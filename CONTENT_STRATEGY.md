@@ -1,6 +1,6 @@
 # Explain my World: Brand & Content Strategy
 
-*Version 3.0 · 12 December 2026 · living document*
+*Version 3.1 · 14 December 2026 · living document*
 
 **Our aim is to educate and inspire.** Make learning fun, show children what they can do now and give them a reason to keep exploring. Sections 4 and 5 describe how we teach and how the passport can guide that journey. Section 9 turns those principles into a brief for each new topic.
 
@@ -41,7 +41,7 @@ Across every subject, we start with something worth seeing, let the child invest
 | Audience | Kids aged about 5–10 | Parents, teachers, schools, and curious people arriving from search |
 | Content | Illustrated investigations, narration, hands-on activities and a personal record of discoveries | Show real learning moments through app screens, short demos and selected activities |
 | Languages | English, German, Cantonese | Same three, phased in (see section 6) |
-| Money | Paid apps / in-app unlocks, a free app as a funnel, no ads | No ads, no tracking. Exists to support the apps |
+| Money | Free download + **one-time unlock** (no subscriptions, no ads), a free app as a funnel. See 4.8 | No ads, no tracking. Exists to support the apps |
 
 Give web visitors one satisfying discovery. Let them see what a child can try in the app and where that could lead. Link to the matching app when available.
 
@@ -102,6 +102,22 @@ No ads, no tracking, parental gates for links and purchases, no frightening cont
 
 ### 4.7 Original work only
 Illustrations, texts, characters, narration and data visualisations are our own or properly licensed.
+
+### 4.8 Fair pricing is part of the brand
+Parents' biggest complaint about kids' learning apps is not the content, it's the money. In competitor 1–3★ reviews, paywalls and subscriptions are **37%** of complaints for dinosaur apps and locked content is **23%** for kids' space apps; ads are **52%** for kids' space apps (MILIVON research, 14 Dec 2026: `Governance and Organisation/data/research/`). One parent's line sums it up: *"I'm willing to buy the entire app but nobody is going to buy a monthly subscription."* So:
+- **One purchase, no subscription, no ads, ever.** Each app is a free download with a complete free part and **one** non-consumable unlock (Family Sharing on).
+- **Never change the deal for people who already paid.** Switching buyers to a subscription or adding ads later is the most damaging pattern in competitor reviews.
+- **The free part is a real experience, not a teaser.** "Only one dino is free; kids get sick of it in 2 min" is a 1★ review. A child should finish at least one full session in the free part.
+- **Show what the unlock adds before asking.** Name the chapters and animals behind the grown-up gate, and make the value visible in the first screenshots.
+- **Purchases just work.** Unlocks must survive offline use, relaunches and a second device without "Restore". Broken restores are the top non-price complaint.
+- **Honest grown-up gates.** Never make the gate easy for a child to pass by accident.
+- Say it plainly on the App Store and the website: **"One purchase. No subscription. No ads."**
+- **Price level:** USD 5.99 is the median for kids apps that sell only a one-time unlock under $10 (21 of 29 apps in a 96-app US benchmark, 14 Dec 2026). Several mixed-model competitors sell weekly subscriptions, so "no weekly fees" is worth saying.
+
+### 4.9 Design for learning, then for the parent's eyes
+Every EMW app passes the design checklist in DINOSAURS_PLAN §10.5. It is built on Hirsh-Pasek et al. 2015, "Putting Education in Educational Apps": a clear learning goal plus four pillars, which are **active, engaged (no distracting extras), meaningful, social**. It also follows Apple's Kids rules and pre-reader UX: everything narrated, tap and drag only, a hint after a pause.
+
+In 1,295 competitor 4–5★ reviews, parents praise **what they see in their child**: "loves it" in 23% and "learned…" in 16.5%. They almost never praise features. So each activity should end with something the child can show or tell a grown-up (the passport).
 
 ---
 
@@ -199,6 +215,7 @@ Details live in the apps repository (`docs/APP_IDEAS.md`, `docs/BRAND_AND_ARCHIT
 - **Naming:** brand-first App Store titles, `Explain my World: <Topic>` (max. 30 characters), plus short localized Home Screen names (max. 13 characters).
 - **First apps:** *Atlas* (paid with a full-world unlock), *Space*, and *Night Sky* (free, a funnel into the paid apps).
 - **Roadmap:** core science, geography and history explorers (e.g. Volcanoes, Animals, Dinosaurs, Early Humans, Human Body, Oceans, Dogs), a **City Explorer** series (Hong Kong, Singapore, later London), and curriculum-gap topics (e.g. Light, Electricity, Explorers).
+- **Data-backed order (14 Dec 2026):** `docs/APP_IDEAS.md` §0 ranks all ideas on App Store demand, competitor weakness, build reuse and distribution. Top five: Animals, Dogs, Explorers, Dinosaurs, Oceans. **City Explorers show almost no App Store search demand.** They need a distribution route outside App Store search (international schools, tourism partners), and the website has to do more of the work for them.
 - **Platforms:** iPad first, with iPhone and Apple Silicon Mac. Offline first.
 - **Cantonese fits naturally** with the Hong Kong and Singapore city apps and the suite's Hong Kong audience.
 
@@ -247,6 +264,8 @@ The country comparison uses the Atlas names, areas, page links and map notes. Re
 ### 8.4 SEO and discovery
 - Sitemap, `robots.txt` and Google Search Console are already set up. New pages are added to the sitemap automatically.
 - App pages target app-type searches ("world atlas app for kids"). Explore pages target question searches ("how did wolves become dogs").
+- **App Store search, too.** Brand-first titles (`Explain my World: <Topic>`) leave little room for what parents type, so the **subtitle and keyword field must carry the search phrase** (e.g. "Dinosaurs & fossils for kids"). As of 14 Dec 2026, Atlas and Space do not appear in the top 25 App Store results for "world map for kids", "geography for kids", "solar system for kids" or "space for kids". Fix their listings first, and re-check rank with `mine_appstore_reviews.py scan` after each listing change.
+- **Lead with the trust line** in listings and on app pages: "One purchase. No subscription. No ads. Works offline." (see 4.8).
 - Each app page links to its App Store listing, and each App Store listing links back to its app page.
 
 ---
@@ -328,3 +347,5 @@ Before extending the idea to Space and Night Sky, check three things with childr
 | 2026-12-11 | Map policy: **"as it is on the ground"** (de facto administration, dashed disputed borders, neutral notes); map apps not offered in the mainland China App Store |
 | 2026-12-12 | **Educate and inspire.** Lead with engaging visuals, support them with expressive audio and add animation or video wherever it helps children understand. |
 | 2026-12-12 | **Make learning visible.** Keep exploration stamps, distinguish demonstrated skills and use the passport to suggest a next discovery. Pilot proposed in Atlas. |
+| 2026-12-14 | **Business model: freemium + one-time unlock**, no subscriptions, no ads (MILIVON DEC-002). Fair pricing becomes a brand principle (4.8), backed by competitor review research |
+| 2026-12-14 | App ideas ranked with App Store data (`docs/APP_IDEAS.md` §0). City Explorers flagged as low search demand. Listings must carry search phrases in subtitle and keywords (8.4) |

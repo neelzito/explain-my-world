@@ -254,6 +254,8 @@ def main() -> None:
         meta, body = parse(src)
         if "{{ panorama }}" in body:
             body = body.replace("{{ panorama }}", worlds.panorama(lang))
+        if "{{ get_apps }}" in body:
+            body = body.replace("{{ get_apps }}", worlds.get_apps(lang))
         if "{{ activities }}" in body:
             body = body.replace("{{ activities }}", worlds.activities(lang))
         if "{{ comparison_tools }}" in body:

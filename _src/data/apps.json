@@ -5,6 +5,7 @@
     "devices": {"en":"for iPad, iPhone and Mac","de":"für iPad, iPhone und Mac"},
     "languages": {"en":"English, German, Spanish, Japanese and Cantonese","de":"Deutsch, Englisch, Spanisch, Japanisch und Kantonesisch"},
     "app_store_url": "",
+    "price": {"en": "Free to download · one-time unlock for all stories · no subscription", "de": "Kostenlos laden · einmalige Freischaltung aller Geschichten · kein Abo"},
     "hero": "animal-scale",
     "en": {
       "intro":"Spin the globe and meet the animals that live there.",
@@ -28,6 +29,7 @@
     "slug": {"en":"space","de":"weltraum"},
     "devices": {"en":"for iPad, iPhone and Mac","de":"für iPad, iPhone und Mac"},
     "app_store_url": "https://apps.apple.com/app/apple-store/id6845380141?pt=127791179&ct=emw-web&mt=8",
+    "price": {"en": "Free to download · one-time unlock $5.99 (US) · no subscription", "de": "Kostenlos laden · einmalige Freischaltung 6,99 € · kein Abo"},
     "hero":"planet-card",
     "en": {
       "intro":"Fly through the solar system and peek inside a planet.",
@@ -35,7 +37,7 @@
       "pitch":"Look beneath the clouds of a gas giant. Then try a Moon experiment and earn a patch for your mission logbook.",
       "gallery":["Fly through the solar system","Look inside Saturn","Experiment with Moon phases","Trace constellations","Earn mission patches","Take a picture quiz"],
       "activity":"Draw the Moon as it looks tonight. In the Moon lab, move it around Earth until the illuminated part matches your drawing.",
-      "note":"Space works offline. A grown-up can unlock the full universe with an in-app purchase."
+      "note":"Space works offline. A grown-up can unlock the full universe with a one-time in-app purchase ($5.99 in the US). No subscription."
     },
     "de": {
       "intro":"Flieg durchs Sonnensystem und schau in einen Planeten hinein.",
@@ -43,7 +45,7 @@
       "pitch":"Schau unter die Wolken eines Gasriesen. Experimentiere mit den Mondphasen und sammle Abzeichen für dein Logbuch.",
       "gallery":["Durchs Sonnensystem fliegen","Ins Innere des Saturn schauen","Mit Mondphasen experimentieren","Sternbilder nachzeichnen","Abzeichen sammeln","Beim Bilderquiz mitmachen"],
       "activity":"Zeichne den Mond, wie du ihn heute Abend siehst. Bewege ihn im Mondlabor um die Erde, bis die helle Fläche zu deiner Zeichnung passt.",
-      "note":"Weltraum funktioniert offline. Erwachsene können das ganze Universum per In-App-Kauf freischalten."
+      "note":"Weltraum funktioniert offline. Erwachsene können das ganze Universum einmalig per In-App-Kauf freischalten (6,99 €). Kein Abo."
     }
   },
   "constellations": {
@@ -51,6 +53,7 @@
     "slug":{"en":"night-sky","de":"sternbilder"},
     "devices":{"en":"for iPhone and iPad","de":"für iPhone und iPad"},
     "app_store_url":"",
+    "price": {"en": "Free · no in-app purchases · no subscription", "de": "Kostenlos · keine In-App-Käufe · kein Abo"},
     "hero":"constellations-1",
     "en":{
       "intro":"Find the stars and planets above your home tonight.",

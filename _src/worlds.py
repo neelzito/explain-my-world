@@ -21,15 +21,33 @@ def icon(key):
 
 
 def store(key, lang):
+    """App Store button. Apps not on the store yet get a plain "coming soon" label, not a search link."""
     app = APPS[key]
     url = app["app_store_url"]
-    if url:
-        label = "Im App Store laden" if lang == "de" else "View on the App Store"
-    else:
-        country = "de" if lang == "de" else "us"
-        url = f'https://apps.apple.com/{country}/search?term=' + quote(app["name"][lang].replace(":", ""))
-        label = "Im App Store suchen" if lang == "de" else "Find on the App Store"
+    if not url:
+        label = "Bald im App Store" if lang == "de" else "Coming soon to the App Store"
+        return f'<span class="gold soon">{label}</span>'
+    label = "Im App Store laden" if lang == "de" else "View on the App Store"
     return f'<a class="gold" href="{escape(url)}">{label} <span aria-hidden="true">↗</span></a>'
+
+
+def price(key, lang):
+    """One honest line on what the app costs (DEC-002, DEC-010)."""
+    text = APPS[key].get("price", {}).get(lang)
+    return f'<p class="price">{escape(text)}</p>' if text else ""
+
+
+def get_apps(lang):
+    """Homepage block: every app with its price line and App Store button."""
+    de = lang == "de"
+    rows = "".join(f"""<article class="listing">{icon(k)}<div>
+          <h3><a href="{route(k, lang)}">{name(k, lang)}</a></h3>{price(k, lang)}</div>{store(k, lang)}</article>"""
+                   for k in APPS)
+    title = "Apps laden" if de else "Get the apps"
+    note = ("Ohne Werbung, Tracking und Anmeldung. Kein Abo." if de
+            else "No ads, tracking or sign-up. No subscription.")
+    return f"""<section class="wrap getapps"><h2>{title}</h2><p>{note}</p>
+        <div class="collection">{rows}</div></section>"""
 
 
 def shelf(lang):
@@ -46,7 +64,7 @@ def panorama(lang):
           <img width="480" height="480" alt="" src="{MEDIA}{key}-480.webp"
             srcset="{MEDIA}{key}-480.webp 480w, {MEDIA}{key}-960.webp 960w"
             sizes="(max-width:680px) 44vw, (max-width:1200px) 36vw, 430px">
-          <h2>{title}</h2><p>{app[lang]['intro']}</p><span class="gold">{action} →</span>
+          <h2>{title}</h2><p>{app[lang]['intro']}</p><small class="price">{escape(app.get('price', {}).get(lang, ''))}</small><span class="gold">{action} →</span>
         </a>""")
     return '<div class="panorama">' + "".join(scenes) + '</div>'
 
@@ -87,7 +105,7 @@ def product(key, lang):
     small = 400 if key == "constellations" else 560
     return f"""<section class="night"><div class="wrap spread feature">
       <div><a class="appname" href="/{lang}/apps/">{icon(key)}{name(key, lang)}</a>
-      <h1>{copy['headline']}</h1><p>{copy['pitch']}</p>{store(key, lang)}
+      <h1>{copy['headline']}</h1><p>{copy['pitch']}</p>{store(key, lang)}{price(key, lang)}
       <small>{app['devices'][lang]}</small></div>
       <a class="device {key}" href="{base}-1200.webp"><img src="{base}-{small}.webp"
         srcset="{base}-{small}.webp {small}w, {base}-1200.webp 1200w" sizes="(max-width:680px) 80vw, 400px"
@@ -115,7 +133,7 @@ def pages():
             yield route(key,lang), meta, product(key,lang)
             rows.append(f"""<article class="listing">{icon(key)}<div>
               <h2><a href="{route(key,lang)}">{title} →</a></h2>
-              <p>{copy['intro']}</p><small>{app['devices'][lang]}</small></div>{store(key,lang)}</article>""")
+              <p>{copy['intro']}</p>{price(key, lang)}<small>{app['devices'][lang]}</small></div>{store(key,lang)}</article>""")
         title = 'Unsere Apps' if de else 'Our apps'
         desc = 'Interaktive Apps für Kinder von 5 bis 10 Jahren.' if de else 'Interactive apps for curious kids aged 5–10.'
         meta = dict(title=title, description=desc, alt=f'/{other}/apps/', bodyclass='showcase')

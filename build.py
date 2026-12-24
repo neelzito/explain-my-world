@@ -242,6 +242,7 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
       <span>{legal}</span>
     </div>
   </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "52cd50cd362346b7966eb5d84d967629"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """

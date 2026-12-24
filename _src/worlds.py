@@ -101,6 +101,18 @@ def product(key, lang):
     if key == "atlas":
         label = "Länder vergleichen" if de else "Compare country sizes"
         activity_link = f'<p><a class="textlink" href="{countries.route(lang)}">{label} →</a></p>' + activity_link
+    if key == "explorers":
+        from . import south_pole
+        race_label = "Amundsen gegen Scott vergleichen" if de else "Compare Amundsen vs. Scott"
+        guide_url = "/de/entdecken/polarforscher/" if de else "/en/explore/polar-explorers/"
+        guide_label = "Fakten zu allen drei Expeditionen" if de else "Read the Polar Explorers fact files"
+        poles_url = "/de/entdecken/arktis-und-antarktis/" if de else "/en/explore/arctic-vs-antarctica/"
+        poles_label = "Arktis und Antarktis im Vergleich" if de else "Arctic vs. Antarctica explainer"
+        activity_link = (
+            f'<p><a class="textlink" href="{south_pole.route(lang)}">{race_label} →</a></p>'
+            f'<p><a class="textlink" href="{guide_url}">{guide_label} →</a></p>'
+            f'<p><a class="textlink" href="{poles_url}">{poles_label} →</a></p>'
+        )
     base = MEDIA + app["hero"]
     small = 400 if key == "constellations" else 560
     return f"""<section class="night"><div class="wrap spread feature">
@@ -109,7 +121,7 @@ def product(key, lang):
       <small>{app['devices'][lang]}</small></div>
       <a class="device {key}" href="{base}-1200.webp"><img src="{base}-{small}.webp"
         srcset="{base}-{small}.webp {small}w, {base}-1200.webp 1200w" sizes="(max-width:680px) 80vw, 400px"
-        alt="{escape(copy['gallery'][0 if key == 'constellations' else 1])}"></a>
+        alt="{escape(copy['gallery'][0 if key in ('constellations', 'explorers') else 1])}"></a>
       </div></section>
       {gallery(key,lang)}
       <section class="cream"><div class="wrap spread">

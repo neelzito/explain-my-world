@@ -1,0 +1,302 @@
+[
+  {
+    "id": "nansen-fram",
+    "photo": "/assets/explorers/nansen-fram-800.webp",
+    "title": {
+      "en": "Nansen and the Fram, 1893–1896",
+      "de": "Nansen und die Fram, 1893–1896"
+    },
+    "facts": [
+      {
+        "id": "ship",
+        "label": {
+          "en": "By ship (Fram)",
+          "de": "Per Schiff (Fram)"
+        },
+        "value": {
+          "en": "~11,800 km",
+          "de": "~11.800 km"
+        },
+        "detail": {
+          "en": "~9,500 km sailed · ~2,300 km frozen drift",
+          "de": "~9.500 km gesegelt · ~2.300 km Eisdrift"
+        }
+      },
+      {
+        "id": "ice",
+        "label": {
+          "en": "On ice & kayaks",
+          "de": "Auf Eis & Kajaks"
+        },
+        "value": {
+          "en": "~1,200 km",
+          "de": "~1.200 km"
+        },
+        "detail": {
+          "en": "Nansen & Johansen · plus ~1,700 km on Windward",
+          "de": "Nansen & Johansen · plus ~1.700 km auf der Windward"
+        }
+      },
+      {
+        "id": "crew",
+        "label": {
+          "en": "Crew",
+          "de": "Mannschaft"
+        },
+        "value": {
+          "en": "13 men",
+          "de": "13 Männer"
+        },
+        "detail": {
+          "en": "All 13 came home safely",
+          "de": "Alle 13 kamen sicher heim"
+        }
+      },
+      {
+        "id": "animals",
+        "label": {
+          "en": "Animals",
+          "de": "Tiere"
+        },
+        "value": {
+          "en": "35 dogs",
+          "de": "35 Hunde"
+        },
+        "detail": {
+          "en": "34 from Siberia, Kvik & 13 puppies born on board",
+          "de": "34 aus Sibirien, Kvik & 13 Welpen an Bord"
+        }
+      },
+      {
+        "id": "cargo",
+        "label": {
+          "en": "Supplies & cargo",
+          "de": "Vorräte & Ladung"
+        },
+        "value": {
+          "en": "5 years of food",
+          "de": "5 Jahre Vorräte"
+        },
+        "detail": {
+          "en": "8 boats, 7 cameras, windmill, library & organ",
+          "de": "8 Boote, 7 Kameras, Windrad, Bibliothek & Orgel"
+        }
+      },
+      {
+        "id": "duration",
+        "label": {
+          "en": "Time away",
+          "de": "Reisedauer"
+        },
+        "value": {
+          "en": "3 yrs 2 mos",
+          "de": "3 Jahre 2 Mon."
+        },
+        "detail": {
+          "en": "3 Arctic winters (1893–1896)",
+          "de": "3 arktische Winter (1893–1896)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "amundsen-south-pole",
+    "photo": "/assets/explorers/amundsen-pole-800.webp",
+    "title": {
+      "en": "Amundsen and the South Pole, 1910–1912",
+      "de": "Amundsen und der Südpol, 1910–1912"
+    },
+    "facts": [
+      {
+        "id": "ship",
+        "label": {
+          "en": "By ship (Fram)",
+          "de": "Per Schiff (Fram)"
+        },
+        "value": {
+          "en": "~33,200 km",
+          "de": "~33.200 km"
+        },
+        "detail": {
+          "en": "Norway to Antarctica & back to Hobart",
+          "de": "Norwegen zur Antarktis & zurück nach Hobart"
+        }
+      },
+      {
+        "id": "ice",
+        "label": {
+          "en": "On snow & ice",
+          "de": "Auf Schnee & Eis"
+        },
+        "value": {
+          "en": "~4,400 km",
+          "de": "~4.400 km"
+        },
+        "detail": {
+          "en": "~3,000 km Pole round trip + 1,400 km depots",
+          "de": "~3.000 km Pol-Hin- & Rückweg + 1.400 km Depots"
+        }
+      },
+      {
+        "id": "crew",
+        "label": {
+          "en": "Crew",
+          "de": "Mannschaft"
+        },
+        "value": {
+          "en": "19 men",
+          "de": "19 Männer"
+        },
+        "detail": {
+          "en": "9 wintered on ice · 5 reached 90°S · all safe",
+          "de": "9 überwinterten · 5 erreichten 90°S · alle sicher"
+        }
+      },
+      {
+        "id": "animals",
+        "label": {
+          "en": "Animals",
+          "de": "Tiere"
+        },
+        "value": {
+          "en": "97 dogs",
+          "de": "97 Hunde"
+        },
+        "detail": {
+          "en": "116 reached Antarctica · 52 started for the Pole",
+          "de": "116 erreichten die Antarktis · 52 starteten zum Pol"
+        }
+      },
+      {
+        "id": "cargo",
+        "label": {
+          "en": "Supplies & cargo",
+          "de": "Vorräte & Ladung"
+        },
+        "value": {
+          "en": "3 tonnes in depots",
+          "de": "3 Tonnen Vorräte"
+        },
+        "detail": {
+          "en": "Framheim wooden house, 4 sledges & 150 snow towers",
+          "de": "Holzhaus Framheim, 4 Schlitten & 150 Schneetürme"
+        }
+      },
+      {
+        "id": "duration",
+        "label": {
+          "en": "Time away",
+          "de": "Reisedauer"
+        },
+        "value": {
+          "en": "1 yr 9 mos",
+          "de": "1 Jahr 9 Mon."
+        },
+        "detail": {
+          "en": "99-day Pole trip · 1 winter (1910–1912)",
+          "de": "99 Tage Polreise · 1 Winter (1910–1912)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shackleton-endurance",
+    "photo": "/assets/explorers/shackleton-endurance-800.webp",
+    "title": {
+      "en": "Shackleton and the Endurance, 1914–1917",
+      "de": "Shackleton und die Endurance, 1914–1917"
+    },
+    "facts": [
+      {
+        "id": "ship",
+        "label": {
+          "en": "By ship",
+          "de": "Per Schiff"
+        },
+        "value": {
+          "en": "~21,500 km",
+          "de": "~21.500 km"
+        },
+        "detail": {
+          "en": "Endurance south (incl. ice drift) + Yelcho rescue",
+          "de": "Endurance nach Süden (inkl. Drift) + Rettung Yelcho"
+        }
+      },
+      {
+        "id": "ice",
+        "label": {
+          "en": "On ice & open boats",
+          "de": "Auf Eis & Booten"
+        },
+        "value": {
+          "en": "~2,250 km",
+          "de": "~2.250 km"
+        },
+        "detail": {
+          "en": "800 km floe drift, 1,300 km James Caird & 36 hr trek",
+          "de": "800 km Eisscholle, 1.300 km James Caird & 36-Std.-Marsch"
+        }
+      },
+      {
+        "id": "crew",
+        "label": {
+          "en": "Crew",
+          "de": "Mannschaft"
+        },
+        "value": {
+          "en": "28 men",
+          "de": "28 Männer"
+        },
+        "detail": {
+          "en": "Incl. stowaway Perce · all 28 survived",
+          "de": "Inkl. blinder Passagier Perce · alle 28 gerettet"
+        }
+      },
+      {
+        "id": "animals",
+        "label": {
+          "en": "Animals",
+          "de": "Tiere"
+        },
+        "value": {
+          "en": "69 dogs · 1 cat",
+          "de": "69 Hunde · 1 Katze"
+        },
+        "detail": {
+          "en": "Canadian sled dogs & Mrs Chippy the tabby",
+          "de": "Kanadische Schlittenhunde & Katze Mrs Chippy"
+        }
+      },
+      {
+        "id": "cargo",
+        "label": {
+          "en": "Supplies & cargo",
+          "de": "Vorräte & Ladung"
+        },
+        "value": {
+          "en": "1 kg limit on ice",
+          "de": "1 kg Limit auf Eis"
+        },
+        "detail": {
+          "en": "3 wooden lifeboats, glass photo plates & 5 kg banjo",
+          "de": "3 Rettungsboote, Glasfotoplatten & 5-kg-Banjo"
+        }
+      },
+      {
+        "id": "duration",
+        "label": {
+          "en": "Time away",
+          "de": "Reisedauer"
+        },
+        "value": {
+          "en": "2 yrs 1 mo",
+          "de": "2 Jahre 1 Mon."
+        },
+        "detail": {
+          "en": "497 days without solid ground (1914–1916)",
+          "de": "497 Tage ohne festen Boden (1914–1916)"
+        }
+      }
+    ]
+  }
+]

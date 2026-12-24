@@ -71,5 +71,30 @@
       "activity":"Wähle eine Stadt und stelle die Uhr auf 21 Uhr. Zeichne ein Sternbild ab und blende die Linien aus. Erkennst du es wieder?",
       "note":"Sternbilder ist kostenlos und enthält keine In-App-Käufe. Mit einer voreingestellten Stadt brauchst du weder Kamera noch Standortzugriff."
     }
+  },
+  "explorers": {
+    "name": {"en":"Explain my World: Explorers","de":"Explain my World: Entdecker"},
+    "slug": {"en":"explorers","de":"entdecker"},
+    "devices": {"en":"for iPad, iPhone and Mac","de":"für iPad, iPhone und Mac"},
+    "languages": {"en":"English (more languages planned)","de":"Englisch (weitere Sprachen geplant)"},
+    "app_store_url": "",
+    "price": {"en": "Free to download · Nansen journey & Polar Guide free · one-time unlock · no subscription", "de": "Kostenlos laden · Nansen-Reise & Pol-Führer gratis · einmalige Freischaltung · kein Abo"},
+    "hero": "explorers-hero",
+    "en": {
+      "intro":"Follow real polar expeditions across moving sea ice and frozen continents.",
+      "headline":"How do you cross the ends of the Earth?",
+      "pitch":"Sail with Fridtjof Nansen, race to the South Pole with Roald Amundsen and survive the ice with Ernest Shackleton — through real archival photos, interactive maps and hands-on challenges.",
+      "gallery":["Nansen and the Fram: three years drifting across the Arctic","Amundsen and the South Pole: 99 days across Antarctica","Shackleton and the Endurance: bringing all 28 men home"],
+      "activity":"Open our Amundsen vs. Scott race map and stop on 14 December 1911. How far was Scott still from the Pole when Amundsen raised the flag?",
+      "note":"Explorers works offline with no ads or tracking. Nansen's full 10-stop Fram expedition and The Ends of the Earth guide are free; a grown-up can unlock Amundsen and Shackleton with a single one-time purchase."
+    },
+    "de": {
+      "intro":"Begleite echte Polarexpeditionen über driftendes Meereis und vereiste Kontinente.",
+      "headline":"Wie überquert man die Enden der Erde?",
+      "pitch":"Segle mit Fridtjof Nansen, zieh mit Roald Amundsen zum Südpol und überlebe im Eis mit Ernest Shackleton – mit echten Archivfotos, interaktiven Karten und kleinen Experimenten.",
+      "gallery":["Nansen und die Fram: drei Jahre Drift durch die Arktis","Amundsen und der Südpol: 99 Tage durch die Antarktis","Shackleton und die Endurance: alle 28 Männer gerettet"],
+      "activity":"Öffne unseren interaktiven Vergleich Amundsen gegen Scott und halte am 14. Dezember 1911 an. Wie weit war Scott noch vom Pol entfernt, als Amundsen die Flagge hisste?",
+      "note":"Entdecker funktioniert offline, ohne Werbung und ohne Tracking. Nansens komplette Fram-Expedition und der Pol-Führer sind kostenlos; Erwachsene können Amundsen und Shackleton einmalig freischalten."
+    }
   }
 }

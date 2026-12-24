@@ -93,12 +93,15 @@
 .device.constellations{width:min(72%,265px)}
 .device img{display:block;border:7px solid #060d19;box-shadow:0 0 0 2px #ad9772,0 24px 60px #0312258c;border-radius:24px}
 .device.constellations img{border-radius:38px}
+.device.explorers{width:min(94%,460px)}
+.device.explorers img{aspect-ratio:16/9;object-fit:cover}
 .screens{padding-block:64px}
 .shots{display:grid;gap:32px 24px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:32px}
 .shots a{text-decoration:none;font-weight:750}
 .shots a:hover{text-decoration:underline}
 .shots img{margin-bottom:14px;aspect-ratio:3/4}
 .shots img[src*="constellations"]{aspect-ratio:1206/2622;object-fit:contain;background:#081128;max-width:265px}
+.shots img[src*="explorers"]{aspect-ratio:16/9;object-fit:cover}
 .viewer{background:var(--midnight);color:white;border:0;padding:12px;border-radius:20px;max-width:96vw;max-height:96dvh}
 .viewer::backdrop{background:#06122de8}
 .viewer img{display:block;margin:auto;max-height:77dvh;max-width:100%;object-fit:contain}

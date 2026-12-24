@@ -28,7 +28,7 @@ import pathlib
 import re
 import shutil
 
-from _src import applinks, comparisons, countries, labs, prehistory, timeline, worlds
+from _src import applinks, comparisons, countries, labs, prehistory, south_pole, timeline, worlds
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SRC = ROOT / "_src" / "pages"
@@ -166,6 +166,12 @@ def layout(lang: str, url: str, meta: dict, body: str) -> str:
     if url == timeline.route(lang):
         lab_assets = (f'<link rel="stylesheet" href="/assets/css/timeline.css?v={asset_version("assets/css/timeline.css")}">\n  '
                       f'<script src="/assets/js/timeline.js?v={asset_version("assets/js/timeline.js")}" defer></script>\n  ')
+    if url == south_pole.route(lang):
+        lab_assets = (f'<link rel="stylesheet" href="/assets/css/south-pole.css?v={asset_version("assets/css/south-pole.css")}">\n  '
+                      f'<script src="/assets/js/south-pole.js?v={asset_version("assets/js/south-pole.js")}" defer></script>\n  ')
+    if url in ("/en/explore/polar-explorers/", "/de/entdecken/polarforscher/",
+               "/en/explore/arctic-vs-antarctica/", "/de/entdecken/arktis-und-antarktis/"):
+        lab_assets = f'<link rel="stylesheet" href="/assets/css/south-pole.css?v={asset_version("assets/css/south-pole.css")}">\n  '
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -269,6 +275,10 @@ def main() -> None:
             body = body.replace("{{ prehistoric_lab }}", prehistory.render(lang))
         if "{{ timeline }}" in body:
             body = body.replace("{{ timeline }}", timeline.render(lang))
+        if "{{ south_pole_lab }}" in body:
+            body = body.replace("{{ south_pole_lab }}", south_pole.render(lang))
+        if "{{ polar_explorers_hub }}" in body:
+            body = body.replace("{{ polar_explorers_hub }}", south_pole.explorers_hub(lang))
         if "{{ worksheets }}" in body:
             body = body.replace("{{ worksheets }}", labs.sheets(lang))
         body = expand(body)

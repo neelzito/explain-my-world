@@ -87,6 +87,73 @@ def gallery(key, lang):
         </dialog></section>"""
 
 
+def explorers_reels(lang):
+    de = lang == "de"
+    reels = [
+        (
+            "nansen-fram",
+            "1893 · Arktis" if de else "1893 · The Arctic",
+            "Nansen & die Fram" if de else "Nansen & the Fram",
+            "Kostenlos in der App" if de else "Free in the app",
+            "39 Sek." if de else "39 sec",
+            "Wie Nansen sein Schiff absichtlich im Packeis einfrieren ließ." if de
+            else "How Nansen froze his ship into the Arctic ice—on purpose.",
+        ),
+        (
+            "amundsen-south-pole",
+            "1910 · Geheimes Rennen" if de else "1910 · The Secret Race",
+            "Amundsen & der Südpol" if de else "Amundsen & the South Pole",
+            "Station 1 gratis" if de else "Stop 1 free",
+            "35 Sek." if de else "35 sec",
+            "Ein geheimes Telegramm, 97 Schlittenhunde und der Weg zum Südpol." if de
+            else "One secret telegram, 97 sledge dogs, and the race to 90° South.",
+        ),
+        (
+            "shackleton-endurance",
+            "1915 · Weddellmeer" if de else "1915 · Weddell Sea",
+            "Shackleton & die Endurance" if de else "Shackleton & the Endurance",
+            "Station 1 gratis" if de else "Stop 1 free",
+            "38 Sek." if de else "38 sec",
+            "Zerdrücktes Schiff, 1.300 km im Rettungsboot – alle 28 Männer überlebten." if de
+            else "Ship crushed, 1,300 km in a lifeboat—and all 28 men came home.",
+        ),
+    ]
+    cards = []
+    for slug, kicker, title, badge, dur, blurb in reels:
+        video_url = f"/assets/explorers/videos/{slug}.mp4"
+        poster_url = f"/assets/explorers/videos/{slug}-poster.webp"
+        play_label = f"{title} abspielen" if de else f"Play {title} preview"
+        cards.append(f"""<article class="reel-card">
+          <div class="reel-frame">
+            <video controls playsinline preload="metadata" width="720" height="1280" poster="{poster_url}">
+              <source src="{video_url}" type="video/mp4">
+            </video>
+            <button type="button" class="reel-play" data-reel-play aria-label="{escape(play_label)}">
+              <span aria-hidden="true">▶</span>
+            </button>
+          </div>
+          <div class="reel-meta">
+            <span class="reel-kicker">{escape(kicker)}</span>
+            <span class="reel-badge">{escape(badge)}</span>
+          </div>
+          <h3>{escape(title)}</h3>
+          <p>{escape(blurb)} <small class="reel-dur">({escape(dur)})</small></p>
+        </article>""")
+    heading = "Die drei Reisen als Vorschau" if de else "Preview all three journeys"
+    intro = (
+        "Kurze Einblicke mit echten Archivfotos, Querschnitten und englischer Vorlesestimme." if de
+        else "Short narrated previews featuring real 100-year-old photographs, ship cutaways, and animated scenes."
+    )
+    return f"""<section class="night reels-band" id="previews">
+      <div class="wrap reels">
+        <span class="kicker">{'Vorschau · 3 wahre Geschichten' if de else 'Free Previews · 3 True Stories'}</span>
+        <h2>{heading}</h2>
+        <p class="reels-intro">{intro}</p>
+        <div class="reel-grid">{''.join(cards)}</div>
+      </div>
+    </section>"""
+
+
 def product(key, lang):
     de = lang == "de"
     app = APPS[key]
@@ -123,6 +190,7 @@ def product(key, lang):
         srcset="{base}-{small}.webp {small}w, {base}-1200.webp 1200w" sizes="(max-width:680px) 80vw, 400px"
         alt="{escape(copy['gallery'][0 if key in ('constellations', 'explorers') else 1])}"></a>
       </div></section>
+      {explorers_reels(lang) if key == 'explorers' else ''}
       {gallery(key,lang)}
       <section class="cream"><div class="wrap spread">
         <div><span class="kicker">{'Zum Ausprobieren' if de else 'Try this together'}</span>

@@ -282,6 +282,17 @@ def explorers_hub(lang):
         extra_link = ""
         if exp["id"] == "amundsen-south-pole":
             extra_link = f'<p class="exp-inline-link"><a class="textlink" href="{route(lang)}">{t("Compare Amundsen vs. Scott on the interactive map & timeline", "Amundsen gegen Scott auf Karte & Zeitstrahl vergleichen")} →</a></p>'
+        dur = {"nansen-fram": "39s", "amundsen-south-pole": "35s", "shackleton-endurance": "38s"}.get(exp["id"], "35s")
+        video_src = f'/assets/explorers/videos/{exp["id"]}.mp4'
+        poster_src = f'/assets/explorers/videos/{exp["id"]}-poster.webp'
+        trailer_cta = (
+            f'<p class="exp-trailer-row">'
+            f'<a class="exp-trailer-btn" href="{video_src}" '
+            f'data-reel-src="{video_src}" data-reel-poster="{poster_src}" '
+            f'data-reel-title="{escape(exp["title"][lang])}">'
+            f'<span aria-hidden="true">▶</span> '
+            f'{t(f"Watch {dur} journey preview", f"Reise-Vorschau ansehen ({dur})")}</a></p>'
+        )
         cards_html.append(f'''<article class="exp-card" id="{escape(exp["id"])}">
   <figure class="exp-fig">
     <img src="{escape(exp["photo"])}" width="800" height="560" loading="lazy" alt="{escape(exp["title"][lang])}">
@@ -292,6 +303,7 @@ def explorers_hub(lang):
     <h2>{escape(exp["title"][lang])}</h2>
     <p>{escape(blurb)}</p>
     <div class="exp-facts">{tiles}</div>
+    {trailer_cta}
     {extra_link}
   </div>
 </article>''')
@@ -331,6 +343,12 @@ def explorers_hub(lang):
     <div class="exp-cards">
       {"".join(cards_html)}
     </div>
+
+    <dialog class="reel-viewer" aria-label="{t("Journey preview video", "Reise-Vorschau")}">
+      <button type="button" data-close aria-label="{t("Close", "Schließen")}">×</button>
+      <video controls playsinline preload="none" width="720" height="1280"></video>
+      <p class="reel-viewer-title"></p>
+    </dialog>
 
     <div class="wrap-narrow" style="padding-inline:0;margin-top:36px">
       <aside class="app-cta">

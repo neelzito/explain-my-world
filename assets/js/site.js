@@ -145,3 +145,55 @@ if (viewer && viewer.showModal) {
     if (event.key === "ArrowLeft") show(current - 1);
   });
 }
+
+// Inline journey trailer reels: custom play overlay + pause siblings on playback.
+const reelVideos = [...document.querySelectorAll(".reel-frame video")];
+reelVideos.forEach(video => {
+  const frame = video.closest(".reel-frame");
+  const playBtn = frame && frame.querySelector("[data-reel-play]");
+  if (playBtn) {
+    playBtn.addEventListener("click", () => {
+      video.play().catch(() => {});
+    });
+  }
+  video.addEventListener("play", () => {
+    frame && frame.classList.add("playing");
+    reelVideos.forEach(other => {
+      if (other !== video && !other.paused) other.pause();
+    });
+  });
+  video.addEventListener("pause", () => frame && frame.classList.remove("playing"));
+  video.addEventListener("ended", () => frame && frame.classList.remove("playing"));
+});
+
+// Modal trailer viewer on Polar Explorers fact-file cards.
+const reelDialog = document.querySelector(".reel-viewer");
+if (reelDialog && reelDialog.showModal) {
+  const dlgVideo = reelDialog.querySelector("video");
+  const dlgTitle = reelDialog.querySelector(".reel-viewer-title");
+  document.querySelectorAll("[data-reel-src]").forEach(trigger => {
+    trigger.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const src = trigger.getAttribute("data-reel-src");
+      const poster = trigger.getAttribute("data-reel-poster") || "";
+      const title = trigger.getAttribute("data-reel-title") || "";
+      if (dlgVideo.getAttribute("src") !== src) {
+        dlgVideo.setAttribute("src", src);
+      }
+      if (poster) dlgVideo.setAttribute("poster", poster);
+      if (dlgTitle) dlgTitle.textContent = title;
+      reelDialog.showModal();
+      dlgVideo.currentTime = 0;
+      dlgVideo.play().catch(() => {});
+    });
+  });
+  const closeBtn = reelDialog.querySelector("[data-close]");
+  if (closeBtn) closeBtn.addEventListener("click", () => reelDialog.close());
+  reelDialog.addEventListener("click", event => {
+    if (event.target === reelDialog) reelDialog.close();
+  });
+  reelDialog.addEventListener("close", () => {
+    dlgVideo.pause();
+  });
+}
